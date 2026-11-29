@@ -1,56 +1,46 @@
 {
- "updated_at": "2026-11-29T07:52:11.087217+00:00",
+ "updated_at": "2026-11-29T22:25:07.355265+00:00",
  "engines": {
   "darkpool": {
    "state": "ok",
-   "at": "2026-11-28T04:54:56.640977+00:00",
-   "carried": true
+   "at": "2026-11-29T21:49:51.169481+00:00"
   },
   "dividend": {
    "state": "ok",
-   "at": "2026-11-22T21:16:38.488470+00:00",
-   "carried": true
+   "at": "2026-11-29T22:09:56.580010+00:00"
   },
   "recovery": {
    "state": "ok",
-   "at": "2026-11-22T21:16:38.727704+00:00",
-   "carried": true
+   "at": "2026-11-29T22:09:56.713683+00:00"
   },
   "value": {
    "state": "ok",
-   "at": "2026-11-22T21:16:38.921546+00:00",
-   "carried": true
+   "at": "2026-11-29T22:09:56.821860+00:00"
   },
   "financial": {
    "state": "ok",
-   "at": "2026-11-22T21:16:38.950790+00:00",
-   "carried": true
+   "at": "2026-11-29T22:09:56.838328+00:00"
   },
   "reit": {
    "state": "ok",
-   "at": "2026-11-22T21:16:38.964998+00:00",
-   "carried": true
+   "at": "2026-11-29T22:09:56.846184+00:00"
   },
   "politicians": {
    "state": "not_wired",
    "detail": "Stock Watcher is dead (403 + NXDOMAIN, Sept 2026). Parse House Clerk PDFs via capitol_flow.fetch_house_ptrs, or buy Quiver. See docstring.",
-   "at": "2026-11-28T04:54:56.644857+00:00",
-   "carried": true
+   "at": "2026-11-29T22:09:56.849096+00:00"
   },
   "bitcoin": {
    "state": "ok",
-   "at": "2026-11-29T07:52:10.983770+00:00"
+   "at": "2026-11-29T22:09:57.431521+00:00"
   },
   "recession": {
    "state": "ok",
-   "at": "2026-11-28T04:54:57.760418+00:00",
-   "carried": true
+   "at": "2026-11-29T22:09:57.775882+00:00"
   },
   "details": {
-   "state": "error",
-   "detail": "Traceback (most recent call last):\n  File \"/home/runner/work/smarttrades/smarttrades/run_all.py\", line 717, in main\n    write(name, RUNNERS[name]())\n                ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/smarttrades/smarttrades/run_all.py\", line 437, in run_details\n    ohlcv = load_ohlcv(sorted(symbols))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: every one of 37 symbols failed \u2014 source is down, not a data gap\n",
-   "at": "2026-11-28T04:54:58.254728+00:00",
-   "carried": true
+   "state": "ok",
+   "at": "2026-11-29T22:25:07.348588+00:00"
   }
  }
 }

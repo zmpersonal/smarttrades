@@ -40,21 +40,61 @@
      "not sourced"
     ]
    ]
+  },
+  {
+   "ticker": "GGB",
+   "name": "GERDAU S.A.",
+   "score": 62,
+   "dpi": 60.9,
+   "dpiz": 1.18,
+   "oe": 54.8,
+   "rvol": 1.02,
+   "coil": 0,
+   "drift": 0.8,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    68,
+    82,
+    null,
+    50,
+    0,
+    95
+   ],
+   "note": "<p>DPI 60.9% over five sessions (z 1.18), off-exchange share 54.8%, relative volume 1.02x, range coil 0.0, 20-day move 0.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$89M"
+    ],
+    [
+     "DPI z",
+     "1.18"
+    ],
+    [
+     "Off-exchange share",
+     "54.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
   }
  ],
  "funnel": {
-  "finra_symbols": 8305,
-  "tape_symbols": 2400,
-  "joined_symbols": 2349,
+  "finra_symbols": 8297,
+  "tape_symbols": 2775,
+  "joined_symbols": 2717,
   "latest_session": "2026-11-27",
-  "liquid": 976,
+  "liquid": 1119,
   "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 569,
-  "scored": 406,
+  "excluded_wrong_direction": 668,
+  "scored": 450,
   "min_score": 61,
-  "passed": 1,
+  "passed": 2,
   "max": 67.0,
-  "p99": 58.94999999999999,
+  "p99": 59.0,
   "p95": 55.0,
   "p90": 52.0,
   "median": 45.0,
@@ -64,11 +104,15 @@
     "score": 67
    },
    {
-    "symbol": "ENSG",
-    "score": 60
+    "symbol": "GGB",
+    "score": 62
    },
    {
     "symbol": "ELF",
+    "score": 60
+   },
+   {
+    "symbol": "ENSG",
     "score": 60
    },
    {
@@ -80,32 +124,28 @@
     "score": 59
    },
    {
-    "symbol": "BANF",
+    "symbol": "BNTX",
     "score": 58
    },
    {
-    "symbol": "BNTX",
+    "symbol": "FOX",
+    "score": 58
+   },
+   {
+    "symbol": "BANF",
     "score": 58
    },
    {
     "symbol": "BRZE",
     "score": 57
-   },
-   {
-    "symbol": "BWLP",
-    "score": 57
-   },
-   {
-    "symbol": "CNOB",
-    "score": 57
    }
   ],
-  "rvol_z_available": 405,
+  "rvol_z_available": 449,
   "block_trend_wired": false,
-  "panel_sessions": 139,
+  "panel_sessions": 138,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14135,
+  "finra_symbols_before_etf_exclusion": 14127,
   "etfs_excluded": 5830
  },
- "generated_at": "2026-11-28T04:54:56.639980+00:00"
+ "generated_at": "2026-11-29T21:49:51.168821+00:00"
 }
