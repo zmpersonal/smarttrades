@@ -1,9 +1,10 @@
 {
- "updated_at": "2026-12-03T23:35:44.596702+00:00",
+ "updated_at": "2026-12-04T01:23:21.086456+00:00",
  "engines": {
   "darkpool": {
    "state": "ok",
-   "at": "2026-12-03T22:54:35.632802+00:00"
+   "at": "2026-12-03T22:54:35.632802+00:00",
+   "carried": true
   },
   "dividend": {
    "state": "ok",
@@ -33,19 +34,22 @@
   "politicians": {
    "state": "not_wired",
    "detail": "Stock Watcher is dead (403 + NXDOMAIN, Sept 2026). Parse House Clerk PDFs via capitol_flow.fetch_house_ptrs, or buy Quiver. See docstring.",
-   "at": "2026-12-03T22:54:35.635932+00:00"
+   "at": "2026-12-03T22:54:35.635932+00:00",
+   "carried": true
   },
   "bitcoin": {
    "state": "ok",
-   "at": "2026-12-03T22:54:36.765181+00:00"
+   "at": "2026-12-04T01:23:20.959385+00:00"
   },
   "recession": {
    "state": "ok",
-   "at": "2026-12-03T22:54:37.788395+00:00"
+   "at": "2026-12-03T22:54:37.788395+00:00",
+   "carried": true
   },
   "details": {
    "state": "ok",
-   "at": "2026-12-03T23:35:44.390682+00:00"
+   "at": "2026-12-03T23:35:44.390682+00:00",
+   "carried": true
   }
  }
 }

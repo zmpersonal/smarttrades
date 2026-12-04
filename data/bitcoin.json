@@ -1,11 +1,11 @@
 {
  "price": {
-  "close": 58913.2470236148,
+  "close": 52984.7371098889,
   "ath": 123523.768313852,
   "ath_date": "2025-10-05",
   "as_of": "2026-12-06",
-  "daily_close": 58913.2470236148,
-  "daily_as_of": "2026-12-02"
+  "daily_close": 52984.7371098889,
+  "daily_as_of": "2026-12-03"
  },
  "mvrv": {
   "value": 1.1157941007953422,
@@ -14,12 +14,12 @@
  },
  "engine": "bitcoin",
  "cycle": {
-  "days_since_halving": 957,
-  "cycle_pct": 65.5,
+  "days_since_halving": 958,
+  "cycle_pct": 65.6,
   "peak_day_post_halving": 533,
   "peak_timing_matched": true,
-  "days_since_peak": 424,
-  "drawdown": -0.5231,
+  "days_since_peak": 425,
+  "drawdown": -0.5711,
   "prior_drawdowns": [
    -0.86,
    -0.84,
@@ -33,15 +33,13 @@
   "next_halving": "2028-04-20",
   "alerts": [
    "Drawdown passed -50%, a prior-cycle trough zone.",
-   "424 days past peak, beyond the 383-day average."
+   "425 days past peak, beyond the 383-day average."
   ],
   "caveat": "n=3 completed cycles. Context for sizing, not a forecast."
  },
  "divergence": {
-  "pushes": 2,
-  "anchor_push_rsi": 51.3,
-  "signals": [],
-  "state": "push 1 RSI 51.3 below the 65 strength floor",
+  "state": "insufficient pushes",
+  "pushes": 0,
   "signal": null
  },
  "dip_buy": {
@@ -61,18 +59,18 @@
     "drawdown_shallow": false
    },
    "band": [
-    71602,
-    73226
+    71063,
+    72930
    ],
-   "band_slope": -0.0045,
-   "drawdown": -0.5231
+   "band_slope": -0.0086,
+   "drawdown": -0.5711
   },
   "note": "Designed for dips within an established uptrend. Firing it in a markdown phase is how this rule fails."
  },
  "entry": {
   "status": "GATED",
   "regime_label": "bear",
-  "weekly_rsi": 33.7,
+  "weekly_rsi": 29.8,
   "daily": {
    "regime": "bear",
    "bands": {
@@ -80,11 +78,11 @@
     "overbought": 65,
     "mid": 45
    },
-   "rsi": 25.7,
+   "rsi": 17.0,
    "state": "oversold",
-   "days_oversold": 21,
+   "days_oversold": 22,
    "bullish_divergence": null,
-   "distance_to_oversold": -4.3
+   "distance_to_oversold": -13.0
   },
   "permission": {
    "weekly_regime_ok": false,
@@ -1556,7 +1554,7 @@
    65189,
    61103,
    59675,
-   58913
+   52984
   ],
   "rsi": [
    null,
@@ -2285,7 +2283,7 @@
    38.6,
    35.4,
    34.3,
-   33.7
+   29.8
   ],
   "sma20": [
    null,
@@ -3014,7 +3012,7 @@
    73843,
    73717,
    73513,
-   73226
+   72930
   ],
   "ema21": [
    14,
@@ -3743,12 +3741,11 @@
    75500,
    74191,
    72871,
-   71602
+   71063
   ]
  },
  "daily": {
   "t": [
-   "2025-12-03",
    "2025-12-04",
    "2025-12-05",
    "2025-12-06",
@@ -4112,10 +4109,10 @@
    "2026-11-29",
    "2026-11-30",
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ],
   "p": [
-   93609,
    92206,
    89280,
    89170,
@@ -4479,10 +4476,10 @@
    59675,
    59584,
    59597,
-   58913
+   58913,
+   52985
   ],
   "rsi": [
-   49.4,
    46.8,
    42.0,
    41.8,
@@ -4846,8 +4843,9 @@
    27.3,
    27.1,
    27.2,
-   25.7
+   25.7,
+   17.0
   ]
  },
- "generated_at": "2026-12-03T22:54:36.763065+00:00"
+ "generated_at": "2026-12-04T01:23:20.957153+00:00"
 }
