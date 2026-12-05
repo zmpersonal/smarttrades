@@ -2,106 +2,26 @@
  "engine": "darkpool",
  "rows": [
   {
-   "ticker": "BWLP",
-   "name": "BW LPG Ltd",
-   "score": 66,
-   "dpi": 70.0,
-   "dpiz": 2.25,
-   "oe": 44.5,
-   "rvol": 1.23,
-   "coil": 5,
-   "drift": 3.6,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    80,
-    84,
-    null,
-    56,
-    5,
-    79
-   ],
-   "note": "<p>DPI 70.0% over five sessions (z 2.25), off-exchange share 44.5%, relative volume 1.23x, range coil 5.0, 20-day move 3.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$12M"
-    ],
-    [
-     "DPI z",
-     "2.25"
-    ],
-    [
-     "Off-exchange share",
-     "44.5%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "BANF",
-   "name": "BANCFIRST CORP /OK/",
-   "score": 64,
-   "dpi": 79.1,
-   "dpiz": 2.0,
-   "oe": 35.5,
-   "rvol": 1.51,
-   "coil": 0,
-   "drift": 2.1,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    78,
-    72,
-    null,
-    68,
-    0,
-    87
-   ],
-   "note": "<p>DPI 79.1% over five sessions (z 2.0), off-exchange share 35.5%, relative volume 1.51x, range coil 0.0, 20-day move 2.1%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$26M"
-    ],
-    [
-     "DPI z",
-     "2.0"
-    ],
-    [
-     "Off-exchange share",
-     "35.5%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
    "ticker": "AMPH",
    "name": "Amphastar Pharmaceuticals, Inc.",
    "score": 64,
-   "dpi": 86.8,
-   "dpiz": 3.6,
-   "oe": 43.6,
-   "rvol": 1.03,
+   "dpi": 85.9,
+   "dpiz": 3.19,
+   "oe": 43.1,
+   "rvol": 1.27,
    "coil": 0,
-   "drift": 5.3,
+   "drift": 4.8,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    90,
-    75,
+    88,
+    73,
     null,
-    49,
+    58,
     0,
-    68
+    71
    ],
-   "note": "<p>DPI 86.8% over five sessions (z 3.6), off-exchange share 43.6%, relative volume 1.03x, range coil 0.0, 20-day move 5.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 85.9% over five sessions (z 3.19), off-exchange share 43.1%, relative volume 1.27x, range coil 0.0, 20-day move 4.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
@@ -109,11 +29,11 @@
     ],
     [
      "DPI z",
-     "3.6"
+     "3.19"
     ],
     [
      "Off-exchange share",
-     "43.6%"
+     "43.1%"
     ],
     [
      "Short interest",
@@ -125,35 +45,35 @@
    "ticker": "EQT",
    "name": "EQT Corp",
    "score": 63,
-   "dpi": 69.9,
-   "dpiz": 2.57,
-   "oe": 38.4,
-   "rvol": 1.22,
+   "dpi": 70.2,
+   "dpiz": 2.5,
+   "oe": 37.8,
+   "rvol": 1.39,
    "coil": 0,
-   "drift": -2.2,
+   "drift": -0.8,
    "si": null,
    "state": "Accumulation",
    "comp": [
     83,
-    65,
+    61,
     null,
-    58,
+    64,
     0,
-    87
+    95
    ],
-   "note": "<p>DPI 69.9% over five sessions (z 2.57), off-exchange share 38.4%, relative volume 1.22x, range coil 0.0, 20-day move -2.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 70.2% over five sessions (z 2.5), off-exchange share 37.8%, relative volume 1.39x, range coil 0.0, 20-day move -0.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$367M"
+     "$365M"
     ],
     [
      "DPI z",
-     "2.57"
+     "2.5"
     ],
     [
      "Off-exchange share",
-     "38.4%"
+     "37.8%"
     ],
     [
      "Short interest",
@@ -165,71 +85,31 @@
    "ticker": "AAUC",
    "name": "Allied Gold Corp",
    "score": 62,
-   "dpi": 66.6,
-   "dpiz": 1.65,
-   "oe": 42.9,
-   "rvol": 1.17,
-   "coil": 0,
-   "drift": 6.4,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    74,
-    90,
-    null,
-    53,
-    0,
-    61
-   ],
-   "note": "<p>DPI 66.6% over five sessions (z 1.65), off-exchange share 42.9%, relative volume 1.17x, range coil 0.0, 20-day move 6.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$13M"
-    ],
-    [
-     "DPI z",
-     "1.65"
-    ],
-    [
-     "Off-exchange share",
-     "42.9%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "B",
-   "name": "BARRICK MINING CORP",
-   "score": 62,
-   "dpi": 63.8,
-   "dpiz": 2.56,
+   "dpi": 66.0,
+   "dpiz": 1.53,
    "oe": 40.1,
-   "rvol": 0.88,
+   "rvol": 0.81,
    "coil": 0,
-   "drift": -7.7,
+   "drift": 2.7,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    83,
-    88,
+    72,
+    85,
     null,
-    43,
+    46,
     0,
-    54
+    84
    ],
-   "note": "<p>DPI 63.8% over five sessions (z 2.56), off-exchange share 40.1%, relative volume 0.88x, range coil 0.0, 20-day move -7.7%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 66.0% over five sessions (z 1.53), off-exchange share 40.1%, relative volume 0.81x, range coil 0.0, 20-day move 2.7%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$430M"
+     "$12M"
     ],
     [
      "DPI z",
-     "2.56"
+     "1.53"
     ],
     [
      "Off-exchange share",
@@ -242,38 +122,38 @@
    ]
   },
   {
-   "ticker": "D",
-   "name": "DOMINION ENERGY, INC",
+   "ticker": "BWLP",
+   "name": "BW LPG Ltd",
    "score": 61,
-   "dpi": 65.8,
-   "dpiz": 2.32,
-   "oe": 32.9,
-   "rvol": 1.04,
-   "coil": 8,
-   "drift": 0.1,
+   "dpi": 62.6,
+   "dpiz": 1.22,
+   "oe": 44.7,
+   "rvol": 0.7,
+   "coil": 14,
+   "drift": 3.4,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    81,
-    54,
+    68,
+    83,
     null,
-    51,
-    8,
-    99
+    38,
+    14,
+    80
    ],
-   "note": "<p>DPI 65.8% over five sessions (z 2.32), off-exchange share 32.9%, relative volume 1.04x, range coil 8.0, 20-day move 0.1%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 62.6% over five sessions (z 1.22), off-exchange share 44.7%, relative volume 0.7x, range coil 14.0, 20-day move 3.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$335M"
+     "$11M"
     ],
     [
      "DPI z",
-     "2.32"
+     "1.22"
     ],
     [
      "Off-exchange share",
-     "32.9%"
+     "44.7%"
     ],
     [
      "Short interest",
@@ -283,30 +163,22 @@
   }
  ],
  "funnel": {
-  "finra_symbols": 8283,
-  "tape_symbols": 2957,
-  "joined_symbols": 2893,
-  "latest_session": "2026-12-03",
-  "liquid": 1189,
+  "finra_symbols": 8285,
+  "tape_symbols": 3050,
+  "joined_symbols": 2981,
+  "latest_session": "2026-12-04",
+  "liquid": 1224,
   "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 616,
-  "scored": 572,
+  "excluded_wrong_direction": 642,
+  "scored": 581,
   "min_score": 61,
-  "passed": 7,
-  "max": 66.0,
-  "p99": 61.289999999999964,
-  "p95": 56.0,
+  "passed": 4,
+  "max": 64.0,
+  "p99": 59.0,
+  "p95": 55.0,
   "p90": 53.0,
-  "median": 46.0,
+  "median": 45.0,
   "top": [
-   {
-    "symbol": "BWLP",
-    "score": 66
-   },
-   {
-    "symbol": "BANF",
-    "score": 64
-   },
    {
     "symbol": "AMPH",
     "score": 64
@@ -320,32 +192,40 @@
     "score": 62
    },
    {
-    "symbol": "B",
-    "score": 62
-   },
-   {
-    "symbol": "D",
+    "symbol": "BWLP",
     "score": 61
    },
    {
-    "symbol": "DDOG",
+    "symbol": "BCS",
     "score": 60
    },
    {
-    "symbol": "BAM",
-    "score": 60
+    "symbol": "FMX",
+    "score": 59
    },
    {
-    "symbol": "ENSG",
-    "score": 60
+    "symbol": "FBIZ",
+    "score": 59
+   },
+   {
+    "symbol": "CLS",
+    "score": 59
+   },
+   {
+    "symbol": "FNGD",
+    "score": 58
+   },
+   {
+    "symbol": "CHPT",
+    "score": 58
    }
   ],
-  "rvol_z_available": 572,
+  "rvol_z_available": 581,
   "block_trend_wired": false,
   "panel_sessions": 139,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14135,
-  "etfs_excluded": 5852
+  "finra_symbols_before_etf_exclusion": 14141,
+  "etfs_excluded": 5856
  },
- "generated_at": "2026-12-04T11:45:29.807020+00:00"
+ "generated_at": "2026-12-05T04:38:07.477232+00:00"
 }
