@@ -4,7 +4,7 @@
   {
    "ticker": "POWI",
    "name": "POWER INTEGRATIONS, INC.",
-   "score": 59,
+   "score": 60,
    "why": [
     {
      "k": "case",
@@ -84,7 +84,7 @@
      {
       "label": "Solvency",
       "need": "Altman Z over 1.8",
-      "value": 17.14574430345193,
+      "value": 17.053913387509734,
       "ok": true,
       "field": null,
       "note": null,
@@ -201,11 +201,11 @@
     {
      "k": "case",
      "t": "Strongest on valuation gap.",
-     "d": "It scores 78 out of 100 there, its highest component.",
+     "d": "It scores 83 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.valuation_gap",
-       "shown": "78"
+       "shown": "83"
       },
       {
        "field": "component scale",
@@ -216,7 +216,7 @@
     {
      "k": "counter",
      "t": "Middling on valuation.",
-     "d": "EV/EBIT of 8.2x, in the 28th percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
+     "d": "EV/EBIT of 8.2x, in the 23rd percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
      "vals": [
       {
        "field": "ev_ebit",
@@ -224,18 +224,18 @@
       },
       {
        "field": "ev_sales_percentile_5y",
-       "shown": "28"
+       "shown": "23"
       }
      ]
     },
     {
      "k": "counter",
      "t": "Weakest on technical base.",
-     "d": "It scores 4 out of 100 there, its lowest component.",
+     "d": "It scores 0 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.technical_base",
-       "shown": "4"
+       "shown": "0"
       },
       {
        "field": "component scale",
@@ -273,7 +273,7 @@
      {
       "label": "Solvency",
       "need": "Altman Z over 1.8",
-      "value": 4.062878379993899,
+      "value": 3.982263682082878,
       "ok": true,
       "field": null,
       "note": null,
@@ -332,21 +332,21 @@
     "passed": 3,
     "summary": "3 of 3 checked, 2 cannot be"
    },
-   "dd": -67,
+   "dd": -69,
    "upside": 2.7,
    "rev": 8.5,
    "gm": 0,
    "fcf": 0.8,
    "runway": 99,
-   "evs": 28,
-   "z": 4.1,
+   "evs": 23,
+   "z": 4.0,
    "ev": 8.2,
    "comp": [
-    78,
+    83,
     72,
     28,
     65,
-    4
+    0
    ],
    "legs": [
     [
@@ -362,11 +362,11 @@
      "48% of the move"
     ]
    ],
-   "note": "<p>Down -67% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
+   "note": "<p>Down -69% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
    "facts": [
     [
      "Altman Z",
-     "4.1"
+     "4.0"
     ],
     [
      "FCF runway",
@@ -390,11 +390,11 @@
     {
      "k": "case",
      "t": "Strongest on durability.",
-     "d": "It scores 97 out of 100 there, its highest component.",
+     "d": "It scores 98 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.durability",
-       "shown": "97"
+       "shown": "98"
       },
       {
        "field": "component scale",
@@ -405,15 +405,15 @@
     {
      "k": "counter",
      "t": "Cheap outright, expensive against itself.",
-     "d": "EV/EBIT of 7.8x, in the 52nd percentile of its own five years. A low multiple, but the name has usually traded lower still, so its own history argues the other way.",
+     "d": "EV/EBIT of 8.0x, in the 56th percentile of its own five years. A low multiple, but the name has usually traded lower still, so its own history argues the other way.",
      "vals": [
       {
        "field": "ev_ebit",
-       "shown": "7.8"
+       "shown": "8.0"
       },
       {
        "field": "ev_sales_percentile_5y",
-       "shown": "52"
+       "shown": "56"
       }
      ]
     },
@@ -450,7 +450,7 @@
      {
       "label": "Solvency",
       "need": "Altman Z over 1.8",
-      "value": 5.89557859341218,
+      "value": 5.983971583279253,
       "ok": true,
       "field": null,
       "note": null,
@@ -509,21 +509,21 @@
     "passed": 4,
     "summary": "4 of 4 checked, 1 cannot be"
    },
-   "dd": -52,
+   "dd": -51,
    "upside": 2.7,
    "rev": 10.4,
    "gm": 38,
    "fcf": 17.2,
    "runway": 99,
-   "evs": 52,
-   "z": 5.9,
-   "ev": 7.8,
+   "evs": 56,
+   "z": 6.0,
+   "ev": 8.0,
    "comp": [
-    58,
-    97,
+    53,
+    98,
     40,
     6,
-    24
+    29
    ],
    "legs": [
     [
@@ -539,11 +539,11 @@
      "48% of the move"
     ]
    ],
-   "note": "<p>Down -52% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> derivation warnings.</p>",
+   "note": "<p>Down -51% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> derivation warnings.</p>",
    "facts": [
     [
      "Altman Z",
-     "5.9"
+     "6.0"
     ],
     [
      "FCF runway",
@@ -558,66 +558,238 @@
      "general"
     ]
    ]
+  },
+  {
+   "ticker": "BPOP",
+   "name": "POPULAR, INC.",
+   "score": 50,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on durability.",
+     "d": "It scores 74 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.durability",
+       "shown": "74"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Cheap outright, expensive against itself.",
+     "d": "EV/EBIT of 4.3x, in the 82nd percentile of its own five years. A low multiple, but the name has usually traded lower still, so its own history argues the other way.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "4.3"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "82"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 20 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "20"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The solvency check could not run.",
+     "d": "Altman was fitted on manufacturers and does not apply here.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The gross margin holding check could not run.",
+     "d": "Gross profit is not tagged.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": "Altman was fitted on manufacturers and does not apply here",
+      "check": "solvency",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": 0.10296324903916289,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 6.193665898387768,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 0.0,
+      "ok": null,
+      "field": null,
+      "note": "gross profit is not tagged",
+      "check": "gross margin holding",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 2,
+    "total": 5,
+    "unchecked": 3,
+    "passed": 2,
+    "summary": "2 of 2 checked, 3 cannot be"
+   },
+   "dd": -51,
+   "upside": 2.7,
+   "rev": 6.2,
+   "gm": 0,
+   "fcf": 21.3,
+   "runway": 99,
+   "evs": 82,
+   "z": 0.3,
+   "ev": 4.3,
+   "comp": [
+    50,
+    74,
+    38,
+    57,
+    20
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -51% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "n/a"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "0.1x"
+    ],
+    [
+     "Sector",
+     "financial"
+    ]
+   ]
   }
  ],
  "stats": {
-  "n": 3,
-  "mean": 54.7,
-  "median": 54,
-  "min": 51,
-  "max": 59,
-  "rows_emitted": 3
+  "n": 4,
+  "mean": 53.8,
+  "median": 52.5,
+  "min": 50,
+  "max": 60,
+  "rows_emitted": 4
  },
  "changes": {
   "first_run": false,
-  "since": "2026-11-22T21:16:38.725718+00:00",
-  "joined": [],
-  "dropped": [
-   {
-    "ticker": "MAA",
-    "prev_score": 60,
-    "reason": "drawdown 0% outside the -50% to -85% band"
-   },
+  "since": "2026-11-29T22:09:56.712880+00:00",
+  "joined": [
    {
     "ticker": "BPOP",
-    "prev_score": 50,
-    "reason": "drawdown -49% outside the -50% to -85% band"
-   },
-   {
-    "ticker": "PEGA",
-    "prev_score": 50,
-    "reason": "scored 47, under the cut of 50 \u2014 it failed no gate"
+    "score": 50
    }
   ],
+  "dropped": [],
   "moved": [
    {
     "ticker": "POWI",
-    "from": 60,
-    "to": 59,
-    "delta": -1
-   },
-   {
-    "ticker": "AMR",
-    "from": 55,
-    "to": 54,
-    "delta": -1
+    "from": 59,
+    "to": 60,
+    "delta": 1
    }
   ]
  },
  "funnel": {
-  "universe": 1433,
-  "built": 1433,
-  "data_gated": 686,
-  "business_gated": 735,
+  "universe": 1430,
+  "built": 1430,
+  "data_gated": 684,
+  "business_gated": 733,
   "near_miss": 9,
-  "passed": 3
+  "passed": 4
  },
  "counts": {
-  "universe": 1433,
-  "passed": 3,
+  "universe": 1430,
+  "passed": 4,
   "near_miss": 9,
-  "gated": 1421,
+  "gated": 1417,
   "min_score": 50
  },
- "generated_at": "2026-11-29T22:09:56.712880+00:00"
+ "generated_at": "2026-12-06T22:16:08.271008+00:00"
 }
