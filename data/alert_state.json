@@ -125,8 +125,8 @@
    "body": "411 days past peak, beyond the 383-day average."
   },
   "btc_cycle_drawdown": {
-   "on": "2026-11-21",
-   "body": "Drawdown passed -50%, a prior-cycle trough zone."
+   "on": "2026-12-06",
+   "body": "Drawdown passed -65%, a prior-cycle trough zone."
   },
   "btc_cycle_412": {
    "on": "2026-11-21",
@@ -187,48 +187,43 @@
   "btc_cycle_426": {
    "on": "2026-12-05",
    "body": "426 days past peak, beyond the 383-day average."
+  },
+  "btc_cycle_427": {
+   "on": "2026-12-06",
+   "body": "427 days past peak, beyond the 383-day average."
   }
  },
- "last_digest": "2026-11-22",
+ "last_digest": "2026-12-06",
  "last_top": {
   "darkpool": [
-   "BANF",
-   "HSY",
-   "FELE",
-   "JBS",
-   "EPRT",
-   "CWH"
+   "AMPH",
+   "EQT",
+   "AAUC",
+   "BWLP"
   ],
   "dividend": [
-   "WMS",
-   "MZTI",
    "KNSL",
+   "MZTI",
    "AOS",
-   "POOL",
    "MORN",
-   "G",
-   "DLB",
-   "BAH"
+   "DLB"
   ],
   "recovery": [
-   "MAA",
    "POWI",
    "AMR",
-   "LRN",
-   "BPOP",
-   "PEGA"
+   "LRN"
   ],
   "value": [
    "KNSL",
-   "CRUS",
    "SF",
    "MA",
    "ADSK",
    "AXP",
    "MU",
    "RL",
-   "CHKP",
-   "CINF"
+   "META",
+   "CINF",
+   "MSFT"
   ]
  }
 }
