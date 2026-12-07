@@ -125,8 +125,8 @@
    "body": "411 days past peak, beyond the 383-day average."
   },
   "btc_cycle_drawdown": {
-   "on": "2026-12-06",
-   "body": "Drawdown passed -65%, a prior-cycle trough zone."
+   "on": "2026-12-07",
+   "body": "Drawdown passed -50%, a prior-cycle trough zone."
   },
   "btc_cycle_412": {
    "on": "2026-11-21",
@@ -191,6 +191,10 @@
   "btc_cycle_427": {
    "on": "2026-12-06",
    "body": "427 days past peak, beyond the 383-day average."
+  },
+  "btc_cycle_428": {
+   "on": "2026-12-07",
+   "body": "428 days past peak, beyond the 383-day average."
   }
  },
  "last_digest": "2026-12-06",
