@@ -2,118 +2,38 @@
  "engine": "darkpool",
  "rows": [
   {
-   "ticker": "EQT",
-   "name": "EQT Corp",
-   "score": 63,
-   "dpi": 68.7,
-   "dpiz": 2.22,
-   "oe": 39.6,
-   "rvol": 1.15,
-   "coil": 3,
-   "drift": 1.7,
+   "ticker": "SXC",
+   "name": "SunCoke Energy, Inc.",
+   "score": 72,
+   "dpi": 55.6,
+   "dpiz": 3.38,
+   "oe": 30.7,
+   "rvol": 1.31,
+   "coil": 13,
+   "drift": 1.6,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    80,
-    69,
-    null,
-    55,
-    3,
-    90
-   ],
-   "note": "<p>DPI 68.7% over five sessions (z 2.22), off-exchange share 39.6%, relative volume 1.15x, range coil 3.0, 20-day move 1.7%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$367M"
-    ],
-    [
-     "DPI z",
-     "2.22"
-    ],
-    [
-     "Off-exchange share",
-     "39.6%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "ENSG",
-   "name": "ENSIGN GROUP, INC",
-   "score": 62,
-   "dpi": 57.0,
-   "dpiz": 1.57,
-   "oe": 42.1,
-   "rvol": 1.35,
-   "coil": 8,
-   "drift": 6.5,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    73,
-    78,
-    null,
-    66,
-    8,
-    61
-   ],
-   "note": "<p>DPI 57.0% over five sessions (z 1.57), off-exchange share 42.1%, relative volume 1.35x, range coil 8.0, 20-day move 6.5%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$59M"
-    ],
-    [
-     "DPI z",
-     "1.57"
-    ],
-    [
-     "Off-exchange share",
-     "42.1%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "BWLP",
-   "name": "BW LPG Ltd",
-   "score": 62,
-   "dpi": 61.6,
-   "dpiz": 1.07,
-   "oe": 43.4,
-   "rvol": 1.63,
-   "coil": 14,
-   "drift": 5.9,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    66,
+    89,
     79,
     null,
-    68,
-    14,
-    64
+    67,
+    13,
+    91
    ],
-   "note": "<p>DPI 61.6% over five sessions (z 1.07), off-exchange share 43.4%, relative volume 1.63x, range coil 14.0, 20-day move 5.9%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 55.6% over five sessions (z 3.38), off-exchange share 30.7%, relative volume 1.31x, range coil 13.0, 20-day move 1.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$12M"
+     "$10M"
     ],
     [
      "DPI z",
-     "1.07"
+     "3.38"
     ],
     [
      "Off-exchange share",
-     "43.4%"
+     "30.7%"
     ],
     [
      "Short interest",
@@ -122,38 +42,78 @@
    ]
   },
   {
-   "ticker": "ESNT",
-   "name": "Essent Group Ltd.",
-   "score": 61,
-   "dpi": 69.7,
-   "dpiz": 1.62,
-   "oe": 32.4,
-   "rvol": 1.24,
-   "coil": 14,
-   "drift": 3.1,
+   "ticker": "OC",
+   "name": "Owens Corning",
+   "score": 69,
+   "dpi": 67.0,
+   "dpiz": 1.46,
+   "oe": 44.8,
+   "rvol": 3.5,
+   "coil": 0,
+   "drift": 3.3,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    73,
-    66,
+    71,
+    86,
     null,
-    58,
-    14,
-    81
+    96,
+    0,
+    80
    ],
-   "note": "<p>DPI 69.7% over five sessions (z 1.62), off-exchange share 32.4%, relative volume 1.24x, range coil 14.0, 20-day move 3.1%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 67.0% over five sessions (z 1.46), off-exchange share 44.8%, relative volume 3.5x, range coil 0.0, 20-day move 3.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$41M"
+     "$143M"
     ],
     [
      "DPI z",
-     "1.62"
+     "1.46"
     ],
     [
      "Off-exchange share",
-     "32.4%"
+     "44.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "INVA",
+   "name": "Innoviva, Inc.",
+   "score": 68,
+   "dpi": 66.7,
+   "dpiz": 3.06,
+   "oe": 44.6,
+   "rvol": 0.97,
+   "coil": 0,
+   "drift": 0.9,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    87,
+    84,
+    null,
+    48,
+    0,
+    95
+   ],
+   "note": "<p>DPI 66.7% over five sessions (z 3.06), off-exchange share 44.6%, relative volume 0.97x, range coil 0.0, 20-day move 0.9%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$16M"
+    ],
+    [
+     "DPI z",
+     "3.06"
+    ],
+    [
+     "Off-exchange share",
+     "44.6%"
     ],
     [
      "Short interest",
@@ -164,24 +124,24 @@
   {
    "ticker": "AMPH",
    "name": "Amphastar Pharmaceuticals, Inc.",
-   "score": 61,
-   "dpi": 84.4,
-   "dpiz": 2.78,
-   "oe": 41.5,
-   "rvol": 0.8,
+   "score": 66,
+   "dpi": 83.7,
+   "dpiz": 2.54,
+   "oe": 46.3,
+   "rvol": 0.92,
    "coil": 0,
-   "drift": 3.3,
+   "drift": 1.1,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    85,
-    67,
+    83,
+    81,
     null,
-    41,
+    45,
     0,
-    80
+    94
    ],
-   "note": "<p>DPI 84.4% over five sessions (z 2.78), off-exchange share 41.5%, relative volume 0.8x, range coil 0.0, 20-day move 3.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 83.7% over five sessions (z 2.54), off-exchange share 46.3%, relative volume 0.92x, range coil 0.0, 20-day move 1.1%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
@@ -189,11 +149,11 @@
     ],
     [
      "DPI z",
-     "2.78"
+     "2.54"
     ],
     [
      "Off-exchange share",
-     "41.5%"
+     "46.3%"
     ],
     [
      "Short interest",
@@ -202,38 +162,558 @@
    ]
   },
   {
-   "ticker": "BCS",
-   "name": "BARCLAYS PLC",
-   "score": 61,
-   "dpi": 58.9,
-   "dpiz": 1.82,
-   "oe": 40.9,
-   "rvol": 1.27,
-   "coil": 0,
-   "drift": -3.9,
+   "ticker": "SLN",
+   "name": "Silence Therapeutics plc",
+   "score": 65,
+   "dpi": 38.7,
+   "dpiz": 0.52,
+   "oe": 43.8,
+   "rvol": 2.04,
+   "coil": 87,
+   "drift": 1.0,
    "si": null,
-   "state": "Accumulation",
+   "state": "Neutral",
    "comp": [
-    76,
-    71,
+    58,
+    51,
     null,
-    60,
-    0,
-    77
+    57,
+    87,
+    94
    ],
-   "note": "<p>DPI 58.9% over five sessions (z 1.82), off-exchange share 40.9%, relative volume 1.27x, range coil 0.0, 20-day move -3.9%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 38.7% over five sessions (z 0.52), off-exchange share 43.8%, relative volume 2.04x, range coil 87.0, 20-day move 1.0%. Read: Neutral.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$106M"
+     "$22M"
     ],
     [
      "DPI z",
-     "1.82"
+     "0.52"
     ],
     [
      "Off-exchange share",
-     "40.9%"
+     "43.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "GDDY",
+   "name": "GoDaddy Inc.",
+   "score": 65,
+   "dpi": 71.9,
+   "dpiz": 1.34,
+   "oe": 43.8,
+   "rvol": 8.02,
+   "coil": 6,
+   "drift": -10.1,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    70,
+    87,
+    null,
+    99,
+    6,
+    39
+   ],
+   "note": "<p>DPI 71.9% over five sessions (z 1.34), off-exchange share 43.8%, relative volume 8.02x, range coil 6.0, 20-day move -10.1%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$228M"
+    ],
+    [
+     "DPI z",
+     "1.34"
+    ],
+    [
+     "Off-exchange share",
+     "43.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "T",
+   "name": "AT&T INC.",
+   "score": 64,
+   "dpi": 54.5,
+   "dpiz": 1.91,
+   "oe": 48.7,
+   "rvol": 1.7,
+   "coil": 2,
+   "drift": 5.0,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    77,
+    76,
+    null,
+    75,
+    2,
+    70
+   ],
+   "note": "<p>DPI 54.5% over five sessions (z 1.91), off-exchange share 48.7%, relative volume 1.7x, range coil 2.0, 20-day move 5.0%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$1,022M"
+    ],
+    [
+     "DPI z",
+     "1.91"
+    ],
+    [
+     "Off-exchange share",
+     "48.7%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "IVZ",
+   "name": "Invesco Ltd.",
+   "score": 64,
+   "dpi": 69.6,
+   "dpiz": 2.71,
+   "oe": 35.8,
+   "rvol": 1.1,
+   "coil": 0,
+   "drift": -0.3,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    84,
+    67,
+    null,
+    55,
+    0,
+    98
+   ],
+   "note": "<p>DPI 69.6% over five sessions (z 2.71), off-exchange share 35.8%, relative volume 1.1x, range coil 0.0, 20-day move -0.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$155M"
+    ],
+    [
+     "DPI z",
+     "2.71"
+    ],
+    [
+     "Off-exchange share",
+     "35.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "SU",
+   "name": "SUNCOR ENERGY INC",
+   "score": 64,
+   "dpi": 51.2,
+   "dpiz": 2.14,
+   "oe": 30.7,
+   "rvol": 1.19,
+   "coil": 13,
+   "drift": 1.6,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    79,
+    67,
+    null,
+    55,
+    13,
+    91
+   ],
+   "note": "<p>DPI 51.2% over five sessions (z 2.14), off-exchange share 30.7%, relative volume 1.19x, range coil 13.0, 20-day move 1.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$289M"
+    ],
+    [
+     "DPI z",
+     "2.14"
+    ],
+    [
+     "Off-exchange share",
+     "30.7%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "MHO",
+   "name": "M/I HOMES, INC.",
+   "score": 64,
+   "dpi": 74.8,
+   "dpiz": 1.99,
+   "oe": 36.9,
+   "rvol": 2.01,
+   "coil": 3,
+   "drift": -5.3,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    78,
+    74,
+    null,
+    79,
+    3,
+    68
+   ],
+   "note": "<p>DPI 74.8% over five sessions (z 1.99), off-exchange share 36.9%, relative volume 2.01x, range coil 3.0, 20-day move -5.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$34M"
+    ],
+    [
+     "DPI z",
+     "1.99"
+    ],
+    [
+     "Off-exchange share",
+     "36.9%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "CRL",
+   "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+   "score": 63,
+   "dpi": 73.6,
+   "dpiz": 1.75,
+   "oe": 40.6,
+   "rvol": 2.77,
+   "coil": 11,
+   "drift": -3.3,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    75,
+    57,
+    null,
+    91,
+    11,
+    80
+   ],
+   "note": "<p>DPI 73.6% over five sessions (z 1.75), off-exchange share 40.6%, relative volume 2.77x, range coil 11.0, 20-day move -3.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$311M"
+    ],
+    [
+     "DPI z",
+     "1.75"
+    ],
+    [
+     "Off-exchange share",
+     "40.6%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "ENSG",
+   "name": "ENSIGN GROUP, INC",
+   "score": 63,
+   "dpi": 57.8,
+   "dpiz": 1.7,
+   "oe": 42.4,
+   "rvol": 1.51,
+   "coil": 7,
+   "drift": 6.3,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    74,
+    78,
+    null,
+    71,
+    7,
+    62
+   ],
+   "note": "<p>DPI 57.8% over five sessions (z 1.7), off-exchange share 42.4%, relative volume 1.51x, range coil 7.0, 20-day move 6.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$61M"
+    ],
+    [
+     "DPI z",
+     "1.7"
+    ],
+    [
+     "Off-exchange share",
+     "42.4%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "BHC",
+   "name": "Bausch Health Companies Inc.",
+   "score": 62,
+   "dpi": 59.7,
+   "dpiz": 1.54,
+   "oe": 45.8,
+   "rvol": 0.71,
+   "coil": 7,
+   "drift": 5.2,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    72,
+    89,
+    null,
+    46,
+    7,
+    69
+   ],
+   "note": "<p>DPI 59.7% over five sessions (z 1.54), off-exchange share 45.8%, relative volume 0.71x, range coil 7.0, 20-day move 5.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$30M"
+    ],
+    [
+     "DPI z",
+     "1.54"
+    ],
+    [
+     "Off-exchange share",
+     "45.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "GAB",
+   "name": "GABELLI EQUITY TRUST INC",
+   "score": 62,
+   "dpi": 59.0,
+   "dpiz": 2.47,
+   "oe": 60.1,
+   "rvol": 1.07,
+   "coil": 0,
+   "drift": 0.0,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    82,
+    62,
+    null,
+    51,
+    0,
+    100
+   ],
+   "note": "<p>DPI 59.0% over five sessions (z 2.47), off-exchange share 60.1%, relative volume 1.07x, range coil 0.0, 20-day move 0.0%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$5M"
+    ],
+    [
+     "DPI z",
+     "2.47"
+    ],
+    [
+     "Off-exchange share",
+     "60.1%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "NOK",
+   "name": "NOKIA CORP",
+   "score": 62,
+   "dpi": 55.5,
+   "dpiz": 2.67,
+   "oe": 50.9,
+   "rvol": 0.83,
+   "coil": 9,
+   "drift": -4.2,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    84,
+    69,
+    null,
+    45,
+    9,
+    75
+   ],
+   "note": "<p>DPI 55.5% over five sessions (z 2.67), off-exchange share 50.9%, relative volume 0.83x, range coil 9.0, 20-day move -4.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$475M"
+    ],
+    [
+     "DPI z",
+     "2.67"
+    ],
+    [
+     "Off-exchange share",
+     "50.9%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "AFL",
+   "name": "AFLAC INC",
+   "score": 61,
+   "dpi": 66.3,
+   "dpiz": 1.76,
+   "oe": 32.3,
+   "rvol": 1.17,
+   "coil": 1,
+   "drift": -0.2,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    75,
+    63,
+    null,
+    58,
+    1,
+    99
+   ],
+   "note": "<p>DPI 66.3% over five sessions (z 1.76), off-exchange share 32.3%, relative volume 1.17x, range coil 1.0, 20-day move -0.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$238M"
+    ],
+    [
+     "DPI z",
+     "1.76"
+    ],
+    [
+     "Off-exchange share",
+     "32.3%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "PAX",
+   "name": "Patria Investments Ltd",
+   "score": 61,
+   "dpi": 46.6,
+   "dpiz": 0.41,
+   "oe": 47.0,
+   "rvol": 1.78,
+   "coil": 0,
+   "drift": -2.3,
+   "si": null,
+   "state": "Neutral",
+   "comp": [
+    56,
+    84,
+    null,
+    76,
+    0,
+    86
+   ],
+   "note": "<p>DPI 46.6% over five sessions (z 0.41), off-exchange share 47.0%, relative volume 1.78x, range coil 0.0, 20-day move -2.3%. Read: Neutral.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$12M"
+    ],
+    [
+     "DPI z",
+     "0.41"
+    ],
+    [
+     "Off-exchange share",
+     "47.0%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "INFY",
+   "name": "Infosys Ltd",
+   "score": 61,
+   "dpi": 64.4,
+   "dpiz": 1.54,
+   "oe": 49.6,
+   "rvol": 1.49,
+   "coil": 7,
+   "drift": 9.3,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    72,
+    79,
+    null,
+    72,
+    7,
+    44
+   ],
+   "note": "<p>DPI 64.4% over five sessions (z 1.54), off-exchange share 49.6%, relative volume 1.49x, range coil 7.0, 20-day move 9.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$183M"
+    ],
+    [
+     "DPI z",
+     "1.54"
+    ],
+    [
+     "Off-exchange share",
+     "49.6%"
     ],
     [
      "Short interest",
@@ -243,69 +723,69 @@
   }
  ],
  "funnel": {
-  "finra_symbols": 8275,
-  "tape_symbols": 2803,
-  "joined_symbols": 2738,
-  "latest_session": "2026-12-07",
-  "liquid": 1121,
-  "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 600,
-  "scored": 520,
+  "finra_symbols": 8268,
+  "tape_symbols": 7160,
+  "joined_symbols": 7002,
+  "latest_session": "2026-12-08",
+  "liquid": 2816,
+  "excluded_uncomputable": 2,
+  "excluded_wrong_direction": 1559,
+  "scored": 1255,
   "min_score": 61,
-  "passed": 6,
-  "max": 63.0,
-  "p99": 60.809999999999945,
-  "p95": 58.0,
+  "passed": 18,
+  "max": 72.0,
+  "p99": 62.0,
+  "p95": 57.0,
   "p90": 55.0,
   "median": 47.0,
   "top": [
    {
-    "symbol": "EQT",
-    "score": 63
+    "symbol": "SXC",
+    "score": 72
    },
    {
-    "symbol": "ENSG",
-    "score": 62
+    "symbol": "OC",
+    "score": 69
    },
    {
-    "symbol": "BWLP",
-    "score": 62
-   },
-   {
-    "symbol": "ESNT",
-    "score": 61
+    "symbol": "INVA",
+    "score": 68
    },
    {
     "symbol": "AMPH",
-    "score": 61
+    "score": 66
    },
    {
-    "symbol": "BCS",
-    "score": 61
+    "symbol": "SLN",
+    "score": 65
    },
    {
-    "symbol": "FDX",
-    "score": 60
+    "symbol": "GDDY",
+    "score": 65
    },
    {
-    "symbol": "EXE",
-    "score": 60
+    "symbol": "T",
+    "score": 64
    },
    {
-    "symbol": "ERIE",
-    "score": 60
+    "symbol": "IVZ",
+    "score": 64
    },
    {
-    "symbol": "AYA",
-    "score": 60
+    "symbol": "SU",
+    "score": 64
+   },
+   {
+    "symbol": "MHO",
+    "score": 64
    }
   ],
-  "rvol_z_available": 520,
+  "rvol_z_available": 1253,
   "block_trend_wired": false,
   "panel_sessions": 137,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14136,
-  "etfs_excluded": 5861
+  "finra_symbols_before_etf_exclusion": 14132,
+  "etfs_excluded": 5864
  },
- "generated_at": "2026-12-08T08:26:53.556348+00:00"
+ "generated_at": "2026-12-09T08:13:16.804119+00:00"
 }

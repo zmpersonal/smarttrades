@@ -1,22 +1,22 @@
 {
  "engine": "recession",
  "oas": {
-  "level": 3.55,
+  "level": 3.63,
   "band": "normal",
   "level_score": 20,
-  "percentile_in_window": 93.2,
-  "vs_200d": 0.59,
+  "percentile_in_window": 95.0,
+  "vs_200d": 0.67,
   "above_200d": true,
-  "change_1m": 0.23,
-  "change_3m": 0.87,
-  "momentum_score": 37.0,
+  "change_1m": 0.21,
+  "change_3m": 0.95,
+  "momentum_score": 37.9,
   "caveat": "Percentile is against a 3-year FRED window, not a full cycle."
  },
  "dispersion": {
-  "dispersion": 11.48,
-  "percentile_in_window": 98.6,
-  "change_3m": 2.49,
-  "score": 98.6,
+  "dispersion": 11.47,
+  "percentile_in_window": 98.5,
+  "change_3m": 2.47,
+  "score": 98.5,
   "widening": true
  },
  "probit": {
@@ -32,41 +32,40 @@
   "score": 0.0
  },
  "uninversion": {
-  "months_since": 27.0,
+  "months_since": 27.1,
   "in_historical_window": false,
-  "score": 28.9,
+  "score": 28.7,
   "window": "6-12 months post un-inversion"
  },
  "composite": {
-  "lead_score": 36.9,
-  "stress_score": 21.5,
-  "divergence": 15.5,
+  "lead_score": 36.8,
+  "stress_score": 21.7,
+  "divergence": 15.1,
   "read": "Mixed. No clean configuration.",
   "posture": "Watch the gap. Credit early warning is active \u2014 see the flag.",
   "credit_early_warning": {
    "flag": "CREDIT EARLY WARNING",
-   "dispersion": 11.48,
-   "percentile": 98.6,
-   "change_3m": 2.49,
+   "dispersion": 11.47,
+   "percentile": 98.5,
+   "change_3m": 2.47,
    "read": "The low-quality tail is repricing while the index still looks calm. CCC-BB turns before headline HY OAS, so a calm headline here is expected rather than reassuring."
   },
   "lead_components": {
    "curve_probit": 16.9,
-   "uninversion_clock": 28.9,
-   "quality_dispersion": 98.6,
+   "uninversion_clock": 28.7,
+   "quality_dispersion": 98.5,
    "claims_trend": 0.0,
    "lei_trend": 50.0
   },
   "stress_components": {
    "oas_level": 20,
-   "oas_momentum": 37.0,
+   "oas_momentum": 37.9,
    "sahm": 0.0,
    "financial_conditions": 29.6
   }
  },
  "series": {
   "t": [
-   "2023-12-08",
    "2023-12-11",
    "2023-12-12",
    "2023-12-13",
@@ -849,10 +848,10 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-07"
   ],
   "hy": [
-   3.75,
    3.79,
    3.76,
    3.79,
@@ -1635,10 +1634,10 @@
    3.51,
    3.48,
    3.48,
-   3.55
+   3.55,
+   3.63
   ],
   "ccc": [
-   9.55,
    9.62,
    9.54,
    9.53,
@@ -2421,10 +2420,10 @@
    13.53,
    13.46,
    13.5,
-   13.58
+   13.58,
+   13.64
   ],
   "bb": [
-   2.31,
    2.34,
    2.33,
    2.37,
@@ -3207,28 +3206,29 @@
    2.06,
    2.04,
    2.04,
-   2.1
+   2.1,
+   2.17
   ]
  },
  "curve": {
   "t10y3m": {
    "value": 0.64,
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "t10y2y": {
-   "value": 0.22,
-   "date": "2026-12-07"
+   "value": 0.18,
+   "date": "2026-12-08"
   }
  },
  "as_of": {
-  "hy": "2026-12-04",
-  "bb": "2026-12-04",
-  "ccc": "2026-12-04",
-  "t10y3m": "2026-12-07",
-  "t10y2y": "2026-12-07",
+  "hy": "2026-12-07",
+  "bb": "2026-12-07",
+  "ccc": "2026-12-07",
+  "t10y3m": "2026-12-08",
+  "t10y2y": "2026-12-08",
   "sahm": "2026-11-01",
   "nfci": "2026-11-27",
   "claims": "2026-11-28"
  },
- "generated_at": "2026-12-08T08:26:55.541489+00:00"
+ "generated_at": "2026-12-09T08:13:18.148852+00:00"
 }
