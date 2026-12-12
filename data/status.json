@@ -1,9 +1,10 @@
 {
- "updated_at": "2026-12-12T12:33:25.637057+00:00",
+ "updated_at": "2026-12-12T15:01:19.377929+00:00",
  "engines": {
   "darkpool": {
    "state": "ok",
-   "at": "2026-12-12T12:32:05.591091+00:00"
+   "at": "2026-12-12T12:32:05.591091+00:00",
+   "carried": true
   },
   "dividend": {
    "state": "ok",
@@ -33,20 +34,23 @@
   "politicians": {
    "state": "not_wired",
    "detail": "Stock Watcher is dead (403 + NXDOMAIN, Sept 2026). Parse House Clerk PDFs via capitol_flow.fetch_house_ptrs, or buy Quiver. See docstring.",
-   "at": "2026-12-12T12:32:05.594518+00:00"
+   "at": "2026-12-12T12:32:05.594518+00:00",
+   "carried": true
   },
   "bitcoin": {
    "state": "ok",
-   "at": "2026-12-12T12:32:06.246475+00:00"
+   "at": "2026-12-12T15:01:19.372158+00:00"
   },
   "recession": {
    "state": "ok",
-   "at": "2026-12-12T12:33:24.644990+00:00"
+   "at": "2026-12-12T12:33:24.644990+00:00",
+   "carried": true
   },
   "details": {
    "state": "error",
    "detail": "Traceback (most recent call last):\n  File \"/home/runner/work/smarttrades/smarttrades/run_all.py\", line 717, in main\n    write(name, RUNNERS[name]())\n                ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/smarttrades/smarttrades/run_all.py\", line 437, in run_details\n    ohlcv = load_ohlcv(sorted(symbols))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: every one of 38 symbols failed \u2014 source is down, not a data gap\n",
-   "at": "2026-12-12T12:33:25.552487+00:00"
+   "at": "2026-12-12T12:33:25.552487+00:00",
+   "carried": true
   }
  }
 }
