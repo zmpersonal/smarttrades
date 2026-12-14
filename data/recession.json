@@ -34,13 +34,13 @@
  "uninversion": {
   "months_since": 27.2,
   "in_historical_window": false,
-  "score": 28.3,
+  "score": 28.1,
   "window": "6-12 months post un-inversion"
  },
  "composite": {
   "lead_score": 37.6,
   "stress_score": 27.0,
-  "divergence": 10.6,
+  "divergence": 10.5,
   "read": "Mixed. No clean configuration.",
   "posture": "Watch the gap. Credit early warning is active \u2014 see the flag.",
   "credit_early_warning": {
@@ -52,7 +52,7 @@
   },
   "lead_components": {
    "curve_probit": 19.2,
-   "uninversion_clock": 28.3,
+   "uninversion_clock": 28.1,
    "quality_dispersion": 99.0,
    "claims_trend": 0.0,
    "lei_trend": 50.0
@@ -3238,5 +3238,5 @@
   "nfci": "2026-12-04",
   "claims": "2026-12-05"
  },
- "generated_at": "2026-12-12T12:33:24.642764+00:00"
+ "generated_at": "2026-12-14T05:06:09.117281+00:00"
 }

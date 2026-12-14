@@ -42,46 +42,6 @@
    ]
   },
   {
-   "ticker": "GDDY",
-   "name": "GoDaddy Inc.",
-   "score": 66,
-   "dpi": 82.7,
-   "dpiz": 2.46,
-   "oe": 51.3,
-   "rvol": 1.69,
-   "coil": 0,
-   "drift": -8.4,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    82,
-    94,
-    null,
-    61,
-    0,
-    49
-   ],
-   "note": "<p>DPI 82.7% over five sessions (z 2.46), off-exchange share 51.3%, relative volume 1.69x, range coil 0.0, 20-day move -8.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$269M"
-    ],
-    [
-     "DPI z",
-     "2.46"
-    ],
-    [
-     "Off-exchange share",
-     "51.3%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
    "ticker": "BHC",
    "name": "Bausch Health Companies Inc.",
    "score": 64,
@@ -202,38 +162,38 @@
    ]
   },
   {
-   "ticker": "AMPL",
-   "name": "Amplitude, Inc.",
+   "ticker": "ENSG",
+   "name": "ENSIGN GROUP, INC",
    "score": 61,
-   "dpi": 64.4,
-   "dpiz": 2.25,
-   "oe": 44.4,
-   "rvol": 1.21,
-   "coil": 0,
-   "drift": 6.6,
+   "dpi": 57.1,
+   "dpiz": 1.55,
+   "oe": 39.9,
+   "rvol": 1.71,
+   "coil": 5,
+   "drift": 5.2,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    80,
-    76,
+    72,
+    67,
     null,
-    57,
-    0,
-    60
+    76,
+    5,
+    69
    ],
-   "note": "<p>DPI 64.4% over five sessions (z 2.25), off-exchange share 44.4%, relative volume 1.21x, range coil 0.0, 20-day move 6.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 57.1% over five sessions (z 1.55), off-exchange share 39.9%, relative volume 1.71x, range coil 5.0, 20-day move 5.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$39M"
+     "$70M"
     ],
     [
      "DPI z",
-     "2.25"
+     "1.55"
     ],
     [
      "Off-exchange share",
-     "44.4%"
+     "39.9%"
     ],
     [
      "Short interest",
@@ -282,78 +242,38 @@
    ]
   },
   {
-   "ticker": "ENSG",
-   "name": "ENSIGN GROUP, INC",
+   "ticker": "AMPL",
+   "name": "Amplitude, Inc.",
    "score": 61,
-   "dpi": 57.1,
-   "dpiz": 1.55,
-   "oe": 39.9,
-   "rvol": 1.71,
-   "coil": 5,
-   "drift": 5.2,
+   "dpi": 64.4,
+   "dpiz": 2.25,
+   "oe": 44.4,
+   "rvol": 1.21,
+   "coil": 0,
+   "drift": 6.6,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    72,
-    67,
-    null,
+    80,
     76,
-    5,
-    69
-   ],
-   "note": "<p>DPI 57.1% over five sessions (z 1.55), off-exchange share 39.9%, relative volume 1.71x, range coil 5.0, 20-day move 5.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$70M"
-    ],
-    [
-     "DPI z",
-     "1.55"
-    ],
-    [
-     "Off-exchange share",
-     "39.9%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "EXPD",
-   "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON INC",
-   "score": 61,
-   "dpi": 69.2,
-   "dpiz": 2.66,
-   "oe": 39.3,
-   "rvol": 0.75,
-   "coil": 1,
-   "drift": 2.8,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    84,
-    67,
     null,
-    40,
-    1,
-    83
+    57,
+    0,
+    60
    ],
-   "note": "<p>DPI 69.2% over five sessions (z 2.66), off-exchange share 39.3%, relative volume 0.75x, range coil 1.0, 20-day move 2.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 64.4% over five sessions (z 2.25), off-exchange share 44.4%, relative volume 1.21x, range coil 0.0, 20-day move 6.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$276M"
+     "$39M"
     ],
     [
      "DPI z",
-     "2.66"
+     "2.25"
     ],
     [
      "Off-exchange share",
-     "39.3%"
+     "44.4%"
     ],
     [
      "Short interest",
@@ -400,19 +320,59 @@
      "not sourced"
     ]
    ]
+  },
+  {
+   "ticker": "EXPD",
+   "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON INC",
+   "score": 61,
+   "dpi": 69.2,
+   "dpiz": 2.66,
+   "oe": 39.3,
+   "rvol": 0.75,
+   "coil": 1,
+   "drift": 2.8,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    84,
+    67,
+    null,
+    40,
+    1,
+    83
+   ],
+   "note": "<p>DPI 69.2% over five sessions (z 2.66), off-exchange share 39.3%, relative volume 0.75x, range coil 1.0, 20-day move 2.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$276M"
+    ],
+    [
+     "DPI z",
+     "2.66"
+    ],
+    [
+     "Off-exchange share",
+     "39.3%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
   }
  ],
  "funnel": {
-  "finra_symbols": 8279,
-  "tape_symbols": 2733,
-  "joined_symbols": 2658,
+  "finra_symbols": 8283,
+  "tape_symbols": 2572,
+  "joined_symbols": 2503,
   "latest_session": "2026-12-11",
-  "liquid": 1085,
+  "liquid": 1030,
   "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 560,
-  "scored": 524,
+  "excluded_wrong_direction": 531,
+  "scored": 498,
   "min_score": 61,
-  "passed": 10,
+  "passed": 9,
   "max": 66.0,
   "p99": 61.0,
   "p95": 57.0,
@@ -421,10 +381,6 @@
   "top": [
    {
     "symbol": "AWR",
-    "score": 66
-   },
-   {
-    "symbol": "GDDY",
     "score": 66
    },
    {
@@ -440,7 +396,7 @@
     "score": 62
    },
    {
-    "symbol": "AMPL",
+    "symbol": "ENSG",
     "score": 61
    },
    {
@@ -448,7 +404,11 @@
     "score": 61
    },
    {
-    "symbol": "ENSG",
+    "symbol": "AMPL",
+    "score": 61
+   },
+   {
+    "symbol": "CCL",
     "score": 61
    },
    {
@@ -456,16 +416,16 @@
     "score": 61
    },
    {
-    "symbol": "CCL",
-    "score": 61
+    "symbol": "CXW",
+    "score": 60
    }
   ],
-  "rvol_z_available": 522,
+  "rvol_z_available": 496,
   "block_trend_wired": false,
-  "panel_sessions": 140,
+  "panel_sessions": 138,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14168,
-  "etfs_excluded": 5889
+  "finra_symbols_before_etf_exclusion": 14159,
+  "etfs_excluded": 5876
  },
- "generated_at": "2026-12-12T12:32:05.589956+00:00"
+ "generated_at": "2026-12-14T05:04:49.179584+00:00"
 }
