@@ -3,36 +3,36 @@
  "rows": [],
  "details": {
   "ADSK": {
-   "spot": 230.9499969482422,
-   "as_of": "2026-12-10",
+   "spot": 219.25999450683594,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 38.9,
-     "macd_hist": -2.275,
+     "rsi": 32.4,
+     "macd_hist": -2.915,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.12,
+     "stoch_rsi_k": 0.0,
      "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 30201.55320923516,
-     "trend": "accumulation"
+     "obv_slope": -18229.436760207034,
+     "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -0.54,
+     "zscore": -1.27,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.72,
+      "rsi|macd_hist": 0.73,
       "rsi|stochrsi": 0.56,
-      "rsi|obv": 0.21,
+      "rsi|obv": 0.22,
       "rsi|zscore": 0.9,
-      "macd_hist|stochrsi": 0.83,
-      "macd_hist|obv": 0.13,
+      "macd_hist|stochrsi": 0.84,
+      "macd_hist|obv": 0.14,
       "macd_hist|zscore": 0.45,
       "stochrsi|obv": 0.15,
       "stochrsi|zscore": 0.34,
@@ -51,7 +51,7 @@
         "macd_hist",
         "stochrsi"
        ],
-       "corr": 0.83
+       "corr": 0.84
       }
      ],
      "effective_signals": 3,
@@ -62,13 +62,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 13.7%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 230.9499969482422,
+    "spot": 219.25999450683594,
     "fair_value": 411.03,
     "tiers": [
      {
       "tier": "good",
       "price": 361.71,
-      "pct_from_spot": 56.6,
+      "pct_from_spot": 65.0,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -77,7 +77,7 @@
      {
       "tier": "great",
       "price": 320.6,
-      "pct_from_spot": 38.8,
+      "pct_from_spot": 46.2,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -86,7 +86,7 @@
      {
       "tier": "fantastic",
       "price": 254.84,
-      "pct_from_spot": 10.3,
+      "pct_from_spot": 16.2,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -114,26 +114,26 @@
    "news_unavailable": "ADSK: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ADSK&region=US&lang=en-US"
   },
   "AMPL": {
-   "spot": 18.549999237060547,
-   "as_of": "2026-12-10",
+   "spot": 18.94499969482422,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 55.0,
-     "macd_hist": 0.057,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.59,
-     "stoch_rsi_state": "neutral"
+     "rsi": 57.9,
+     "macd_hist": -0.075,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.08,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 189350.62239510953,
+     "obv_slope": 124818.15198666288,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 1.22,
+     "zscore": 1.34,
      "state": "normal"
     },
     "independence": {
@@ -142,11 +142,11 @@
       "rsi|stochrsi": 0.57,
       "rsi|obv": 0.3,
       "rsi|zscore": 0.95,
-      "macd_hist|stochrsi": 0.86,
+      "macd_hist|stochrsi": 0.85,
       "macd_hist|obv": 0.1,
-      "macd_hist|zscore": 0.49,
-      "stochrsi|obv": 0.17,
-      "stochrsi|zscore": 0.42,
+      "macd_hist|zscore": 0.48,
+      "stochrsi|obv": 0.18,
+      "stochrsi|zscore": 0.41,
       "obv|zscore": 0.24
      },
      "redundant_pairs": [
@@ -162,7 +162,7 @@
         "macd_hist",
         "stochrsi"
        ],
-       "corr": 0.86
+       "corr": 0.85
       }
      ],
      "effective_signals": 3,
@@ -177,40 +177,40 @@
    "news_unavailable": "AMPL: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AMPL&region=US&lang=en-US"
   },
   "AMR": {
-   "spot": 129.5500030517578,
-   "as_of": "2026-12-10",
+   "spot": 131.4600067138672,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 36.6,
-     "macd_hist": -0.274,
+     "rsi": 39.2,
+     "macd_hist": -0.231,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.43,
+     "stoch_rsi_k": 0.3,
      "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -41078.05779383139,
+     "obv_slope": -43880.612447902065,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.83,
+     "zscore": -1.53,
      "state": "normal"
     },
     "independence": {
      "correlations": {
       "rsi|macd_hist": 0.71,
-      "rsi|stochrsi": 0.62,
-      "rsi|obv": 0.29,
-      "rsi|zscore": 0.87,
-      "macd_hist|stochrsi": 0.86,
+      "rsi|stochrsi": 0.61,
+      "rsi|obv": 0.28,
+      "rsi|zscore": 0.88,
+      "macd_hist|stochrsi": 0.85,
       "macd_hist|obv": 0.19,
-      "macd_hist|zscore": 0.42,
+      "macd_hist|zscore": 0.41,
       "stochrsi|obv": 0.23,
-      "stochrsi|zscore": 0.38,
-      "obv|zscore": 0.23
+      "stochrsi|zscore": 0.37,
+      "obv|zscore": 0.22
      },
      "redundant_pairs": [
       {
@@ -218,14 +218,14 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.87
+       "corr": 0.88
       },
       {
        "pair": [
         "macd_hist",
         "stochrsi"
        ],
-       "corr": 0.86
+       "corr": 0.85
       }
      ],
      "effective_signals": 3,
@@ -236,13 +236,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 8.5%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 129.5500030517578,
+    "spot": 131.4600067138672,
     "fair_value": 71.56,
     "tiers": [
      {
       "tier": "good",
       "price": 62.97,
-      "pct_from_spot": -51.4,
+      "pct_from_spot": -52.1,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -251,7 +251,7 @@
      {
       "tier": "great",
       "price": 55.82,
-      "pct_from_spot": -56.9,
+      "pct_from_spot": -57.5,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -260,7 +260,7 @@
      {
       "tier": "fantastic",
       "price": 44.37,
-      "pct_from_spot": -65.8,
+      "pct_from_spot": -66.3,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -287,103 +287,40 @@
    "news": [],
    "news_unavailable": "AMR: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AMR&region=US&lang=en-US"
   },
-  "AMRZ": {
-   "spot": 41.75,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 48.8,
-     "macd_hist": -0.046,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.54,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -309126.31564323505,
-     "trend": "distribution"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": 0.71,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.61,
-      "rsi|stochrsi": 0.54,
-      "rsi|obv": 0.28,
-      "rsi|zscore": 0.89,
-      "macd_hist|stochrsi": 0.81,
-      "macd_hist|obv": 0.12,
-      "macd_hist|zscore": 0.44,
-      "stochrsi|obv": 0.11,
-      "stochrsi|zscore": 0.35,
-      "obv|zscore": 0.21
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.89
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.81
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fair value: five-year delivered growth is not measurable, so there is nothing to value against",
-   "solvency_basis": "Altman Z",
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "AMRZ: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AMRZ&region=US&lang=en-US"
-  },
   "AOS": {
-   "spot": 63.58000183105469,
-   "as_of": "2026-12-10",
+   "spot": 61.75,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 45.8,
-     "macd_hist": -0.327,
+     "rsi": 39.8,
+     "macd_hist": -0.565,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.07,
+     "stoch_rsi_k": 0.05,
      "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -33788.502361766354,
+     "obv_slope": -50542.33189774814,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.52,
+     "zscore": -0.06,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.67,
-      "rsi|stochrsi": 0.51,
+      "rsi|macd_hist": 0.66,
+      "rsi|stochrsi": 0.5,
       "rsi|obv": 0.28,
       "rsi|zscore": 0.89,
       "macd_hist|stochrsi": 0.84,
-      "macd_hist|obv": 0.2,
+      "macd_hist|obv": 0.19,
       "macd_hist|zscore": 0.36,
       "stochrsi|obv": 0.16,
-      "stochrsi|zscore": 0.24,
+      "stochrsi|zscore": 0.23,
       "obv|zscore": 0.17
      },
      "redundant_pairs": [
@@ -410,22 +347,22 @@
    "fair_value_basis": "reverse DCF: delivered growth 5.8%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 63.58000183105469,
+    "spot": 61.75,
     "fair_value": 77.69,
     "tiers": [
      {
       "tier": "good",
-      "price": 63.25,
-      "pct_from_spot": -0.5,
+      "price": 68.37,
+      "pct_from_spot": 10.7,
       "discount_to_fv": 12.0,
-      "anchored_on": "support level",
-      "status": "awaiting",
+      "anchored_on": "fair-value discount",
+      "status": "reached",
       "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
      },
      {
       "tier": "great",
       "price": 59.63,
-      "pct_from_spot": -6.2,
+      "pct_from_spot": -3.4,
       "discount_to_fv": 22.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -434,7 +371,7 @@
      {
       "tier": "fantastic",
       "price": 48.17,
-      "pct_from_spot": -24.2,
+      "pct_from_spot": -22.0,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -462,39 +399,39 @@
    "news_unavailable": "AOS: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AOS&region=US&lang=en-US"
   },
   "APP": {
-   "spot": 438.3699951171875,
-   "as_of": "2026-12-10",
+   "spot": 439.2449951171875,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 65.1,
-     "macd_hist": 0.686,
+     "rsi": 62.7,
+     "macd_hist": 0.338,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.82,
-     "stoch_rsi_state": "overbought"
+     "stoch_rsi_k": 0.69,
+     "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 654424.3289802778,
+     "obv_slope": 1020296.5515976703,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 1.72,
+     "zscore": 1.53,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.64,
-      "rsi|stochrsi": 0.5,
+      "rsi|macd_hist": 0.63,
+      "rsi|stochrsi": 0.51,
       "rsi|obv": 0.37,
       "rsi|zscore": 0.95,
       "macd_hist|stochrsi": 0.82,
       "macd_hist|obv": 0.19,
-      "macd_hist|zscore": 0.47,
+      "macd_hist|zscore": 0.46,
       "stochrsi|obv": 0.2,
-      "stochrsi|zscore": 0.31,
+      "stochrsi|zscore": 0.32,
       "obv|zscore": 0.28
      },
      "redundant_pairs": [
@@ -521,13 +458,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 30.4% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 438.3699951171875,
+    "spot": 439.2449951171875,
     "fair_value": 467.71,
     "tiers": [
      {
       "tier": "good",
       "price": 372.08,
-      "pct_from_spot": -15.1,
+      "pct_from_spot": -15.3,
       "discount_to_fv": 12.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -536,7 +473,7 @@
      {
       "tier": "great",
       "price": 372.08,
-      "pct_from_spot": -15.1,
+      "pct_from_spot": -15.3,
       "discount_to_fv": 22.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -545,7 +482,7 @@
      {
       "tier": "fantastic",
       "price": 289.98,
-      "pct_from_spot": -33.9,
+      "pct_from_spot": -34.0,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -572,41 +509,104 @@
    "news": [],
    "news_unavailable": "APP: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=APP&region=US&lang=en-US"
   },
-  "AXP": {
-   "spot": 302.17999267578125,
-   "as_of": "2026-12-10",
+  "AWR": {
+   "spot": 92.47000122070312,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 38.6,
-     "macd_hist": -0.802,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.45,
-     "stoch_rsi_state": "neutral"
+     "rsi": 70.8,
+     "macd_hist": 0.277,
+     "macd_cross": "bullish",
+     "stoch_rsi_k": 0.9,
+     "stoch_rsi_state": "overbought"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -113543.09530423982,
-     "trend": "distribution"
+     "obv_slope": 46873.95804390144,
+     "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.5,
+     "zscore": 1.84,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.63,
+      "rsi|macd_hist": 0.71,
+      "rsi|stochrsi": 0.61,
+      "rsi|obv": 0.29,
+      "rsi|zscore": 0.92,
+      "macd_hist|stochrsi": 0.85,
+      "macd_hist|obv": 0.16,
+      "macd_hist|zscore": 0.54,
+      "stochrsi|obv": 0.16,
+      "stochrsi|zscore": 0.42,
+      "obv|zscore": 0.25
+     },
+     "redundant_pairs": [
+      {
+       "pair": [
+        "rsi",
+        "zscore"
+       ],
+       "corr": 0.92
+      },
+      {
+       "pair": [
+        "macd_hist",
+        "stochrsi"
+       ],
+       "corr": 0.85
+      }
+     ],
+     "effective_signals": 3,
+     "note": "Pairs above 0.8 should count as one signal, not two."
+    }
+   },
+   "fair_value": null,
+   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
+   "solvency_basis": null,
+   "ladder": null,
+   "news": [],
+   "news_unavailable": "AWR: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AWR&region=US&lang=en-US"
+  },
+  "AXP": {
+   "spot": 290.2099914550781,
+   "as_of": "2026-12-15",
+   "panel": {
+    "momentum": {
+     "weight": "one signal, three readings",
+     "rsi": 30.2,
+     "macd_hist": -1.977,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.0,
+     "stoch_rsi_state": "oversold"
+    },
+    "flow": {
+     "weight": "independent",
+     "state": "confirming",
+     "obv_slope": -181724.66276741796,
+     "trend": "distribution"
+    },
+    "position": {
+     "weight": "independent",
+     "zscore": -2.69,
+     "state": "depressed"
+    },
+    "independence": {
+     "correlations": {
+      "rsi|macd_hist": 0.62,
       "rsi|stochrsi": 0.59,
-      "rsi|obv": 0.25,
+      "rsi|obv": 0.27,
       "rsi|zscore": 0.91,
       "macd_hist|stochrsi": 0.84,
-      "macd_hist|obv": 0.15,
+      "macd_hist|obv": 0.16,
       "macd_hist|zscore": 0.38,
-      "stochrsi|obv": 0.12,
+      "stochrsi|obv": 0.13,
       "stochrsi|zscore": 0.38,
-      "obv|zscore": 0.18
+      "obv|zscore": 0.19
      },
      "redundant_pairs": [
       {
@@ -636,40 +636,40 @@
    "news_unavailable": "AXP: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=AXP&region=US&lang=en-US"
   },
   "BHC": {
-   "spot": 8.460000038146973,
-   "as_of": "2026-12-10",
+   "spot": 8.675000190734863,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 51.1,
-     "macd_hist": -0.054,
+     "rsi": 54.0,
+     "macd_hist": -0.081,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.27,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.16,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 1240103.4870797424,
+     "obv_slope": 1250190.6054459559,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.93,
+     "zscore": 1.0,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.67,
-      "rsi|stochrsi": 0.41,
+      "rsi|macd_hist": 0.66,
+      "rsi|stochrsi": 0.4,
       "rsi|obv": 0.36,
       "rsi|zscore": 0.92,
       "macd_hist|stochrsi": 0.69,
       "macd_hist|obv": 0.18,
-      "macd_hist|zscore": 0.51,
+      "macd_hist|zscore": 0.5,
       "stochrsi|obv": 0.12,
-      "stochrsi|zscore": 0.17,
-      "obv|zscore": 0.32
+      "stochrsi|zscore": 0.16,
+      "obv|zscore": 0.33
      },
      "redundant_pairs": [
       {
@@ -692,40 +692,40 @@
    "news_unavailable": "BHC: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=BHC&region=US&lang=en-US"
   },
   "BPOP": {
-   "spot": 136.4199981689453,
-   "as_of": "2026-12-10",
+   "spot": 130.0399932861328,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 21.1,
-     "macd_hist": -0.797,
+     "rsi": 15.8,
+     "macd_hist": -1.271,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.07,
+     "stoch_rsi_k": 0.0,
      "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 24481.36704640421,
+     "obv_slope": 2039.0271186453897,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": -2.82,
+     "zscore": -2.9,
      "state": "depressed"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.66,
-      "rsi|stochrsi": 0.55,
-      "rsi|obv": 0.29,
-      "rsi|zscore": 0.94,
+      "rsi|macd_hist": 0.67,
+      "rsi|stochrsi": 0.56,
+      "rsi|obv": 0.3,
+      "rsi|zscore": 0.95,
       "macd_hist|stochrsi": 0.86,
-      "macd_hist|obv": 0.2,
-      "macd_hist|zscore": 0.44,
-      "stochrsi|obv": 0.19,
-      "stochrsi|zscore": 0.36,
-      "obv|zscore": 0.2
+      "macd_hist|obv": 0.21,
+      "macd_hist|zscore": 0.46,
+      "stochrsi|obv": 0.2,
+      "stochrsi|zscore": 0.38,
+      "obv|zscore": 0.22
      },
      "redundant_pairs": [
       {
@@ -733,7 +733,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.94
+       "corr": 0.95
       },
       {
        "pair": [
@@ -754,41 +754,41 @@
    "news": [],
    "news_unavailable": "BPOP: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=BPOP&region=US&lang=en-US"
   },
-  "BRSP": {
-   "spot": 3.2100000381469727,
-   "as_of": "2026-12-10",
+  "BR": {
+   "spot": 191.67999267578125,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 42.5,
-     "macd_hist": 0.019,
+     "rsi": 55.8,
+     "macd_hist": 0.657,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.8,
+     "stoch_rsi_k": 0.76,
      "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -202455.15143095385,
-     "trend": "distribution"
+     "obv_slope": 89564.12650736337,
+     "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.23,
+     "zscore": 1.06,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.4,
-      "rsi|stochrsi": 0.43,
-      "rsi|obv": 0.26,
-      "rsi|zscore": 0.89,
-      "macd_hist|stochrsi": 0.85,
-      "macd_hist|obv": 0.09,
-      "macd_hist|zscore": 0.26,
-      "stochrsi|obv": 0.12,
+      "rsi|macd_hist": 0.64,
+      "rsi|stochrsi": 0.51,
+      "rsi|obv": 0.25,
+      "rsi|zscore": 0.92,
+      "macd_hist|stochrsi": 0.79,
+      "macd_hist|obv": 0.18,
+      "macd_hist|zscore": 0.42,
+      "stochrsi|obv": 0.21,
       "stochrsi|zscore": 0.3,
-      "obv|zscore": 0.2
+      "obv|zscore": 0.16
      },
      "redundant_pairs": [
       {
@@ -796,7 +796,111 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.89
+       "corr": 0.92
+      }
+     ],
+     "effective_signals": 4,
+     "note": "Pairs above 0.8 should count as one signal, not two."
+    }
+   },
+   "fair_value": 244.63,
+   "fair_value_basis": "reverse DCF: delivered growth 8.4%, assumed WACC 9.0%, 10 years then 2.5% terminal",
+   "solvency_basis": "Altman Z",
+   "ladder": {
+    "spot": 191.67999267578125,
+    "fair_value": 244.63,
+    "tiers": [
+     {
+      "tier": "good",
+      "price": 215.27,
+      "pct_from_spot": 12.3,
+      "discount_to_fv": 12.0,
+      "anchored_on": "fair-value discount",
+      "status": "reached",
+      "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
+     },
+     {
+      "tier": "great",
+      "price": 190.81,
+      "pct_from_spot": -0.5,
+      "discount_to_fv": 22.0,
+      "anchored_on": "fair-value discount",
+      "status": "awaiting",
+      "note": "Meaningful discount, usually at a technical level or the low end of the historical multiple range. Add here."
+     },
+     {
+      "tier": "fantastic",
+      "price": 151.12,
+      "pct_from_spot": -21.2,
+      "discount_to_fv": 38.0,
+      "anchored_on": "support level",
+      "status": "awaiting",
+      "note": "Deep value or a broken thesis, and price cannot tell you which. Only act with confirmation.",
+      "confirmation": {
+       "required": true,
+       "met": null,
+       "unconfirmable": true,
+       "missing_inputs": [
+        "insider buying",
+        "estimate revisions"
+       ],
+       "checks": {
+        "solvency_intact": true,
+        "insider_buying": null,
+        "estimates_not_collapsing": null
+       },
+       "if_unmet": "Treat as a falling knife, not a discount. The tier exists to be waited for, not automatically bought.",
+       "if_unconfirmable": "Not confirmed and not refuted: insider buying, estimate revisions has no source, so the check cannot be run. Treat it as unconfirmed \u2014 the tier's whole purpose is that price alone cannot tell cheap from impaired."
+      }
+     }
+    ]
+   },
+   "news": [],
+   "news_unavailable": "BR: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=BR&region=US&lang=en-US"
+  },
+  "CGBD": {
+   "spot": 10.755000114440918,
+   "as_of": "2026-12-15",
+   "panel": {
+    "momentum": {
+     "weight": "one signal, three readings",
+     "rsi": 51.0,
+     "macd_hist": 0.013,
+     "macd_cross": "bullish",
+     "stoch_rsi_k": 0.74,
+     "stoch_rsi_state": "neutral"
+    },
+    "flow": {
+     "weight": "independent",
+     "state": "confirming",
+     "obv_slope": -108334.49310919725,
+     "trend": "distribution"
+    },
+    "position": {
+     "weight": "independent",
+     "zscore": 0.1,
+     "state": "normal"
+    },
+    "independence": {
+     "correlations": {
+      "rsi|macd_hist": 0.73,
+      "rsi|stochrsi": 0.52,
+      "rsi|obv": 0.41,
+      "rsi|zscore": 0.88,
+      "macd_hist|stochrsi": 0.85,
+      "macd_hist|obv": 0.22,
+      "macd_hist|zscore": 0.44,
+      "stochrsi|obv": 0.18,
+      "stochrsi|zscore": 0.21,
+      "obv|zscore": 0.3
+     },
+     "redundant_pairs": [
+      {
+       "pair": [
+        "rsi",
+        "zscore"
+       ],
+       "corr": 0.88
       },
       {
        "pair": [
@@ -815,43 +919,43 @@
    "solvency_basis": null,
    "ladder": null,
    "news": [],
-   "news_unavailable": "BRSP: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=BRSP&region=US&lang=en-US"
+   "news_unavailable": "CGBD: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=CGBD&region=US&lang=en-US"
   },
   "CHKP": {
-   "spot": 171.14999389648438,
-   "as_of": "2026-12-10",
+   "spot": 170.10499572753906,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 59.2,
-     "macd_hist": 0.725,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.26,
-     "stoch_rsi_state": "neutral"
+     "rsi": 57.7,
+     "macd_hist": -0.756,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.02,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 340963.4398444049,
+     "obv_slope": 343552.73473187134,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 1.58,
+     "zscore": 1.35,
      "state": "normal"
     },
     "independence": {
      "correlations": {
       "rsi|macd_hist": 0.71,
-      "rsi|stochrsi": 0.59,
-      "rsi|obv": 0.3,
+      "rsi|stochrsi": 0.56,
+      "rsi|obv": 0.29,
       "rsi|zscore": 0.94,
-      "macd_hist|stochrsi": 0.82,
+      "macd_hist|stochrsi": 0.81,
       "macd_hist|obv": 0.11,
-      "macd_hist|zscore": 0.56,
-      "stochrsi|obv": 0.12,
-      "stochrsi|zscore": 0.42,
-      "obv|zscore": 0.25
+      "macd_hist|zscore": 0.55,
+      "stochrsi|obv": 0.13,
+      "stochrsi|zscore": 0.39,
+      "obv|zscore": 0.24
      },
      "redundant_pairs": [
       {
@@ -866,7 +970,7 @@
         "macd_hist",
         "stochrsi"
        ],
-       "corr": 0.82
+       "corr": 0.81
       }
      ],
      "effective_signals": 3,
@@ -877,13 +981,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 5.7%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 171.14999389648438,
+    "spot": 170.10499572753906,
     "fair_value": 230.68,
     "tiers": [
      {
       "tier": "good",
       "price": 203.0,
-      "pct_from_spot": 18.6,
+      "pct_from_spot": 19.3,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -892,7 +996,7 @@
      {
       "tier": "great",
       "price": 179.93,
-      "pct_from_spot": 5.1,
+      "pct_from_spot": 5.8,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -901,7 +1005,7 @@
      {
       "tier": "fantastic",
       "price": 143.02,
-      "pct_from_spot": -16.4,
+      "pct_from_spot": -15.9,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -928,148 +1032,37 @@
    "news": [],
    "news_unavailable": "CHKP: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=CHKP&region=US&lang=en-US"
   },
-  "CHRW": {
-   "spot": 139.92999267578125,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 48.0,
-     "macd_hist": 0.166,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.46,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -118684.71797721228,
-     "trend": "distribution"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": -0.1,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.59,
-      "rsi|stochrsi": 0.63,
-      "rsi|obv": 0.29,
-      "rsi|zscore": 0.92,
-      "macd_hist|stochrsi": 0.81,
-      "macd_hist|obv": 0.11,
-      "macd_hist|zscore": 0.43,
-      "stochrsi|obv": 0.13,
-      "stochrsi|zscore": 0.45,
-      "obv|zscore": 0.23
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.92
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.81
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": 88.91,
-   "fair_value_basis": "reverse DCF: delivered growth 0.0%, assumed WACC 9.0%, 10 years then 2.5% terminal",
-   "solvency_basis": "Altman Z",
-   "ladder": {
-    "spot": 139.92999267578125,
-    "fair_value": 88.91,
-    "tiers": [
-     {
-      "tier": "good",
-      "price": 78.24,
-      "pct_from_spot": -44.1,
-      "discount_to_fv": 12.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
-     },
-     {
-      "tier": "great",
-      "price": 69.35,
-      "pct_from_spot": -50.4,
-      "discount_to_fv": 22.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Meaningful discount, usually at a technical level or the low end of the historical multiple range. Add here."
-     },
-     {
-      "tier": "fantastic",
-      "price": 55.12,
-      "pct_from_spot": -60.6,
-      "discount_to_fv": 38.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Deep value or a broken thesis, and price cannot tell you which. Only act with confirmation.",
-      "confirmation": {
-       "required": true,
-       "met": null,
-       "unconfirmable": true,
-       "missing_inputs": [
-        "insider buying",
-        "estimate revisions"
-       ],
-       "checks": {
-        "solvency_intact": true,
-        "insider_buying": null,
-        "estimates_not_collapsing": null
-       },
-       "if_unmet": "Treat as a falling knife, not a discount. The tier exists to be waited for, not automatically bought.",
-       "if_unconfirmable": "Not confirmed and not refuted: insider buying, estimate revisions has no source, so the check cannot be run. Treat it as unconfirmed \u2014 the tier's whole purpose is that price alone cannot tell cheap from impaired."
-      }
-     }
-    ]
-   },
-   "news": [],
-   "news_unavailable": "CHRW: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=CHRW&region=US&lang=en-US"
-  },
   "CINF": {
-   "spot": 180.66000366210938,
-   "as_of": "2026-12-10",
+   "spot": 174.19000244140625,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 39.7,
-     "macd_hist": -1.409,
+     "rsi": 31.2,
+     "macd_hist": -2.188,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.02,
+     "stoch_rsi_k": 0.0,
      "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 85482.03111975768,
+     "obv_slope": 87178.10589052804,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.27,
+     "zscore": -0.34,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.75,
+      "rsi|macd_hist": 0.76,
       "rsi|stochrsi": 0.66,
       "rsi|obv": 0.21,
-      "rsi|zscore": 0.93,
+      "rsi|zscore": 0.92,
       "macd_hist|stochrsi": 0.84,
-      "macd_hist|obv": 0.08,
+      "macd_hist|obv": 0.09,
       "macd_hist|zscore": 0.57,
       "stochrsi|obv": 0.12,
       "stochrsi|zscore": 0.5,
@@ -1081,7 +1074,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.93
+       "corr": 0.92
       },
       {
        "pair": [
@@ -1102,41 +1095,167 @@
    "news": [],
    "news_unavailable": "CINF: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=CINF&region=US&lang=en-US"
   },
-  "DLB": {
-   "spot": 55.529998779296875,
-   "as_of": "2026-12-10",
+  "CSWC": {
+   "spot": 22.8700008392334,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 36.2,
-     "macd_hist": -0.103,
+     "rsi": 42.9,
+     "macd_hist": -0.047,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.64,
+     "stoch_rsi_k": 0.26,
      "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -198178.3801055844,
+     "obv_slope": -46187.02283967728,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.3,
+     "zscore": -0.91,
+     "state": "normal"
+    },
+    "independence": {
+     "correlations": {
+      "rsi|macd_hist": 0.69,
+      "rsi|stochrsi": 0.52,
+      "rsi|obv": 0.34,
+      "rsi|zscore": 0.9,
+      "macd_hist|stochrsi": 0.85,
+      "macd_hist|obv": 0.19,
+      "macd_hist|zscore": 0.41,
+      "stochrsi|obv": 0.2,
+      "stochrsi|zscore": 0.24,
+      "obv|zscore": 0.26
+     },
+     "redundant_pairs": [
+      {
+       "pair": [
+        "rsi",
+        "zscore"
+       ],
+       "corr": 0.9
+      },
+      {
+       "pair": [
+        "macd_hist",
+        "stochrsi"
+       ],
+       "corr": 0.85
+      }
+     ],
+     "effective_signals": 3,
+     "note": "Pairs above 0.8 should count as one signal, not two."
+    }
+   },
+   "fair_value": null,
+   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
+   "solvency_basis": null,
+   "ladder": null,
+   "news": [],
+   "news_unavailable": "CSWC: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=CSWC&region=US&lang=en-US"
+  },
+  "CTS": {
+   "spot": 57.86000061035156,
+   "as_of": "2026-12-15",
+   "panel": {
+    "momentum": {
+     "weight": "one signal, three readings",
+     "rsi": 47.2,
+     "macd_hist": -0.125,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.38,
+     "stoch_rsi_state": "neutral"
+    },
+    "flow": {
+     "weight": "independent",
+     "state": "confirming",
+     "obv_slope": 8600.3742706309,
+     "trend": "accumulation"
+    },
+    "position": {
+     "weight": "independent",
+     "zscore": -0.37,
+     "state": "normal"
+    },
+    "independence": {
+     "correlations": {
+      "rsi|macd_hist": 0.73,
+      "rsi|stochrsi": 0.65,
+      "rsi|obv": 0.25,
+      "rsi|zscore": 0.91,
+      "macd_hist|stochrsi": 0.87,
+      "macd_hist|obv": 0.19,
+      "macd_hist|zscore": 0.51,
+      "stochrsi|obv": 0.19,
+      "stochrsi|zscore": 0.41,
+      "obv|zscore": 0.16
+     },
+     "redundant_pairs": [
+      {
+       "pair": [
+        "rsi",
+        "zscore"
+       ],
+       "corr": 0.91
+      },
+      {
+       "pair": [
+        "macd_hist",
+        "stochrsi"
+       ],
+       "corr": 0.87
+      }
+     ],
+     "effective_signals": 3,
+     "note": "Pairs above 0.8 should count as one signal, not two."
+    }
+   },
+   "fair_value": null,
+   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
+   "solvency_basis": null,
+   "ladder": null,
+   "news": [],
+   "news_unavailable": "CTS: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=CTS&region=US&lang=en-US"
+  },
+  "DLB": {
+   "spot": 53.154998779296875,
+   "as_of": "2026-12-15",
+   "panel": {
+    "momentum": {
+     "weight": "one signal, three readings",
+     "rsi": 27.9,
+     "macd_hist": -0.151,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.1,
+     "stoch_rsi_state": "oversold"
+    },
+    "flow": {
+     "weight": "independent",
+     "state": "confirming",
+     "obv_slope": -246061.61519866568,
+     "trend": "distribution"
+    },
+    "position": {
+     "weight": "independent",
+     "zscore": -1.89,
      "state": "normal"
     },
     "independence": {
      "correlations": {
       "rsi|macd_hist": 0.71,
       "rsi|stochrsi": 0.64,
-      "rsi|obv": 0.3,
+      "rsi|obv": 0.31,
       "rsi|zscore": 0.94,
       "macd_hist|stochrsi": 0.84,
       "macd_hist|obv": 0.2,
       "macd_hist|zscore": 0.57,
-      "stochrsi|obv": 0.2,
+      "stochrsi|obv": 0.21,
       "stochrsi|zscore": 0.48,
-      "obv|zscore": 0.21
+      "obv|zscore": 0.22
      },
      "redundant_pairs": [
       {
@@ -1162,22 +1281,22 @@
    "fair_value_basis": "reverse DCF: delivered growth 2.1%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 55.529998779296875,
+    "spot": 53.154998779296875,
     "fair_value": 64.09,
     "tiers": [
      {
       "tier": "good",
-      "price": 54.77,
-      "pct_from_spot": -1.4,
+      "price": 56.4,
+      "pct_from_spot": 6.1,
       "discount_to_fv": 12.0,
-      "anchored_on": "support level",
-      "status": "awaiting",
+      "anchored_on": "fair-value discount",
+      "status": "reached",
       "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
      },
      {
       "tier": "great",
       "price": 48.51,
-      "pct_from_spot": -12.6,
+      "pct_from_spot": -8.7,
       "discount_to_fv": 22.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -1186,7 +1305,7 @@
      {
       "tier": "fantastic",
       "price": 39.74,
-      "pct_from_spot": -28.4,
+      "pct_from_spot": -25.2,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -1214,152 +1333,41 @@
    "news": [],
    "news_unavailable": "DLB: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=DLB&region=US&lang=en-US"
   },
-  "EAT": {
-   "spot": 206.25999450683594,
-   "as_of": "2026-12-10",
+  "GDDY": {
+   "spot": 103.36000061035156,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 50.3,
-     "macd_hist": 0.381,
+     "rsi": 49.2,
+     "macd_hist": 0.239,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.46,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -52115.234787437956,
-     "trend": "distribution"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": 0.47,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.62,
-      "rsi|stochrsi": 0.46,
-      "rsi|obv": 0.26,
-      "rsi|zscore": 0.92,
-      "macd_hist|stochrsi": 0.82,
-      "macd_hist|obv": 0.13,
-      "macd_hist|zscore": 0.38,
-      "stochrsi|obv": 0.1,
-      "stochrsi|zscore": 0.25,
-      "obv|zscore": 0.15
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.92
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.82
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": 386.27,
-   "fair_value_basis": "reverse DCF: delivered growth 11.7%, assumed WACC 9.0%, 10 years then 2.5% terminal",
-   "solvency_basis": "Altman Z",
-   "ladder": {
-    "spot": 206.25999450683594,
-    "fair_value": 386.27,
-    "tiers": [
-     {
-      "tier": "good",
-      "price": 339.92,
-      "pct_from_spot": 64.8,
-      "discount_to_fv": 12.0,
-      "anchored_on": "fair-value discount",
-      "status": "reached",
-      "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
-     },
-     {
-      "tier": "great",
-      "price": 301.29,
-      "pct_from_spot": 46.1,
-      "discount_to_fv": 22.0,
-      "anchored_on": "fair-value discount",
-      "status": "reached",
-      "note": "Meaningful discount, usually at a technical level or the low end of the historical multiple range. Add here."
-     },
-     {
-      "tier": "fantastic",
-      "price": 239.49,
-      "pct_from_spot": 16.1,
-      "discount_to_fv": 38.0,
-      "anchored_on": "fair-value discount",
-      "status": "reached",
-      "note": "Deep value or a broken thesis, and price cannot tell you which. Only act with confirmation.",
-      "confirmation": {
-       "required": true,
-       "met": null,
-       "unconfirmable": true,
-       "missing_inputs": [
-        "insider buying",
-        "estimate revisions"
-       ],
-       "checks": {
-        "solvency_intact": true,
-        "insider_buying": null,
-        "estimates_not_collapsing": null
-       },
-       "if_unmet": "Treat as a falling knife, not a discount. The tier exists to be waited for, not automatically bought.",
-       "if_unconfirmable": "Not confirmed and not refuted: insider buying, estimate revisions has no source, so the check cannot be run. Treat it as unconfirmed \u2014 the tier's whole purpose is that price alone cannot tell cheap from impaired."
-      }
-     }
-    ]
-   },
-   "news": [],
-   "news_unavailable": "EAT: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=EAT&region=US&lang=en-US"
-  },
-  "ENSG": {
-   "spot": 192.82000732421875,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 63.4,
-     "macd_hist": 0.893,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.94,
+     "stoch_rsi_k": 0.96,
      "stoch_rsi_state": "overbought"
     },
     "flow": {
      "weight": "independent",
-     "state": "bearish divergence",
-     "obv_slope": 32213.95943317636,
-     "trend": "accumulation"
+     "state": "confirming",
+     "obv_slope": -83804.83073075394,
+     "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": 1.96,
+     "zscore": -0.24,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.64,
-      "rsi|stochrsi": 0.49,
-      "rsi|obv": 0.23,
-      "rsi|zscore": 0.9,
+      "rsi|macd_hist": 0.6,
+      "rsi|stochrsi": 0.39,
+      "rsi|obv": 0.18,
+      "rsi|zscore": 0.94,
       "macd_hist|stochrsi": 0.83,
-      "macd_hist|obv": 0.04,
-      "macd_hist|zscore": 0.43,
-      "stochrsi|obv": 0.02,
-      "stochrsi|zscore": 0.3,
-      "obv|zscore": 0.22
+      "macd_hist|obv": 0.1,
+      "macd_hist|zscore": 0.45,
+      "stochrsi|obv": 0.09,
+      "stochrsi|zscore": 0.26,
+      "obv|zscore": 0.11
      },
      "redundant_pairs": [
       {
@@ -1367,7 +1375,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.9
+       "corr": 0.94
       },
       {
        "pair": [
@@ -1381,17 +1389,17 @@
      "note": "Pairs above 0.8 should count as one signal, not two."
     }
    },
-   "fair_value": 394.61,
-   "fair_value_basis": "reverse DCF: delivered growth 15.9% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal",
+   "fair_value": 266.65,
+   "fair_value_basis": "reverse DCF: delivered growth 8.3%, assumed WACC 9.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +159% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 192.82000732421875,
-    "fair_value": 394.61,
+    "spot": 103.36000061035156,
+    "fair_value": 266.65,
     "tiers": [
      {
       "tier": "good",
-      "price": 347.26,
-      "pct_from_spot": 80.1,
+      "price": 234.65,
+      "pct_from_spot": 127.0,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -1399,8 +1407,8 @@
      },
      {
       "tier": "great",
-      "price": 307.8,
-      "pct_from_spot": 59.6,
+      "price": 207.99,
+      "pct_from_spot": 101.2,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -1408,22 +1416,22 @@
      },
      {
       "tier": "fantastic",
-      "price": 244.66,
-      "pct_from_spot": 26.9,
+      "price": 165.32,
+      "pct_from_spot": 59.9,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
       "note": "Deep value or a broken thesis, and price cannot tell you which. Only act with confirmation.",
       "confirmation": {
        "required": true,
-       "met": null,
-       "unconfirmable": true,
+       "met": false,
+       "unconfirmable": false,
        "missing_inputs": [
         "insider buying",
         "estimate revisions"
        ],
        "checks": {
-        "solvency_intact": true,
+        "solvency_intact": false,
         "insider_buying": null,
         "estimates_not_collapsing": null
        },
@@ -1434,209 +1442,42 @@
     ]
    },
    "news": [],
-   "news_unavailable": "ENSG: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ENSG&region=US&lang=en-US"
+   "news_unavailable": "GDDY: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=GDDY&region=US&lang=en-US"
   },
-  "EXPD": {
-   "spot": 200.58999633789062,
-   "as_of": "2026-12-10",
+  "IDXX": {
+   "spot": 692.9949951171875,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 51.9,
-     "macd_hist": 0.298,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.48,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": 211379.2998055065,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": 0.91,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.56,
-      "rsi|stochrsi": 0.47,
-      "rsi|obv": 0.25,
-      "rsi|zscore": 0.88,
-      "macd_hist|stochrsi": 0.8,
-      "macd_hist|obv": 0.03,
-      "macd_hist|zscore": 0.44,
-      "stochrsi|obv": 0.06,
-      "stochrsi|zscore": 0.31,
-      "obv|zscore": 0.18
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.88
-      }
-     ],
-     "effective_signals": 4,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": 114.47,
-   "fair_value_basis": "reverse DCF: delivered growth 1.8%, assumed WACC 9.0%, 10 years then 2.5% terminal",
-   "solvency_basis": "Altman Z",
-   "ladder": {
-    "spot": 200.58999633789062,
-    "fair_value": 114.47,
-    "tiers": [
-     {
-      "tier": "good",
-      "price": 100.73,
-      "pct_from_spot": -49.8,
-      "discount_to_fv": 12.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
-     },
-     {
-      "tier": "great",
-      "price": 89.29,
-      "pct_from_spot": -55.5,
-      "discount_to_fv": 22.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Meaningful discount, usually at a technical level or the low end of the historical multiple range. Add here."
-     },
-     {
-      "tier": "fantastic",
-      "price": 70.97,
-      "pct_from_spot": -64.6,
-      "discount_to_fv": 38.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Deep value or a broken thesis, and price cannot tell you which. Only act with confirmation.",
-      "confirmation": {
-       "required": true,
-       "met": null,
-       "unconfirmable": true,
-       "missing_inputs": [
-        "insider buying",
-        "estimate revisions"
-       ],
-       "checks": {
-        "solvency_intact": true,
-        "insider_buying": null,
-        "estimates_not_collapsing": null
-       },
-       "if_unmet": "Treat as a falling knife, not a discount. The tier exists to be waited for, not automatically bought.",
-       "if_unconfirmable": "Not confirmed and not refuted: insider buying, estimate revisions has no source, so the check cannot be run. Treat it as unconfirmed \u2014 the tier's whole purpose is that price alone cannot tell cheap from impaired."
-      }
-     }
-    ]
-   },
-   "news": [],
-   "news_unavailable": "EXPD: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=EXPD&region=US&lang=en-US"
-  },
-  "GATX": {
-   "spot": 184.41000366210938,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 46.9,
-     "macd_hist": -0.525,
+     "rsi": 51.5,
+     "macd_hist": -7.168,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.35,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.04,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 34106.50458460804,
+     "obv_slope": 126394.71992220507,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.5,
+     "zscore": 0.85,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.74,
-      "rsi|stochrsi": 0.59,
-      "rsi|obv": 0.29,
-      "rsi|zscore": 0.89,
-      "macd_hist|stochrsi": 0.81,
-      "macd_hist|obv": 0.24,
+      "rsi|macd_hist": 0.61,
+      "rsi|stochrsi": 0.52,
+      "rsi|obv": 0.24,
+      "rsi|zscore": 0.94,
+      "macd_hist|stochrsi": 0.79,
+      "macd_hist|obv": 0.11,
       "macd_hist|zscore": 0.52,
-      "stochrsi|obv": 0.23,
-      "stochrsi|zscore": 0.37,
-      "obv|zscore": 0.2
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.89
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.81
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
-   "solvency_basis": null,
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "GATX: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=GATX&region=US&lang=en-US"
-  },
-  "IBM": {
-   "spot": 278.3800048828125,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 66.1,
-     "macd_hist": 4.341,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.92,
-     "stoch_rsi_state": "overbought"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": 292666.42956378544,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": 2.25,
-     "state": "extended"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.74,
-      "rsi|stochrsi": 0.68,
-      "rsi|obv": 0.32,
-      "rsi|zscore": 0.92,
-      "macd_hist|stochrsi": 0.74,
-      "macd_hist|obv": 0.15,
-      "macd_hist|zscore": 0.58,
-      "stochrsi|obv": 0.16,
-      "stochrsi|zscore": 0.48,
+      "stochrsi|obv": 0.07,
+      "stochrsi|zscore": 0.4,
       "obv|zscore": 0.24
      },
      "redundant_pairs": [
@@ -1645,111 +1486,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.92
-      }
-     ],
-     "effective_signals": 4,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": 96.71,
-   "fair_value_basis": "reverse DCF: delivered growth -1.7%, assumed WACC 9.0%, 10 years then 2.5% terminal",
-   "solvency_basis": "Altman Z",
-   "ladder": {
-    "spot": 278.3800048828125,
-    "fair_value": 96.71,
-    "tiers": [
-     {
-      "tier": "good",
-      "price": 85.1,
-      "pct_from_spot": -69.4,
-      "discount_to_fv": 12.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
-     },
-     {
-      "tier": "great",
-      "price": 75.43,
-      "pct_from_spot": -72.9,
-      "discount_to_fv": 22.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Meaningful discount, usually at a technical level or the low end of the historical multiple range. Add here."
-     },
-     {
-      "tier": "fantastic",
-      "price": 59.96,
-      "pct_from_spot": -78.5,
-      "discount_to_fv": 38.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Deep value or a broken thesis, and price cannot tell you which. Only act with confirmation.",
-      "confirmation": {
-       "required": true,
-       "met": null,
-       "unconfirmable": true,
-       "missing_inputs": [
-        "insider buying",
-        "estimate revisions"
-       ],
-       "checks": {
-        "solvency_intact": true,
-        "insider_buying": null,
-        "estimates_not_collapsing": null
-       },
-       "if_unmet": "Treat as a falling knife, not a discount. The tier exists to be waited for, not automatically bought.",
-       "if_unconfirmable": "Not confirmed and not refuted: insider buying, estimate revisions has no source, so the check cannot be run. Treat it as unconfirmed \u2014 the tier's whole purpose is that price alone cannot tell cheap from impaired."
-      }
-     }
-    ]
-   },
-   "news": [],
-   "news_unavailable": "IBM: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=IBM&region=US&lang=en-US"
-  },
-  "IDXX": {
-   "spot": 707.5900268554688,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 58.1,
-     "macd_hist": -4.666,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.36,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": 145159.4053903907,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": 1.12,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.63,
-      "rsi|stochrsi": 0.53,
-      "rsi|obv": 0.24,
-      "rsi|zscore": 0.93,
-      "macd_hist|stochrsi": 0.79,
-      "macd_hist|obv": 0.13,
-      "macd_hist|zscore": 0.53,
-      "stochrsi|obv": 0.09,
-      "stochrsi|zscore": 0.4,
-      "obv|zscore": 0.23
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.93
+       "corr": 0.94
       }
      ],
      "effective_signals": 4,
@@ -1760,13 +1497,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 9.7%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 707.5900268554688,
+    "spot": 692.9949951171875,
     "fair_value": 351.69,
     "tiers": [
      {
       "tier": "good",
       "price": 309.49,
-      "pct_from_spot": -56.3,
+      "pct_from_spot": -55.3,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -1775,7 +1512,7 @@
      {
       "tier": "great",
       "price": 274.32,
-      "pct_from_spot": -61.2,
+      "pct_from_spot": -60.4,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -1784,7 +1521,7 @@
      {
       "tier": "fantastic",
       "price": 218.05,
-      "pct_from_spot": -69.2,
+      "pct_from_spot": -68.5,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -1812,26 +1549,26 @@
    "news_unavailable": "IDXX: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=IDXX&region=US&lang=en-US"
   },
   "IT": {
-   "spot": 181.69000244140625,
-   "as_of": "2026-12-10",
+   "spot": 170.25,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 43.7,
-     "macd_hist": 1.028,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.76,
-     "stoch_rsi_state": "neutral"
+     "rsi": 35.5,
+     "macd_hist": -0.495,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.12,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
-     "state": "confirming",
-     "obv_slope": 67834.3373159226,
+     "state": "bullish divergence",
+     "obv_slope": 52207.860294528786,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": -0.8,
+     "zscore": -1.43,
      "state": "normal"
     },
     "independence": {
@@ -1840,10 +1577,10 @@
       "rsi|stochrsi": 0.52,
       "rsi|obv": 0.28,
       "rsi|zscore": 0.94,
-      "macd_hist|stochrsi": 0.8,
-      "macd_hist|obv": 0.22,
+      "macd_hist|stochrsi": 0.79,
+      "macd_hist|obv": 0.21,
       "macd_hist|zscore": 0.53,
-      "stochrsi|obv": 0.22,
+      "stochrsi|obv": 0.21,
       "stochrsi|zscore": 0.37,
       "obv|zscore": 0.25
      },
@@ -1864,13 +1601,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 9.6%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 181.69000244140625,
+    "spot": 170.25,
     "fair_value": 404.06,
     "tiers": [
      {
       "tier": "good",
       "price": 355.57,
-      "pct_from_spot": 95.7,
+      "pct_from_spot": 108.9,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -1879,7 +1616,7 @@
      {
       "tier": "great",
       "price": 315.17,
-      "pct_from_spot": 73.5,
+      "pct_from_spot": 85.1,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -1888,7 +1625,7 @@
      {
       "tier": "fantastic",
       "price": 250.52,
-      "pct_from_spot": 37.9,
+      "pct_from_spot": 47.1,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -1915,41 +1652,41 @@
    "news": [],
    "news_unavailable": "IT: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=IT&region=US&lang=en-US"
   },
-  "IVZ": {
-   "spot": 27.93000030517578,
-   "as_of": "2026-12-10",
+  "KMT": {
+   "spot": 23.389999389648438,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 44.3,
-     "macd_hist": 0.001,
+     "rsi": 46.0,
+     "macd_hist": 0.381,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.62,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.82,
+     "stoch_rsi_state": "overbought"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -470318.2745206893,
+     "obv_slope": -512398.2426785219,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.08,
+     "zscore": -0.97,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.58,
-      "rsi|stochrsi": 0.49,
-      "rsi|obv": 0.29,
-      "rsi|zscore": 0.91,
-      "macd_hist|stochrsi": 0.88,
-      "macd_hist|obv": 0.08,
-      "macd_hist|zscore": 0.31,
-      "stochrsi|obv": 0.09,
-      "stochrsi|zscore": 0.21,
-      "obv|zscore": 0.21
+      "rsi|macd_hist": 0.54,
+      "rsi|stochrsi": 0.36,
+      "rsi|obv": 0.33,
+      "rsi|zscore": 0.94,
+      "macd_hist|stochrsi": 0.81,
+      "macd_hist|obv": 0.17,
+      "macd_hist|zscore": 0.41,
+      "stochrsi|obv": 0.14,
+      "stochrsi|zscore": 0.25,
+      "obv|zscore": 0.28
      },
      "redundant_pairs": [
       {
@@ -1957,77 +1694,14 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.91
+       "corr": 0.94
       },
       {
        "pair": [
         "macd_hist",
         "stochrsi"
        ],
-       "corr": 0.88
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fair value: a free-cash-flow DCF does not describe a financial \u2014 deposits and policy float move through operating cash flow, so free cash flow is not owner earnings and the anchor is return on equity",
-   "solvency_basis": "net debt/EBITDA (Altman does not apply to this sector)",
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "IVZ: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=IVZ&region=US&lang=en-US"
-  },
-  "JLL": {
-   "spot": 357.8299865722656,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 48.3,
-     "macd_hist": -1.098,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.62,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -3826.2489580434176,
-     "trend": "distribution"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": 0.61,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.67,
-      "rsi|stochrsi": 0.56,
-      "rsi|obv": 0.31,
-      "rsi|zscore": 0.88,
-      "macd_hist|stochrsi": 0.8,
-      "macd_hist|obv": 0.19,
-      "macd_hist|zscore": 0.37,
-      "stochrsi|obv": 0.19,
-      "stochrsi|zscore": 0.22,
-      "obv|zscore": 0.2
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.88
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.8
+       "corr": 0.81
       }
      ],
      "effective_signals": 3,
@@ -2036,88 +1710,32 @@
    },
    "fair_value": null,
    "fair_value_basis": "no fair value: free cash flow is negative or not derivable, and a DCF on it would be arithmetic without meaning",
-   "solvency_basis": "net debt/EBITDA (Altman does not apply to this sector)",
+   "solvency_basis": "Altman Z",
    "ladder": null,
    "news": [],
-   "news_unavailable": "JLL: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=JLL&region=US&lang=en-US"
-  },
-  "KFRC": {
-   "spot": 51.970001220703125,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 38.7,
-     "macd_hist": -0.33,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.17,
-     "stoch_rsi_state": "oversold"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": 5748.469019172875,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": -0.83,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.61,
-      "rsi|stochrsi": 0.5,
-      "rsi|obv": 0.19,
-      "rsi|zscore": 0.9,
-      "macd_hist|stochrsi": 0.77,
-      "macd_hist|obv": 0.08,
-      "macd_hist|zscore": 0.39,
-      "stochrsi|obv": 0.06,
-      "stochrsi|zscore": 0.23,
-      "obv|zscore": 0.14
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.9
-      }
-     ],
-     "effective_signals": 4,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
-   "solvency_basis": null,
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "KFRC: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=KFRC&region=US&lang=en-US"
+   "news_unavailable": "KMT: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=KMT&region=US&lang=en-US"
   },
   "KNSL": {
-   "spot": 401.19000244140625,
-   "as_of": "2026-12-10",
+   "spot": 396.2250061035156,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 52.6,
-     "macd_hist": -1.902,
+     "rsi": 49.1,
+     "macd_hist": -2.945,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.04,
+     "stoch_rsi_k": 0.08,
      "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 51731.79216449042,
+     "obv_slope": 53473.86757432644,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.99,
+     "zscore": 0.74,
      "state": "normal"
     },
     "independence": {
@@ -2161,38 +1779,38 @@
    "news_unavailable": "KNSL: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=KNSL&region=US&lang=en-US"
   },
   "KOP": {
-   "spot": 29.93000030517578,
-   "as_of": "2026-12-10",
+   "spot": 28.84000015258789,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 34.9,
-     "macd_hist": 0.453,
+     "rsi": 31.8,
+     "macd_hist": 0.171,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.77,
+     "stoch_rsi_k": 0.24,
      "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -22266.76576826862,
+     "state": "bullish divergence",
+     "obv_slope": -16814.1038343981,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.31,
+     "zscore": -1.33,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.59,
+      "rsi|macd_hist": 0.57,
       "rsi|stochrsi": 0.46,
-      "rsi|obv": 0.26,
+      "rsi|obv": 0.27,
       "rsi|zscore": 0.96,
       "macd_hist|stochrsi": 0.74,
       "macd_hist|obv": 0.13,
-      "macd_hist|zscore": 0.49,
-      "stochrsi|obv": 0.18,
+      "macd_hist|zscore": 0.47,
+      "stochrsi|obv": 0.19,
       "stochrsi|zscore": 0.36,
       "obv|zscore": 0.21
      },
@@ -2217,39 +1835,39 @@
    "news_unavailable": "KOP: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=KOP&region=US&lang=en-US"
   },
   "LLY": {
-   "spot": 1369.97998046875,
-   "as_of": "2026-12-10",
+   "spot": 1347.85498046875,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 47.8,
-     "macd_hist": -5.797,
+     "rsi": 43.7,
+     "macd_hist": -10.246,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.48,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.03,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 335593.0008336004,
+     "obv_slope": 270372.449263704,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.64,
+     "zscore": 0.35,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.59,
-      "rsi|stochrsi": 0.58,
+      "rsi|macd_hist": 0.62,
+      "rsi|stochrsi": 0.6,
       "rsi|obv": 0.31,
       "rsi|zscore": 0.93,
       "macd_hist|stochrsi": 0.82,
-      "macd_hist|obv": 0.07,
-      "macd_hist|zscore": 0.42,
-      "stochrsi|obv": 0.1,
-      "stochrsi|zscore": 0.4,
+      "macd_hist|obv": 0.09,
+      "macd_hist|zscore": 0.43,
+      "stochrsi|obv": 0.11,
+      "stochrsi|zscore": 0.41,
       "obv|zscore": 0.24
      },
      "redundant_pairs": [
@@ -2276,13 +1894,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 21.6% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 1369.97998046875,
+    "spot": 1347.85498046875,
     "fair_value": 365.22,
     "tiers": [
      {
       "tier": "good",
       "price": 321.39,
-      "pct_from_spot": -76.5,
+      "pct_from_spot": -76.2,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -2291,7 +1909,7 @@
      {
       "tier": "great",
       "price": 284.87,
-      "pct_from_spot": -79.2,
+      "pct_from_spot": -78.9,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -2300,7 +1918,7 @@
      {
       "tier": "fantastic",
       "price": 226.44,
-      "pct_from_spot": -83.5,
+      "pct_from_spot": -83.2,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -2328,40 +1946,40 @@
    "news_unavailable": "LLY: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=LLY&region=US&lang=en-US"
   },
   "LRN": {
-   "spot": 81.62999725341797,
-   "as_of": "2026-12-10",
+   "spot": 82.0250015258789,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 55.3,
-     "macd_hist": 0.549,
+     "rsi": 55.8,
+     "macd_hist": 0.121,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.84,
-     "stoch_rsi_state": "overbought"
+     "stoch_rsi_k": 0.28,
+     "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -30443.651014170093,
+     "obv_slope": -5381.84376215577,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.95,
+     "zscore": 1.07,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.38,
-      "rsi|stochrsi": 0.52,
-      "rsi|obv": 0.32,
+      "rsi|macd_hist": 0.46,
+      "rsi|stochrsi": 0.55,
+      "rsi|obv": 0.34,
       "rsi|zscore": 0.92,
-      "macd_hist|stochrsi": 0.82,
-      "macd_hist|obv": 0.19,
-      "macd_hist|zscore": 0.33,
+      "macd_hist|stochrsi": 0.83,
+      "macd_hist|obv": 0.18,
+      "macd_hist|zscore": 0.37,
       "stochrsi|obv": 0.17,
-      "stochrsi|zscore": 0.39,
-      "obv|zscore": 0.28
+      "stochrsi|zscore": 0.41,
+      "obv|zscore": 0.29
      },
      "redundant_pairs": [
       {
@@ -2376,7 +1994,7 @@
         "macd_hist",
         "stochrsi"
        ],
-       "corr": 0.82
+       "corr": 0.83
       }
      ],
      "effective_signals": 3,
@@ -2387,13 +2005,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 10.4%, assumed WACC 9.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +229% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 81.62999725341797,
+    "spot": 82.0250015258789,
     "fair_value": 268.95,
     "tiers": [
      {
       "tier": "good",
       "price": 236.68,
-      "pct_from_spot": 189.9,
+      "pct_from_spot": 188.5,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2402,7 +2020,7 @@
      {
       "tier": "great",
       "price": 209.78,
-      "pct_from_spot": 157.0,
+      "pct_from_spot": 155.8,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2411,7 +2029,7 @@
      {
       "tier": "fantastic",
       "price": 166.75,
-      "pct_from_spot": 104.3,
+      "pct_from_spot": 103.3,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2439,40 +2057,40 @@
    "news_unavailable": "LRN: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=LRN&region=US&lang=en-US"
   },
   "LULU": {
-   "spot": 94.18000030517578,
-   "as_of": "2026-12-10",
+   "spot": 90.33999633789062,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 37.4,
-     "macd_hist": -1.219,
+     "rsi": 34.3,
+     "macd_hist": -1.359,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.13,
+     "stoch_rsi_k": 0.06,
      "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -122620.68352319719,
+     "state": "bullish divergence",
+     "obv_slope": -36937.684301191824,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.38,
+     "zscore": -1.91,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.61,
-      "rsi|stochrsi": 0.53,
-      "rsi|obv": 0.33,
-      "rsi|zscore": 0.91,
+      "rsi|macd_hist": 0.59,
+      "rsi|stochrsi": 0.52,
+      "rsi|obv": 0.28,
+      "rsi|zscore": 0.9,
       "macd_hist|stochrsi": 0.84,
-      "macd_hist|obv": 0.14,
-      "macd_hist|zscore": 0.37,
-      "stochrsi|obv": 0.13,
-      "stochrsi|zscore": 0.28,
-      "obv|zscore": 0.33
+      "macd_hist|obv": 0.1,
+      "macd_hist|zscore": 0.33,
+      "stochrsi|obv": 0.11,
+      "stochrsi|zscore": 0.26,
+      "obv|zscore": 0.26
      },
      "redundant_pairs": [
       {
@@ -2480,7 +2098,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.91
+       "corr": 0.9
       },
       {
        "pair": [
@@ -2495,16 +2113,16 @@
     }
    },
    "fair_value": 328.95,
-   "fair_value_basis": "reverse DCF: delivered growth 20.3% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +249% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
+   "fair_value_basis": "reverse DCF: delivered growth 20.3% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +264% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 94.18000030517578,
+    "spot": 90.33999633789062,
     "fair_value": 328.95,
     "tiers": [
      {
       "tier": "good",
       "price": 289.48,
-      "pct_from_spot": 207.4,
+      "pct_from_spot": 220.4,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2513,7 +2131,7 @@
      {
       "tier": "great",
       "price": 256.58,
-      "pct_from_spot": 172.4,
+      "pct_from_spot": 184.0,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2522,7 +2140,7 @@
      {
       "tier": "fantastic",
       "price": 203.95,
-      "pct_from_spot": 116.6,
+      "pct_from_spot": 125.8,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2550,39 +2168,39 @@
    "news_unavailable": "LULU: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=LULU&region=US&lang=en-US"
   },
   "MA": {
-   "spot": 663.3400268554688,
-   "as_of": "2026-12-10",
+   "spot": 644.6799926757812,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 55.2,
-     "macd_hist": -0.214,
+     "rsi": 44.8,
+     "macd_hist": -3.249,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.82,
-     "stoch_rsi_state": "overbought"
+     "stoch_rsi_k": 0.08,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 721177.1047513462,
+     "obv_slope": 635831.5415671248,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 1.03,
+     "zscore": 0.48,
      "state": "normal"
     },
     "independence": {
      "correlations": {
       "rsi|macd_hist": 0.68,
       "rsi|stochrsi": 0.52,
-      "rsi|obv": 0.22,
-      "rsi|zscore": 0.94,
+      "rsi|obv": 0.23,
+      "rsi|zscore": 0.93,
       "macd_hist|stochrsi": 0.82,
-      "macd_hist|obv": 0.1,
-      "macd_hist|zscore": 0.5,
-      "stochrsi|obv": 0.05,
-      "stochrsi|zscore": 0.32,
+      "macd_hist|obv": 0.11,
+      "macd_hist|zscore": 0.49,
+      "stochrsi|obv": 0.06,
+      "stochrsi|zscore": 0.31,
       "obv|zscore": 0.15
      },
      "redundant_pairs": [
@@ -2591,7 +2209,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.94
+       "corr": 0.93
       },
       {
        "pair": [
@@ -2609,13 +2227,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 16.5% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 663.3400268554688,
+    "spot": 644.6799926757812,
     "fair_value": 758.39,
     "tiers": [
      {
       "tier": "good",
       "price": 625.59,
-      "pct_from_spot": -5.7,
+      "pct_from_spot": -3.0,
       "discount_to_fv": 12.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -2624,7 +2242,7 @@
      {
       "tier": "great",
       "price": 563.58,
-      "pct_from_spot": -15.0,
+      "pct_from_spot": -12.6,
       "discount_to_fv": 22.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -2633,7 +2251,7 @@
      {
       "tier": "fantastic",
       "price": 470.2,
-      "pct_from_spot": -29.1,
+      "pct_from_spot": -27.1,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -2661,37 +2279,37 @@
    "news_unavailable": "MA: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=MA&region=US&lang=en-US"
   },
   "MELI": {
-   "spot": 1420.0,
-   "as_of": "2026-12-10",
+   "spot": 1422.719970703125,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 37.0,
-     "macd_hist": 7.401,
+     "rsi": 39.1,
+     "macd_hist": 3.592,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.61,
+     "stoch_rsi_k": 0.27,
      "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -132360.01667129633,
+     "obv_slope": -138743.38027229658,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.4,
+     "zscore": -1.26,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.71,
+      "rsi|macd_hist": 0.7,
       "rsi|stochrsi": 0.62,
       "rsi|obv": 0.36,
       "rsi|zscore": 0.93,
       "macd_hist|stochrsi": 0.88,
       "macd_hist|obv": 0.19,
-      "macd_hist|zscore": 0.52,
+      "macd_hist|zscore": 0.51,
       "stochrsi|obv": 0.17,
       "stochrsi|zscore": 0.41,
       "obv|zscore": 0.27
@@ -2717,16 +2335,16 @@
     }
    },
    "fair_value": 8504.57,
-   "fair_value_basis": "reverse DCF: delivered growth 38.6% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +499% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
+   "fair_value_basis": "reverse DCF: delivered growth 38.6% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +498% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 1420.0,
+    "spot": 1422.719970703125,
     "fair_value": 8504.57,
     "tiers": [
      {
       "tier": "good",
       "price": 7484.02,
-      "pct_from_spot": 427.0,
+      "pct_from_spot": 426.0,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2735,7 +2353,7 @@
      {
       "tier": "great",
       "price": 6633.56,
-      "pct_from_spot": 367.2,
+      "pct_from_spot": 366.3,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2744,7 +2362,7 @@
      {
       "tier": "fantastic",
       "price": 5272.83,
-      "pct_from_spot": 271.3,
+      "pct_from_spot": 270.6,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -2772,33 +2390,33 @@
    "news_unavailable": "MELI: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=MELI&region=US&lang=en-US"
   },
   "META": {
-   "spot": 649.3400268554688,
-   "as_of": "2026-12-10",
+   "spot": 668.344970703125,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 54.0,
-     "macd_hist": 6.218,
+     "rsi": 56.4,
+     "macd_hist": 6.361,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.92,
-     "stoch_rsi_state": "overbought"
+     "stoch_rsi_k": 0.76,
+     "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -4716455.593220274,
+     "obv_slope": -4619976.003695438,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -0.33,
+     "zscore": 0.04,
      "state": "normal"
     },
     "independence": {
      "correlations": {
       "rsi|macd_hist": 0.82,
-      "rsi|stochrsi": 0.62,
-      "rsi|obv": 0.35,
+      "rsi|stochrsi": 0.63,
+      "rsi|obv": 0.36,
       "rsi|zscore": 0.89,
       "macd_hist|stochrsi": 0.82,
       "macd_hist|obv": 0.23,
@@ -2838,13 +2456,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 18.5% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 649.3400268554688,
+    "spot": 668.344970703125,
     "fair_value": 717.23,
     "tiers": [
      {
       "tier": "good",
       "price": 637.25,
-      "pct_from_spot": -1.9,
+      "pct_from_spot": -4.7,
       "discount_to_fv": 12.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -2853,7 +2471,7 @@
      {
       "tier": "great",
       "price": 560.84,
-      "pct_from_spot": -13.6,
+      "pct_from_spot": -16.1,
       "discount_to_fv": 22.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -2862,7 +2480,7 @@
      {
       "tier": "fantastic",
       "price": 444.68,
-      "pct_from_spot": -31.5,
+      "pct_from_spot": -33.5,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -2889,90 +2507,27 @@
    "news": [],
    "news_unavailable": "META: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=META&region=US&lang=en-US"
   },
-  "MHO": {
-   "spot": 124.56999969482422,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 44.2,
-     "macd_hist": 0.05,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.56,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": 13117.97721589381,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": -0.88,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.69,
-      "rsi|stochrsi": 0.62,
-      "rsi|obv": 0.3,
-      "rsi|zscore": 0.92,
-      "macd_hist|stochrsi": 0.88,
-      "macd_hist|obv": 0.15,
-      "macd_hist|zscore": 0.46,
-      "stochrsi|obv": 0.19,
-      "stochrsi|zscore": 0.42,
-      "obv|zscore": 0.2
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.92
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.88
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
-   "solvency_basis": null,
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "MHO: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=MHO&region=US&lang=en-US"
-  },
   "MORN": {
-   "spot": 236.27999877929688,
-   "as_of": "2026-12-10",
+   "spot": 220.6699981689453,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 51.2,
-     "macd_hist": -0.647,
+     "rsi": 37.8,
+     "macd_hist": -2.267,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.67,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.02,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 79110.71408724664,
+     "obv_slope": 77921.8832175606,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.77,
+     "zscore": -0.08,
      "state": "normal"
     },
     "independence": {
@@ -2980,13 +2535,13 @@
       "rsi|macd_hist": 0.72,
       "rsi|stochrsi": 0.65,
       "rsi|obv": 0.38,
-      "rsi|zscore": 0.92,
-      "macd_hist|stochrsi": 0.84,
+      "rsi|zscore": 0.91,
+      "macd_hist|stochrsi": 0.85,
       "macd_hist|obv": 0.24,
-      "macd_hist|zscore": 0.53,
-      "stochrsi|obv": 0.24,
-      "stochrsi|zscore": 0.47,
-      "obv|zscore": 0.3
+      "macd_hist|zscore": 0.52,
+      "stochrsi|obv": 0.23,
+      "stochrsi|zscore": 0.46,
+      "obv|zscore": 0.29
      },
      "redundant_pairs": [
       {
@@ -2994,14 +2549,14 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.92
+       "corr": 0.91
       },
       {
        "pair": [
         "macd_hist",
         "stochrsi"
        ],
-       "corr": 0.84
+       "corr": 0.85
       }
      ],
      "effective_signals": 3,
@@ -3016,40 +2571,40 @@
    "news_unavailable": "MORN: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=MORN&region=US&lang=en-US"
   },
   "MSFT": {
-   "spot": 441.6000061035156,
-   "as_of": "2026-12-10",
+   "spot": 423.4529113769531,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 32.2,
-     "macd_hist": -3.524,
+     "rsi": 28.0,
+     "macd_hist": -4.62,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.64,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.17,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -3749409.158099263,
+     "obv_slope": -4768369.982856149,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -2.78,
+     "zscore": -2.76,
      "state": "depressed"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.6,
-      "rsi|stochrsi": 0.44,
-      "rsi|obv": 0.34,
+      "rsi|macd_hist": 0.61,
+      "rsi|stochrsi": 0.45,
+      "rsi|obv": 0.35,
       "rsi|zscore": 0.92,
       "macd_hist|stochrsi": 0.79,
       "macd_hist|obv": 0.21,
-      "macd_hist|zscore": 0.44,
-      "stochrsi|obv": 0.19,
-      "stochrsi|zscore": 0.21,
-      "obv|zscore": 0.25
+      "macd_hist|zscore": 0.46,
+      "stochrsi|obv": 0.2,
+      "stochrsi|zscore": 0.22,
+      "obv|zscore": 0.26
      },
      "redundant_pairs": [
       {
@@ -3068,13 +2623,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 14.6%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 441.6000061035156,
+    "spot": 423.4529113769531,
     "fair_value": 351.42,
     "tiers": [
      {
       "tier": "good",
       "price": 309.25,
-      "pct_from_spot": -30.0,
+      "pct_from_spot": -27.0,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -3083,7 +2638,7 @@
      {
       "tier": "great",
       "price": 274.11,
-      "pct_from_spot": -37.9,
+      "pct_from_spot": -35.3,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -3092,7 +2647,7 @@
      {
       "tier": "fantastic",
       "price": 217.88,
-      "pct_from_spot": -50.7,
+      "pct_from_spot": -48.5,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -3120,40 +2675,40 @@
    "news_unavailable": "MSFT: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=MSFT&region=US&lang=en-US"
   },
   "MU": {
-   "spot": 709.77001953125,
-   "as_of": "2026-12-10",
+   "spot": 767.0599975585938,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 47.5,
-     "macd_hist": 12.344,
+     "rsi": 52.6,
+     "macd_hist": 16.102,
      "macd_cross": "bullish",
-     "stoch_rsi_k": 0.81,
+     "stoch_rsi_k": 0.97,
      "stoch_rsi_state": "overbought"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": -5996823.862183899,
+     "obv_slope": -6767911.605223609,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.0,
+     "zscore": -0.55,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.67,
-      "rsi|stochrsi": 0.54,
+      "rsi|macd_hist": 0.66,
+      "rsi|stochrsi": 0.53,
       "rsi|obv": 0.35,
       "rsi|zscore": 0.94,
-      "macd_hist|stochrsi": 0.75,
+      "macd_hist|stochrsi": 0.76,
       "macd_hist|obv": 0.16,
-      "macd_hist|zscore": 0.5,
+      "macd_hist|zscore": 0.47,
       "stochrsi|obv": 0.13,
-      "stochrsi|zscore": 0.37,
-      "obv|zscore": 0.27
+      "stochrsi|zscore": 0.35,
+      "obv|zscore": 0.26
      },
      "redundant_pairs": [
       {
@@ -3169,16 +2724,16 @@
     }
    },
    "fair_value": 2122.16,
-   "fair_value_basis": "reverse DCF: delivered growth 36.9% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +199% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
+   "fair_value_basis": "reverse DCF: delivered growth 36.9% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +177% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 709.77001953125,
+    "spot": 767.0599975585938,
     "fair_value": 2122.16,
     "tiers": [
      {
       "tier": "good",
       "price": 1867.5,
-      "pct_from_spot": 163.1,
+      "pct_from_spot": 143.5,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -3187,7 +2742,7 @@
      {
       "tier": "great",
       "price": 1655.28,
-      "pct_from_spot": 133.2,
+      "pct_from_spot": 115.8,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -3196,7 +2751,7 @@
      {
       "tier": "fantastic",
       "price": 1315.74,
-      "pct_from_spot": 85.4,
+      "pct_from_spot": 71.5,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -3224,39 +2779,39 @@
    "news_unavailable": "MU: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=MU&region=US&lang=en-US"
   },
   "MZTI": {
-   "spot": 112.83000183105469,
-   "as_of": "2026-12-10",
+   "spot": 111.18499755859375,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 52.8,
-     "macd_hist": 0.136,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.61,
-     "stoch_rsi_state": "neutral"
+     "rsi": 48.7,
+     "macd_hist": -0.36,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.18,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 69061.28924701369,
+     "obv_slope": 68483.4614337325,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 1.11,
+     "zscore": 0.7,
      "state": "normal"
     },
     "independence": {
      "correlations": {
       "rsi|macd_hist": 0.64,
-      "rsi|stochrsi": 0.61,
-      "rsi|obv": 0.3,
+      "rsi|stochrsi": 0.59,
+      "rsi|obv": 0.29,
       "rsi|zscore": 0.91,
       "macd_hist|stochrsi": 0.84,
-      "macd_hist|obv": 0.13,
-      "macd_hist|zscore": 0.6,
+      "macd_hist|obv": 0.12,
+      "macd_hist|zscore": 0.59,
       "stochrsi|obv": 0.15,
-      "stochrsi|zscore": 0.52,
+      "stochrsi|zscore": 0.5,
       "obv|zscore": 0.24
      },
      "redundant_pairs": [
@@ -3283,13 +2838,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 5.6%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 112.83000183105469,
+    "spot": 111.18499755859375,
     "fair_value": 143.9,
     "tiers": [
      {
       "tier": "good",
       "price": 126.63,
-      "pct_from_spot": 12.2,
+      "pct_from_spot": 13.9,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -3298,7 +2853,7 @@
      {
       "tier": "great",
       "price": 105.47,
-      "pct_from_spot": -6.5,
+      "pct_from_spot": -5.1,
       "discount_to_fv": 22.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -3307,7 +2862,7 @@
      {
       "tier": "fantastic",
       "price": 89.22,
-      "pct_from_spot": -20.9,
+      "pct_from_spot": -19.8,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -3334,41 +2889,41 @@
    "news": [],
    "news_unavailable": "MZTI: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=MZTI&region=US&lang=en-US"
   },
-  "NRG": {
-   "spot": 98.2300033569336,
-   "as_of": "2026-12-10",
+  "NSIT": {
+   "spot": 156.38999938964844,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 51.3,
-     "macd_hist": 0.578,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.69,
+     "rsi": 45.3,
+     "macd_hist": -0.168,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.33,
      "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 93378.01889415116,
+     "obv_slope": 146655.29419283321,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.08,
+     "zscore": -0.98,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.79,
-      "rsi|stochrsi": 0.76,
-      "rsi|obv": 0.32,
-      "rsi|zscore": 0.9,
-      "macd_hist|stochrsi": 0.85,
-      "macd_hist|obv": 0.12,
-      "macd_hist|zscore": 0.63,
-      "stochrsi|obv": 0.14,
-      "stochrsi|zscore": 0.57,
-      "obv|zscore": 0.24
+      "rsi|macd_hist": 0.55,
+      "rsi|stochrsi": 0.44,
+      "rsi|obv": 0.25,
+      "rsi|zscore": 0.93,
+      "macd_hist|stochrsi": 0.79,
+      "macd_hist|obv": 0.11,
+      "macd_hist|zscore": 0.41,
+      "stochrsi|obv": 0.17,
+      "stochrsi|zscore": 0.26,
+      "obv|zscore": 0.2
      },
      "redundant_pairs": [
       {
@@ -3376,110 +2931,55 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.9
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.85
+       "corr": 0.93
       }
      ],
-     "effective_signals": 3,
+     "effective_signals": 4,
      "note": "Pairs above 0.8 should count as one signal, not two."
     }
    },
-   "fair_value": 285.5,
-   "fair_value_basis": "reverse DCF: delivered growth 27.6% capped at 15%, assumed WACC 6.0%, 10 years then 2.5% terminal \u2014 NOTE: implies +191% against the current price. A gap that size is the growth and discount assumptions talking, not a measurement of the company.",
-   "solvency_basis": "net debt/EBITDA (Altman does not apply to this sector)",
-   "ladder": {
-    "spot": 98.2300033569336,
-    "fair_value": 285.5,
-    "tiers": [
-     {
-      "tier": "good",
-      "price": 251.24,
-      "pct_from_spot": 155.8,
-      "discount_to_fv": 12.0,
-      "anchored_on": "fair-value discount",
-      "status": "reached",
-      "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
-     },
-     {
-      "tier": "great",
-      "price": 222.69,
-      "pct_from_spot": 126.7,
-      "discount_to_fv": 22.0,
-      "anchored_on": "fair-value discount",
-      "status": "reached",
-      "note": "Meaningful discount, usually at a technical level or the low end of the historical multiple range. Add here."
-     },
-     {
-      "tier": "fantastic",
-      "price": 177.01,
-      "pct_from_spot": 80.2,
-      "discount_to_fv": 38.0,
-      "anchored_on": "fair-value discount",
-      "status": "reached",
-      "note": "Deep value or a broken thesis, and price cannot tell you which. Only act with confirmation.",
-      "confirmation": {
-       "required": true,
-       "met": null,
-       "unconfirmable": true,
-       "missing_inputs": [
-        "insider buying",
-        "estimate revisions"
-       ],
-       "checks": {
-        "solvency_intact": true,
-        "insider_buying": null,
-        "estimates_not_collapsing": null
-       },
-       "if_unmet": "Treat as a falling knife, not a discount. The tier exists to be waited for, not automatically bought.",
-       "if_unconfirmable": "Not confirmed and not refuted: insider buying, estimate revisions has no source, so the check cannot be run. Treat it as unconfirmed \u2014 the tier's whole purpose is that price alone cannot tell cheap from impaired."
-      }
-     }
-    ]
-   },
+   "fair_value": null,
+   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
+   "solvency_basis": null,
+   "ladder": null,
    "news": [],
-   "news_unavailable": "NRG: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=NRG&region=US&lang=en-US"
+   "news_unavailable": "NSIT: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=NSIT&region=US&lang=en-US"
   },
   "ONC": {
-   "spot": 439.7900085449219,
-   "as_of": "2026-12-10",
+   "spot": 439.04998779296875,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 62.5,
-     "macd_hist": 1.152,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.76,
+     "rsi": 59.9,
+     "macd_hist": -0.796,
+     "macd_cross": "bearish",
+     "stoch_rsi_k": 0.25,
      "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 51099.97777160333,
+     "obv_slope": 55917.527090858704,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 1.65,
+     "zscore": 1.44,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.72,
-      "rsi|stochrsi": 0.68,
-      "rsi|obv": 0.34,
+      "rsi|macd_hist": 0.71,
+      "rsi|stochrsi": 0.66,
+      "rsi|obv": 0.32,
       "rsi|zscore": 0.92,
-      "macd_hist|stochrsi": 0.87,
-      "macd_hist|obv": 0.21,
-      "macd_hist|zscore": 0.5,
-      "stochrsi|obv": 0.22,
-      "stochrsi|zscore": 0.47,
-      "obv|zscore": 0.26
+      "macd_hist|stochrsi": 0.86,
+      "macd_hist|obv": 0.2,
+      "macd_hist|zscore": 0.49,
+      "stochrsi|obv": 0.2,
+      "stochrsi|zscore": 0.46,
+      "obv|zscore": 0.24
      },
      "redundant_pairs": [
       {
@@ -3494,7 +2994,7 @@
         "macd_hist",
         "stochrsi"
        ],
-       "corr": 0.87
+       "corr": 0.86
       }
      ],
      "effective_signals": 3,
@@ -3505,7 +3005,7 @@
    "fair_value_basis": "reverse DCF: delivered growth 76.8% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 439.7900085449219,
+    "spot": 439.04998779296875,
     "fair_value": 29.06,
     "tiers": [
      {
@@ -3557,39 +3057,39 @@
    "news_unavailable": "ONC: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ONC&region=US&lang=en-US"
   },
   "PAYX": {
-   "spot": 112.68000030517578,
-   "as_of": "2026-12-10",
+   "spot": 106.12000274658203,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 44.7,
-     "macd_hist": -0.318,
+     "rsi": 32.4,
+     "macd_hist": -1.075,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.32,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.0,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 352904.40677967115,
+     "obv_slope": 359442.86148931086,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.22,
+     "zscore": -0.8,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.63,
-      "rsi|stochrsi": 0.47,
-      "rsi|obv": 0.28,
+      "rsi|macd_hist": 0.64,
+      "rsi|stochrsi": 0.48,
+      "rsi|obv": 0.29,
       "rsi|zscore": 0.91,
       "macd_hist|stochrsi": 0.78,
-      "macd_hist|obv": 0.14,
-      "macd_hist|zscore": 0.35,
-      "stochrsi|obv": 0.08,
-      "stochrsi|zscore": 0.26,
+      "macd_hist|obv": 0.15,
+      "macd_hist|zscore": 0.36,
+      "stochrsi|obv": 0.09,
+      "stochrsi|zscore": 0.27,
       "obv|zscore": 0.19
      },
      "redundant_pairs": [
@@ -3609,13 +3109,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 9.9%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 112.68000030517578,
+    "spot": 106.12000274658203,
     "fair_value": 168.65,
     "tiers": [
      {
       "tier": "good",
       "price": 148.41,
-      "pct_from_spot": 31.7,
+      "pct_from_spot": 39.9,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -3624,7 +3124,7 @@
      {
       "tier": "great",
       "price": 131.55,
-      "pct_from_spot": 16.7,
+      "pct_from_spot": 24.0,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -3633,7 +3133,7 @@
      {
       "tier": "fantastic",
       "price": 98.5,
-      "pct_from_spot": -12.6,
+      "pct_from_spot": -7.2,
       "discount_to_fv": 38.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -3661,39 +3161,39 @@
    "news_unavailable": "PAYX: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=PAYX&region=US&lang=en-US"
   },
   "POWI": {
-   "spot": 38.709999084472656,
-   "as_of": "2026-12-10",
+   "spot": 40.369998931884766,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 40.7,
-     "macd_hist": -0.171,
+     "rsi": 44.6,
+     "macd_hist": -0.088,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.38,
+     "stoch_rsi_k": 0.3,
      "stoch_rsi_state": "neutral"
     },
     "flow": {
      "weight": "independent",
-     "state": "bullish divergence",
-     "obv_slope": -108965.73770491703,
+     "state": "confirming",
+     "obv_slope": -96477.23337037877,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.85,
+     "zscore": -1.29,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.5,
+      "rsi|macd_hist": 0.51,
       "rsi|stochrsi": 0.42,
       "rsi|obv": 0.3,
       "rsi|zscore": 0.92,
       "macd_hist|stochrsi": 0.75,
-      "macd_hist|obv": 0.11,
-      "macd_hist|zscore": 0.33,
-      "stochrsi|obv": 0.08,
-      "stochrsi|zscore": 0.18,
+      "macd_hist|obv": 0.12,
+      "macd_hist|zscore": 0.34,
+      "stochrsi|obv": 0.09,
+      "stochrsi|zscore": 0.19,
       "obv|zscore": 0.22
      },
      "redundant_pairs": [
@@ -3713,13 +3213,13 @@
    "fair_value_basis": "reverse DCF: delivered growth -1.9%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 38.709999084472656,
+    "spot": 40.369998931884766,
     "fair_value": 18.61,
     "tiers": [
      {
       "tier": "good",
       "price": 16.38,
-      "pct_from_spot": -57.7,
+      "pct_from_spot": -59.4,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -3728,7 +3228,7 @@
      {
       "tier": "great",
       "price": 14.52,
-      "pct_from_spot": -62.5,
+      "pct_from_spot": -64.0,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -3737,7 +3237,7 @@
      {
       "tier": "fantastic",
       "price": 11.54,
-      "pct_from_spot": -70.2,
+      "pct_from_spot": -71.4,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -3764,104 +3264,41 @@
    "news": [],
    "news_unavailable": "POWI: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=POWI&region=US&lang=en-US"
   },
-  "PRLB": {
-   "spot": 70.54000091552734,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 52.8,
-     "macd_hist": 1.734,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.95,
-     "stoch_rsi_state": "overbought"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -44973.62878577372,
-     "trend": "distribution"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": -0.62,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.74,
-      "rsi|stochrsi": 0.64,
-      "rsi|obv": 0.3,
-      "rsi|zscore": 0.93,
-      "macd_hist|stochrsi": 0.84,
-      "macd_hist|obv": 0.15,
-      "macd_hist|zscore": 0.61,
-      "stochrsi|obv": 0.11,
-      "stochrsi|zscore": 0.43,
-      "obv|zscore": 0.26
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.93
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.84
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
-   "solvency_basis": null,
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "PRLB: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=PRLB&region=US&lang=en-US"
-  },
   "RL": {
-   "spot": 381.82000732421875,
-   "as_of": "2026-12-10",
+   "spot": 379.8500061035156,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 44.5,
-     "macd_hist": -1.821,
+     "rsi": 44.1,
+     "macd_hist": -2.372,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.35,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.16,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 76408.42456237922,
+     "obv_slope": 51321.638149486775,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.12,
+     "zscore": -0.14,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.75,
-      "rsi|stochrsi": 0.58,
+      "rsi|macd_hist": 0.76,
+      "rsi|stochrsi": 0.59,
       "rsi|obv": 0.31,
-      "rsi|zscore": 0.9,
+      "rsi|zscore": 0.89,
       "macd_hist|stochrsi": 0.86,
       "macd_hist|obv": 0.16,
-      "macd_hist|zscore": 0.54,
+      "macd_hist|zscore": 0.55,
       "stochrsi|obv": 0.2,
-      "stochrsi|zscore": 0.36,
-      "obv|zscore": 0.21
+      "stochrsi|zscore": 0.37,
+      "obv|zscore": 0.2
      },
      "redundant_pairs": [
       {
@@ -3869,7 +3306,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.9
+       "corr": 0.89
       },
       {
        "pair": [
@@ -3887,13 +3324,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 13.0%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 381.82000732421875,
+    "spot": 379.8500061035156,
     "fair_value": 658.89,
     "tiers": [
      {
       "tier": "good",
       "price": 579.82,
-      "pct_from_spot": 51.9,
+      "pct_from_spot": 52.6,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -3902,7 +3339,7 @@
      {
       "tier": "great",
       "price": 513.93,
-      "pct_from_spot": 34.6,
+      "pct_from_spot": 35.3,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -3911,7 +3348,7 @@
      {
       "tier": "fantastic",
       "price": 368.97,
-      "pct_from_spot": -3.4,
+      "pct_from_spot": -2.9,
       "discount_to_fv": 38.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -3938,97 +3375,41 @@
    "news": [],
    "news_unavailable": "RL: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=RL&region=US&lang=en-US"
   },
-  "RVMD": {
-   "spot": 181.0399932861328,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 50.1,
-     "macd_hist": 1.518,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.74,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -146120.45846068053,
-     "trend": "distribution"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": -0.52,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.69,
-      "rsi|stochrsi": 0.48,
-      "rsi|obv": 0.39,
-      "rsi|zscore": 0.9,
-      "macd_hist|stochrsi": 0.79,
-      "macd_hist|obv": 0.2,
-      "macd_hist|zscore": 0.5,
-      "stochrsi|obv": 0.19,
-      "stochrsi|zscore": 0.27,
-      "obv|zscore": 0.31
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.9
-      }
-     ],
-     "effective_signals": 4,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fair value: free cash flow is negative or not derivable, and a DCF on it would be arithmetic without meaning",
-   "solvency_basis": "net debt/EBITDA (Altman does not apply to this sector)",
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "RVMD: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=RVMD&region=US&lang=en-US"
-  },
   "SF": {
-   "spot": 62.88999938964844,
-   "as_of": "2026-12-10",
+   "spot": 62.11000061035156,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 26.0,
-     "macd_hist": -0.51,
+     "rsi": 25.8,
+     "macd_hist": -0.613,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.09,
+     "stoch_rsi_k": 0.05,
      "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
-     "state": "confirming",
-     "obv_slope": -279575.64879132924,
+     "state": "bullish divergence",
+     "obv_slope": -307859.39552653144,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -2.55,
+     "zscore": -2.56,
      "state": "depressed"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.62,
-      "rsi|stochrsi": 0.47,
-      "rsi|obv": 0.26,
-      "rsi|zscore": 0.88,
+      "rsi|macd_hist": 0.63,
+      "rsi|stochrsi": 0.48,
+      "rsi|obv": 0.28,
+      "rsi|zscore": 0.89,
       "macd_hist|stochrsi": 0.89,
-      "macd_hist|obv": 0.13,
+      "macd_hist|obv": 0.14,
       "macd_hist|zscore": 0.34,
-      "stochrsi|obv": 0.13,
-      "stochrsi|zscore": 0.19,
-      "obv|zscore": 0.16
+      "stochrsi|obv": 0.14,
+      "stochrsi|zscore": 0.2,
+      "obv|zscore": 0.18
      },
      "redundant_pairs": [
       {
@@ -4036,7 +3417,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.88
+       "corr": 0.89
       },
       {
        "pair": [
@@ -4057,222 +3438,40 @@
    "news": [],
    "news_unavailable": "SF: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SF&region=US&lang=en-US"
   },
-  "SLN": {
-   "spot": 19.920000076293945,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 74.8,
-     "macd_hist": -0.195,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.0,
-     "stoch_rsi_state": "oversold"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "bearish divergence",
-     "obv_slope": 2252419.5887746597,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": 0.77,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.47,
-      "rsi|stochrsi": 0.45,
-      "rsi|obv": 0.17,
-      "rsi|zscore": 0.87,
-      "macd_hist|stochrsi": 0.68,
-      "macd_hist|obv": 0.21,
-      "macd_hist|zscore": 0.48,
-      "stochrsi|obv": 0.09,
-      "stochrsi|zscore": 0.38,
-      "obv|zscore": 0.2
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.87
-      }
-     ],
-     "effective_signals": 4,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
-   "solvency_basis": null,
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "SLN: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SLN&region=US&lang=en-US"
-  },
-  "SUNC": {
-   "spot": 66.62999725341797,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 52.6,
-     "macd_hist": 0.6,
-     "macd_cross": "bullish",
-     "stoch_rsi_k": 0.89,
-     "stoch_rsi_state": "overbought"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": 26981.494859683524,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": -0.61,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.64,
-      "rsi|stochrsi": 0.51,
-      "rsi|obv": 0.25,
-      "rsi|zscore": 0.94,
-      "macd_hist|stochrsi": 0.84,
-      "macd_hist|obv": 0.09,
-      "macd_hist|zscore": 0.48,
-      "stochrsi|obv": 0.1,
-      "stochrsi|zscore": 0.34,
-      "obv|zscore": 0.18
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.94
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.84
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fair value: five-year delivered growth is not measurable, so there is nothing to value against",
-   "solvency_basis": "Altman Z",
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "SUNC: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SUNC&region=US&lang=en-US"
-  },
-  "SXC": {
-   "spot": 9.739999771118164,
-   "as_of": "2026-12-10",
+  "TPR": {
+   "spot": 119.11000061035156,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
      "rsi": 40.5,
-     "macd_hist": -0.024,
+     "macd_hist": -1.412,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.54,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "confirming",
-     "obv_slope": 211104.9958321758,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": -0.86,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.72,
-      "rsi|stochrsi": 0.54,
-      "rsi|obv": 0.32,
-      "rsi|zscore": 0.87,
-      "macd_hist|stochrsi": 0.82,
-      "macd_hist|obv": 0.16,
-      "macd_hist|zscore": 0.44,
-      "stochrsi|obv": 0.15,
-      "stochrsi|zscore": 0.27,
-      "obv|zscore": 0.25
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.87
-      },
-      {
-       "pair": [
-        "macd_hist",
-        "stochrsi"
-       ],
-       "corr": 0.82
-      }
-     ],
-     "effective_signals": 3,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": null,
-   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
-   "solvency_basis": null,
-   "ladder": null,
-   "news": [],
-   "news_unavailable": "SXC: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=SXC&region=US&lang=en-US"
-  },
-  "TPR": {
-   "spot": 119.97000122070312,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 41.1,
-     "macd_hist": -1.243,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.15,
+     "stoch_rsi_k": 0.06,
      "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 145905.45151431454,
+     "obv_slope": 200222.55804390932,
      "trend": "accumulation"
     },
     "position": {
      "weight": "independent",
-     "zscore": -0.18,
+     "zscore": -0.33,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.66,
-      "rsi|stochrsi": 0.52,
+      "rsi|macd_hist": 0.65,
+      "rsi|stochrsi": 0.51,
       "rsi|obv": 0.29,
       "rsi|zscore": 0.94,
       "macd_hist|stochrsi": 0.86,
       "macd_hist|obv": 0.09,
-      "macd_hist|zscore": 0.55,
+      "macd_hist|zscore": 0.54,
       "stochrsi|obv": 0.11,
-      "stochrsi|zscore": 0.4,
+      "stochrsi|zscore": 0.39,
       "obv|zscore": 0.22
      },
      "redundant_pairs": [
@@ -4299,13 +3498,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 6.9%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 119.97000122070312,
+    "spot": 119.11000061035156,
     "fair_value": 182.18,
     "tiers": [
      {
       "tier": "good",
       "price": 160.32,
-      "pct_from_spot": 33.6,
+      "pct_from_spot": 34.6,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -4314,7 +3513,7 @@
      {
       "tier": "great",
       "price": 142.1,
-      "pct_from_spot": 18.4,
+      "pct_from_spot": 19.3,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -4323,7 +3522,7 @@
      {
       "tier": "fantastic",
       "price": 110.51,
-      "pct_from_spot": -7.9,
+      "pct_from_spot": -7.2,
       "discount_to_fv": 38.0,
       "anchored_on": "support level",
       "status": "awaiting",
@@ -4351,40 +3550,40 @@
    "news_unavailable": "TPR: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=TPR&region=US&lang=en-US"
   },
   "ULTA": {
-   "spot": 636.5499877929688,
-   "as_of": "2026-12-10",
+   "spot": 612.260009765625,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 48.4,
-     "macd_hist": -1.468,
+     "rsi": 40.9,
+     "macd_hist": -4.917,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.5,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.0,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 1187.427063073664,
-     "trend": "accumulation"
+     "obv_slope": -495.18257849249295,
+     "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": 0.59,
+     "zscore": -0.05,
      "state": "normal"
     },
     "independence": {
      "correlations": {
       "rsi|macd_hist": 0.53,
       "rsi|stochrsi": 0.48,
-      "rsi|obv": 0.3,
+      "rsi|obv": 0.31,
       "rsi|zscore": 0.93,
-      "macd_hist|stochrsi": 0.77,
-      "macd_hist|obv": 0.21,
-      "macd_hist|zscore": 0.37,
+      "macd_hist|stochrsi": 0.78,
+      "macd_hist|obv": 0.22,
+      "macd_hist|zscore": 0.35,
       "stochrsi|obv": 0.25,
-      "stochrsi|zscore": 0.25,
-      "obv|zscore": 0.2
+      "stochrsi|zscore": 0.24,
+      "obv|zscore": 0.21
      },
      "redundant_pairs": [
       {
@@ -4403,13 +3602,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 15.0% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 636.5499877929688,
+    "spot": 612.260009765625,
     "fair_value": 970.22,
     "tiers": [
      {
       "tier": "good",
       "price": 853.79,
-      "pct_from_spot": 34.1,
+      "pct_from_spot": 39.4,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -4418,7 +3617,7 @@
      {
       "tier": "great",
       "price": 756.77,
-      "pct_from_spot": 18.9,
+      "pct_from_spot": 23.6,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -4427,7 +3626,7 @@
      {
       "tier": "fantastic",
       "price": 601.54,
-      "pct_from_spot": -5.5,
+      "pct_from_spot": -1.8,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "awaiting",
@@ -4454,41 +3653,41 @@
    "news": [],
    "news_unavailable": "ULTA: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ULTA&region=US&lang=en-US"
   },
-  "VEON": {
-   "spot": 74.72000122070312,
-   "as_of": "2026-12-10",
+  "VOD": {
+   "spot": 15.364999771118164,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 42.4,
-     "macd_hist": -0.437,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.25,
-     "stoch_rsi_state": "neutral"
+     "rsi": 62.0,
+     "macd_hist": 0.239,
+     "macd_cross": "bullish",
+     "stoch_rsi_k": 1.0,
+     "stoch_rsi_state": "overbought"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 13998.138371770592,
-     "trend": "accumulation"
+     "obv_slope": -894704.0357043569,
+     "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -0.72,
+     "zscore": -0.01,
      "state": "normal"
     },
     "independence": {
      "correlations": {
-      "rsi|macd_hist": 0.65,
-      "rsi|stochrsi": 0.51,
-      "rsi|obv": 0.31,
-      "rsi|zscore": 0.89,
-      "macd_hist|stochrsi": 0.76,
-      "macd_hist|obv": 0.11,
-      "macd_hist|zscore": 0.51,
-      "stochrsi|obv": 0.11,
-      "stochrsi|zscore": 0.34,
-      "obv|zscore": 0.26
+      "rsi|macd_hist": 0.69,
+      "rsi|stochrsi": 0.64,
+      "rsi|obv": 0.33,
+      "rsi|zscore": 0.93,
+      "macd_hist|stochrsi": 0.78,
+      "macd_hist|obv": 0.19,
+      "macd_hist|zscore": 0.47,
+      "stochrsi|obv": 0.21,
+      "stochrsi|zscore": 0.44,
+      "obv|zscore": 0.25
      },
      "redundant_pairs": [
       {
@@ -4496,7 +3695,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.89
+       "corr": 0.93
       }
      ],
      "effective_signals": 4,
@@ -4504,151 +3703,47 @@
     }
    },
    "fair_value": null,
-   "fair_value_basis": "no fundamentals record was built for this symbol in the current run",
-   "solvency_basis": null,
+   "fair_value_basis": "no fair value: free cash flow is negative or not derivable, and a DCF on it would be arithmetic without meaning",
+   "solvency_basis": "Altman Z",
    "ladder": null,
    "news": [],
-   "news_unavailable": "VEON: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=VEON&region=US&lang=en-US"
+   "news_unavailable": "VOD: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=VOD&region=US&lang=en-US"
   },
-  "VRNS": {
-   "spot": 49.65999984741211,
-   "as_of": "2026-12-10",
+  "YETI": {
+   "spot": 32.720001220703125,
+   "as_of": "2026-12-15",
    "panel": {
     "momentum": {
      "weight": "one signal, three readings",
-     "rsi": 55.4,
-     "macd_hist": -0.004,
+     "rsi": 29.4,
+     "macd_hist": -0.277,
      "macd_cross": "bearish",
-     "stoch_rsi_k": 0.62,
-     "stoch_rsi_state": "neutral"
+     "stoch_rsi_k": 0.0,
+     "stoch_rsi_state": "oversold"
     },
     "flow": {
      "weight": "independent",
      "state": "confirming",
-     "obv_slope": 561555.2903584356,
-     "trend": "accumulation"
-    },
-    "position": {
-     "weight": "independent",
-     "zscore": 1.08,
-     "state": "normal"
-    },
-    "independence": {
-     "correlations": {
-      "rsi|macd_hist": 0.37,
-      "rsi|stochrsi": 0.29,
-      "rsi|obv": 0.22,
-      "rsi|zscore": 0.93,
-      "macd_hist|stochrsi": 0.75,
-      "macd_hist|obv": 0.11,
-      "macd_hist|zscore": 0.23,
-      "stochrsi|obv": 0.11,
-      "stochrsi|zscore": 0.15,
-      "obv|zscore": 0.21
-     },
-     "redundant_pairs": [
-      {
-       "pair": [
-        "rsi",
-        "zscore"
-       ],
-       "corr": 0.93
-      }
-     ],
-     "effective_signals": 4,
-     "note": "Pairs above 0.8 should count as one signal, not two."
-    }
-   },
-   "fair_value": 48.21,
-   "fair_value_basis": "reverse DCF: delivered growth 16.3% capped at 15%, assumed WACC 9.0%, 10 years then 2.5% terminal",
-   "solvency_basis": "Altman Z",
-   "ladder": {
-    "spot": 49.65999984741211,
-    "fair_value": 48.21,
-    "tiers": [
-     {
-      "tier": "good",
-      "price": 40.82,
-      "pct_from_spot": -17.8,
-      "discount_to_fv": 12.0,
-      "anchored_on": "support level",
-      "status": "awaiting",
-      "note": "Fair-value discount clears the hurdle rate. Start a position; expect to average down."
-     },
-     {
-      "tier": "great",
-      "price": 37.6,
-      "pct_from_spot": -24.3,
-      "discount_to_fv": 22.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Meaningful discount, usually at a technical level or the low end of the historical multiple range. Add here."
-     },
-     {
-      "tier": "fantastic",
-      "price": 29.89,
-      "pct_from_spot": -39.8,
-      "discount_to_fv": 38.0,
-      "anchored_on": "fair-value discount",
-      "status": "awaiting",
-      "note": "Deep value or a broken thesis, and price cannot tell you which. Only act with confirmation.",
-      "confirmation": {
-       "required": true,
-       "met": null,
-       "unconfirmable": true,
-       "missing_inputs": [
-        "insider buying",
-        "estimate revisions"
-       ],
-       "checks": {
-        "solvency_intact": true,
-        "insider_buying": null,
-        "estimates_not_collapsing": null
-       },
-       "if_unmet": "Treat as a falling knife, not a discount. The tier exists to be waited for, not automatically bought.",
-       "if_unconfirmable": "Not confirmed and not refuted: insider buying, estimate revisions has no source, so the check cannot be run. Treat it as unconfirmed \u2014 the tier's whole purpose is that price alone cannot tell cheap from impaired."
-      }
-     }
-    ]
-   },
-   "news": [],
-   "news_unavailable": "VRNS: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=VRNS&region=US&lang=en-US"
-  },
-  "YETI": {
-   "spot": 34.790000915527344,
-   "as_of": "2026-12-10",
-   "panel": {
-    "momentum": {
-     "weight": "one signal, three readings",
-     "rsi": 34.8,
-     "macd_hist": -0.065,
-     "macd_cross": "bearish",
-     "stoch_rsi_k": 0.51,
-     "stoch_rsi_state": "neutral"
-    },
-    "flow": {
-     "weight": "independent",
-     "state": "bullish divergence",
-     "obv_slope": -230959.53042511668,
+     "obv_slope": -297106.71442067093,
      "trend": "distribution"
     },
     "position": {
      "weight": "independent",
-     "zscore": -1.98,
-     "state": "normal"
+     "zscore": -2.25,
+     "state": "depressed"
     },
     "independence": {
      "correlations": {
       "rsi|macd_hist": 0.56,
-      "rsi|stochrsi": 0.46,
-      "rsi|obv": 0.28,
-      "rsi|zscore": 0.93,
+      "rsi|stochrsi": 0.48,
+      "rsi|obv": 0.31,
+      "rsi|zscore": 0.94,
       "macd_hist|stochrsi": 0.85,
-      "macd_hist|obv": 0.18,
+      "macd_hist|obv": 0.19,
       "macd_hist|zscore": 0.44,
       "stochrsi|obv": 0.17,
-      "stochrsi|zscore": 0.31,
-      "obv|zscore": 0.21
+      "stochrsi|zscore": 0.34,
+      "obv|zscore": 0.24
      },
      "redundant_pairs": [
       {
@@ -4656,7 +3751,7 @@
         "rsi",
         "zscore"
        ],
-       "corr": 0.93
+       "corr": 0.94
       },
       {
        "pair": [
@@ -4674,13 +3769,13 @@
    "fair_value_basis": "reverse DCF: delivered growth 11.3%, assumed WACC 9.0%, 10 years then 2.5% terminal",
    "solvency_basis": "Altman Z",
    "ladder": {
-    "spot": 34.790000915527344,
+    "spot": 32.720001220703125,
     "fair_value": 81.39,
     "tiers": [
      {
       "tier": "good",
       "price": 71.62,
-      "pct_from_spot": 105.9,
+      "pct_from_spot": 118.9,
       "discount_to_fv": 12.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -4689,7 +3784,7 @@
      {
       "tier": "great",
       "price": 63.48,
-      "pct_from_spot": 82.5,
+      "pct_from_spot": 94.0,
       "discount_to_fv": 22.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -4698,7 +3793,7 @@
      {
       "tier": "fantastic",
       "price": 50.46,
-      "pct_from_spot": 45.0,
+      "pct_from_spot": 54.2,
       "discount_to_fv": 38.0,
       "anchored_on": "fair-value discount",
       "status": "reached",
@@ -4728,12 +3823,12 @@
  },
  "news_source": {
   "reachable": 0,
-  "refused": 53,
+  "refused": 42,
   "reason": "ADSK: 429 Client Error: Too Many Requests for url: https://feeds.finance.yahoo.com/rss/2.0/headline?s=ADSK&region=US&lang=en-US"
  },
  "unavailable": {
   "insider_buying": "SEC Form 4 is free but needs its own parser; not wired",
   "estimate_revision_3m": "analyst estimates have no free source"
  },
- "generated_at": "2026-12-11T13:25:38.040229+00:00"
+ "generated_at": "2026-12-15T18:08:50.428789+00:00"
 }
