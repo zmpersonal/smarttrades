@@ -20,8 +20,8 @@
   "widening": true
  },
  "probit": {
-  "spread": 0.47,
-  "probability": 19.9,
+  "spread": 0.45,
+  "probability": 20.3,
   "inverted": false,
   "note": "Probit output, not a forecast. n=8 recessions since 1976."
  },
@@ -34,13 +34,13 @@
  "uninversion": {
   "months_since": 27.3,
   "in_historical_window": false,
-  "score": 27.9,
+  "score": 27.8,
   "window": "6-12 months post un-inversion"
  },
  "composite": {
-  "lead_score": 37.4,
+  "lead_score": 37.5,
   "stress_score": 30.5,
-  "divergence": 6.8,
+  "divergence": 6.9,
   "read": "Mixed. No clean configuration.",
   "posture": "Watch the gap. Credit early warning is active \u2014 see the flag.",
   "credit_early_warning": {
@@ -51,8 +51,8 @@
    "read": "The low-quality tail is repricing while the index still looks calm. CCC-BB turns before headline HY OAS, so a calm headline here is expected rather than reassuring."
   },
   "lead_components": {
-   "curve_probit": 19.9,
-   "uninversion_clock": 27.9,
+   "curve_probit": 20.3,
+   "uninversion_clock": 27.8,
    "quality_dispersion": 97.2,
    "claims_trend": 0.0,
    "lei_trend": 50.0
@@ -3212,23 +3212,23 @@
  },
  "curve": {
   "t10y3m": {
-   "value": 0.47,
-   "date": "2026-12-14"
+   "value": 0.45,
+   "date": "2026-12-15"
   },
   "t10y2y": {
-   "value": 0.14,
-   "date": "2026-12-14"
+   "value": 0.17,
+   "date": "2026-12-15"
   }
  },
  "as_of": {
   "hy": "2026-12-14",
   "bb": "2026-12-14",
   "ccc": "2026-12-14",
-  "t10y3m": "2026-12-14",
-  "t10y2y": "2026-12-14",
+  "t10y3m": "2026-12-15",
+  "t10y2y": "2026-12-15",
   "sahm": "2026-11-01",
   "nfci": "2026-12-04",
   "claims": "2026-12-05"
  },
- "generated_at": "2026-12-15T17:22:10.564712+00:00"
+ "generated_at": "2026-12-16T10:48:59.682035+00:00"
 }
