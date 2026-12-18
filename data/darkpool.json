@@ -2,598 +2,38 @@
  "engine": "darkpool",
  "rows": [
   {
-   "ticker": "KOP",
-   "name": "Koppers Holdings Inc.",
-   "score": 67,
-   "dpi": 83.5,
-   "dpiz": 2.03,
-   "oe": 43.5,
-   "rvol": 1.53,
-   "coil": 0,
-   "drift": 3.3,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    78,
-    87,
-    null,
-    65,
-    0,
-    80
-   ],
-   "note": "<p>DPI 83.5% over five sessions (z 2.03), off-exchange share 43.5%, relative volume 1.53x, range coil 0.0, 20-day move 3.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$8M"
-    ],
-    [
-     "DPI z",
-     "2.03"
-    ],
-    [
-     "Off-exchange share",
-     "43.5%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
    "ticker": "IVZ",
    "name": "Invesco Ltd.",
-   "score": 65,
-   "dpi": 74.0,
-   "dpiz": 2.37,
-   "oe": 41.0,
-   "rvol": 1.25,
-   "coil": 1,
-   "drift": -6.9,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    81,
-    85,
-    null,
-    62,
-    1,
-    59
-   ],
-   "note": "<p>DPI 74.0% over five sessions (z 2.37), off-exchange share 41.0%, relative volume 1.25x, range coil 1.0, 20-day move -6.9%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$152M"
-    ],
-    [
-     "DPI z",
-     "2.37"
-    ],
-    [
-     "Off-exchange share",
-     "41.0%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "LPTH",
-   "name": "LIGHTPATH TECHNOLOGIES INC",
    "score": 64,
-   "dpi": 50.1,
-   "dpiz": 2.31,
-   "oe": 48.6,
-   "rvol": 1.05,
-   "coil": 0,
-   "drift": 0.3,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    81,
-    70,
-    null,
-    52,
-    0,
-    98
-   ],
-   "note": "<p>DPI 50.1% over five sessions (z 2.31), off-exchange share 48.6%, relative volume 1.05x, range coil 0.0, 20-day move 0.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$14M"
-    ],
-    [
-     "DPI z",
-     "2.31"
-    ],
-    [
-     "Off-exchange share",
-     "48.6%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "TCBK",
-   "name": "TRICO BANCSHARES /",
-   "score": 64,
-   "dpi": 72.6,
-   "dpiz": 1.92,
-   "oe": 44.2,
-   "rvol": 3.99,
-   "coil": 0,
-   "drift": -12.5,
+   "dpi": 71.1,
+   "dpiz": 1.96,
+   "oe": 41.9,
+   "rvol": 1.0,
+   "coil": 2,
+   "drift": -3.9,
    "si": null,
    "state": "Accumulation",
    "comp": [
     77,
-    91,
+    86,
     null,
-    89,
-    0,
-    25
+    49,
+    2,
+    77
    ],
-   "note": "<p>DPI 72.6% over five sessions (z 1.92), off-exchange share 44.2%, relative volume 3.99x, range coil 0.0, 20-day move -12.5%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 71.1% over five sessions (z 1.96), off-exchange share 41.9%, relative volume 1.0x, range coil 2.0, 20-day move -3.9%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$15M"
+     "$154M"
     ],
     [
      "DPI z",
-     "1.92"
+     "1.96"
     ],
     [
      "Off-exchange share",
-     "44.2%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "EPR",
-   "name": "EPR PROPERTIES",
-   "score": 64,
-   "dpi": 72.4,
-   "dpiz": 1.31,
-   "oe": 39.4,
-   "rvol": 2.05,
-   "coil": 7,
-   "drift": -1.8,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    69,
-    73,
-    null,
-    80,
-    7,
-    89
-   ],
-   "note": "<p>DPI 72.4% over five sessions (z 1.31), off-exchange share 39.4%, relative volume 2.05x, range coil 7.0, 20-day move -1.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$58M"
-    ],
-    [
-     "DPI z",
-     "1.31"
-    ],
-    [
-     "Off-exchange share",
-     "39.4%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "AWR",
-   "name": "AMERICAN STATES WATER CO",
-   "score": 64,
-   "dpi": 73.4,
-   "dpiz": 2.31,
-   "oe": 30.5,
-   "rvol": 1.5,
-   "coil": 9,
-   "drift": 2.8,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    81,
-    63,
-    null,
-    70,
-    9,
-    83
-   ],
-   "note": "<p>DPI 73.4% over five sessions (z 2.31), off-exchange share 30.5%, relative volume 1.5x, range coil 9.0, 20-day move 2.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$23M"
-    ],
-    [
-     "DPI z",
-     "2.31"
-    ],
-    [
-     "Off-exchange share",
-     "30.5%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "GDDY",
-   "name": "GoDaddy Inc.",
-   "score": 64,
-   "dpi": 85.8,
-   "dpiz": 2.41,
-   "oe": 50.7,
-   "rvol": 0.72,
-   "coil": 0,
-   "drift": -4.8,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    82,
-    87,
-    null,
-    44,
-    0,
-    71
-   ],
-   "note": "<p>DPI 85.8% over five sessions (z 2.41), off-exchange share 50.7%, relative volume 0.72x, range coil 0.0, 20-day move -4.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$289M"
-    ],
-    [
-     "DPI z",
-     "2.41"
-    ],
-    [
-     "Off-exchange share",
-     "50.7%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "MAN",
-   "name": "ManpowerGroup Inc.",
-   "score": 63,
-   "dpi": 65.1,
-   "dpiz": 1.53,
-   "oe": 37.4,
-   "rvol": 1.81,
-   "coil": 15,
-   "drift": -2.9,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    72,
-    65,
-    null,
-    76,
-    15,
-    83
-   ],
-   "note": "<p>DPI 65.1% over five sessions (z 1.53), off-exchange share 37.4%, relative volume 1.81x, range coil 15.0, 20-day move -2.9%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$31M"
-    ],
-    [
-     "DPI z",
-     "1.53"
-    ],
-    [
-     "Off-exchange share",
-     "37.4%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "KMX",
-   "name": "CARMAX INC",
-   "score": 63,
-   "dpi": 69.0,
-   "dpiz": 2.2,
-   "oe": 37.5,
-   "rvol": 2.25,
-   "coil": 5,
-   "drift": -1.6,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    80,
-    52,
-    null,
-    80,
-    5,
-    90
-   ],
-   "note": "<p>DPI 69.0% over five sessions (z 2.2), off-exchange share 37.5%, relative volume 2.25x, range coil 5.0, 20-day move -1.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$116M"
-    ],
-    [
-     "DPI z",
-     "2.2"
-    ],
-    [
-     "Off-exchange share",
-     "37.5%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "GIB",
-   "name": "CGI INC",
-   "score": 62,
-   "dpi": 71.8,
-   "dpiz": 1.97,
-   "oe": 35.7,
-   "rvol": 0.75,
-   "coil": 3,
-   "drift": 2.1,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    77,
-    77,
-    null,
-    40,
-    3,
-    87
-   ],
-   "note": "<p>DPI 71.8% over five sessions (z 1.97), off-exchange share 35.7%, relative volume 0.75x, range coil 3.0, 20-day move 2.1%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$41M"
-    ],
-    [
-     "DPI z",
-     "1.97"
-    ],
-    [
-     "Off-exchange share",
-     "35.7%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "SUNC",
-   "name": "SunocoCorp LLC",
-   "score": 62,
-   "dpi": 51.7,
-   "dpiz": 1.4,
-   "oe": 39.0,
-   "rvol": 2.18,
-   "coil": 10,
-   "drift": -2.0,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    71,
-    59,
-    null,
-    85,
-    10,
-    88
-   ],
-   "note": "<p>DPI 51.7% over five sessions (z 1.4), off-exchange share 39.0%, relative volume 2.18x, range coil 10.0, 20-day move -2.0%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$18M"
-    ],
-    [
-     "DPI z",
-     "1.4"
-    ],
-    [
-     "Off-exchange share",
-     "39.0%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "RKLB",
-   "name": "Rocket Lab Corp",
-   "score": 62,
-   "dpi": 59.2,
-   "dpiz": 2.78,
-   "oe": 42.7,
-   "rvol": 2.79,
-   "coil": 0,
-   "drift": -2.3,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    85,
-    40,
-    null,
-    96,
-    0,
-    86
-   ],
-   "note": "<p>DPI 59.2% over five sessions (z 2.78), off-exchange share 42.7%, relative volume 2.79x, range coil 0.0, 20-day move -2.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$862M"
-    ],
-    [
-     "DPI z",
-     "2.78"
-    ],
-    [
-     "Off-exchange share",
-     "42.7%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "APEI",
-   "name": "AMERICAN PUBLIC EDUCATION INC",
-   "score": 62,
-   "dpi": 69.1,
-   "dpiz": 1.78,
-   "oe": 45.2,
-   "rvol": 2.07,
-   "coil": 0,
-   "drift": 9.9,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    75,
-    83,
-    null,
-    79,
-    0,
-    40
-   ],
-   "note": "<p>DPI 69.1% over five sessions (z 1.78), off-exchange share 45.2%, relative volume 2.07x, range coil 0.0, 20-day move 9.9%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$10M"
-    ],
-    [
-     "DPI z",
-     "1.78"
-    ],
-    [
-     "Off-exchange share",
-     "45.2%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "IBKR",
-   "name": "Interactive Brokers Group, Inc.",
-   "score": 62,
-   "dpi": 58.6,
-   "dpiz": 1.72,
-   "oe": 42.8,
-   "rvol": 1.1,
-   "coil": 0,
-   "drift": -0.4,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    75,
-    69,
-    null,
-    55,
-    0,
-    98
-   ],
-   "note": "<p>DPI 58.6% over five sessions (z 1.72), off-exchange share 42.8%, relative volume 1.1x, range coil 0.0, 20-day move -0.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$375M"
-    ],
-    [
-     "DPI z",
-     "1.72"
-    ],
-    [
-     "Off-exchange share",
-     "42.8%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "NSIT",
-   "name": "INSIGHT ENTERPRISES INC",
-   "score": 61,
-   "dpi": 80.2,
-   "dpiz": 2.17,
-   "oe": 45.0,
-   "rvol": 0.92,
-   "coil": 0,
-   "drift": 4.5,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    80,
-    74,
-    null,
-    48,
-    0,
-    73
-   ],
-   "note": "<p>DPI 80.2% over five sessions (z 2.17), off-exchange share 45.0%, relative volume 0.92x, range coil 0.0, 20-day move 4.5%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$91M"
-    ],
-    [
-     "DPI z",
-     "2.17"
-    ],
-    [
-     "Off-exchange share",
-     "45.0%"
+     "41.9%"
     ],
     [
      "Short interest",
@@ -604,116 +44,276 @@
   {
    "ticker": "DXC",
    "name": "DXC Technology Co",
-   "score": 61,
-   "dpi": 76.3,
-   "dpiz": 2.03,
-   "oe": 32.3,
-   "rvol": 1.62,
-   "coil": 6,
-   "drift": -5.0,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    78,
-    65,
-    null,
-    68,
-    6,
-    70
-   ],
-   "note": "<p>DPI 76.3% over five sessions (z 2.03), off-exchange share 32.3%, relative volume 1.62x, range coil 6.0, 20-day move -5.0%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$32M"
-    ],
-    [
-     "DPI z",
-     "2.03"
-    ],
-    [
-     "Off-exchange share",
-     "32.3%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "BR",
-   "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
-   "score": 61,
-   "dpi": 70.6,
-   "dpiz": 2.76,
-   "oe": 34.9,
-   "rvol": 1.44,
-   "coil": 0,
-   "drift": 1.4,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    85,
-    51,
-    null,
-    66,
-    0,
-    92
-   ],
-   "note": "<p>DPI 70.6% over five sessions (z 2.76), off-exchange share 34.9%, relative volume 1.44x, range coil 0.0, 20-day move 1.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$259M"
-    ],
-    [
-     "DPI z",
-     "2.76"
-    ],
-    [
-     "Off-exchange share",
-     "34.9%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "CHRW",
-   "name": "C. H. ROBINSON WORLDWIDE, INC.",
-   "score": 61,
-   "dpi": 74.1,
-   "dpiz": 1.92,
-   "oe": 41.3,
+   "score": 64,
+   "dpi": 78.3,
+   "dpiz": 2.28,
+   "oe": 32.6,
    "rvol": 1.21,
+   "coil": 3,
+   "drift": 0.5,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    81,
+    67,
+    null,
+    57,
+    3,
+    97
+   ],
+   "note": "<p>DPI 78.3% over five sessions (z 2.28), off-exchange share 32.6%, relative volume 1.21x, range coil 3.0, 20-day move 0.5%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$35M"
+    ],
+    [
+     "DPI z",
+     "2.28"
+    ],
+    [
+     "Off-exchange share",
+     "32.6%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "AWR",
+   "name": "AMERICAN STATES WATER CO",
+   "score": 63,
+   "dpi": 76.7,
+   "dpiz": 2.61,
+   "oe": 31.0,
+   "rvol": 1.1,
    "coil": 0,
-   "drift": 0.2,
+   "drift": 2.4,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    84,
+    67,
+    null,
+    54,
+    0,
+    86
+   ],
+   "note": "<p>DPI 76.7% over five sessions (z 2.61), off-exchange share 31.0%, relative volume 1.1x, range coil 0.0, 20-day move 2.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$23M"
+    ],
+    [
+     "DPI z",
+     "2.61"
+    ],
+    [
+     "Off-exchange share",
+     "31.0%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "KOP",
+   "name": "Koppers Holdings Inc.",
+   "score": 62,
+   "dpi": 81.9,
+   "dpiz": 1.81,
+   "oe": 39.5,
+   "rvol": 1.22,
+   "coil": 0,
+   "drift": 2.3,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    76,
+    75,
+    null,
+    55,
+    0,
+    86
+   ],
+   "note": "<p>DPI 81.9% over five sessions (z 1.81), off-exchange share 39.5%, relative volume 1.22x, range coil 0.0, 20-day move 2.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$8M"
+    ],
+    [
+     "DPI z",
+     "1.81"
+    ],
+    [
+     "Off-exchange share",
+     "39.5%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "CXW",
+   "name": "CoreCivic, Inc.",
+   "score": 61,
+   "dpi": 64.6,
+   "dpiz": 1.97,
+   "oe": 29.1,
+   "rvol": 1.29,
+   "coil": 12,
+   "drift": 0.1,
    "si": null,
    "state": "Accumulation",
    "comp": [
     77,
-    61,
+    52,
     null,
-    56,
-    0,
+    61,
+    12,
     99
    ],
-   "note": "<p>DPI 74.1% over five sessions (z 1.92), off-exchange share 41.3%, relative volume 1.21x, range coil 0.0, 20-day move 0.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 64.6% over five sessions (z 1.97), off-exchange share 29.1%, relative volume 1.29x, range coil 12.0, 20-day move 0.1%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$288M"
+     "$42M"
     ],
     [
      "DPI z",
-     "1.92"
+     "1.97"
     ],
     [
      "Off-exchange share",
-     "41.3%"
+     "29.1%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "CGAU",
+   "name": "Centerra Gold Inc.",
+   "score": 61,
+   "dpi": 49.3,
+   "dpiz": 1.26,
+   "oe": 31.2,
+   "rvol": 1.15,
+   "coil": 0,
+   "drift": 0.1,
+   "si": null,
+   "state": "Neutral",
+   "comp": [
+    69,
+    69,
+    null,
+    61,
+    0,
+    100
+   ],
+   "note": "<p>DPI 49.3% over five sessions (z 1.26), off-exchange share 31.2%, relative volume 1.15x, range coil 0.0, 20-day move 0.1%. Read: Neutral.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$20M"
+    ],
+    [
+     "DPI z",
+     "1.26"
+    ],
+    [
+     "Off-exchange share",
+     "31.2%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "B",
+   "name": "BARRICK MINING CORP",
+   "score": 61,
+   "dpi": 60.2,
+   "dpiz": 1.8,
+   "oe": 37.8,
+   "rvol": 0.64,
+   "coil": 0,
+   "drift": -0.2,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    75,
+    75,
+    null,
+    34,
+    0,
+    99
+   ],
+   "note": "<p>DPI 60.2% over five sessions (z 1.8), off-exchange share 37.8%, relative volume 0.64x, range coil 0.0, 20-day move -0.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$455M"
+    ],
+    [
+     "DPI z",
+     "1.8"
+    ],
+    [
+     "Off-exchange share",
+     "37.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "BKR",
+   "name": "Baker Hughes Co",
+   "score": 61,
+   "dpi": 42.7,
+   "dpiz": 1.08,
+   "oe": 36.7,
+   "rvol": 1.23,
+   "coil": 6,
+   "drift": -3.3,
+   "si": null,
+   "state": "Neutral",
+   "comp": [
+    66,
+    80,
+    null,
+    57,
+    6,
+    80
+   ],
+   "note": "<p>DPI 42.7% over five sessions (z 1.08), off-exchange share 36.7%, relative volume 1.23x, range coil 6.0, 20-day move -3.3%. Read: Neutral.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$365M"
+    ],
+    [
+     "DPI z",
+     "1.08"
+    ],
+    [
+     "Off-exchange share",
+     "36.7%"
     ],
     [
      "Short interest",
@@ -723,69 +323,69 @@
   }
  ],
  "funnel": {
-  "finra_symbols": 8308,
-  "tape_symbols": 7216,
-  "joined_symbols": 7031,
-  "latest_session": "2026-12-16",
-  "liquid": 2827,
+  "finra_symbols": 8315,
+  "tape_symbols": 3888,
+  "joined_symbols": 3723,
+  "latest_session": "2026-12-17",
+  "liquid": 864,
   "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 1475,
-  "scored": 1351,
+  "excluded_wrong_direction": 476,
+  "scored": 387,
   "min_score": 61,
-  "passed": 18,
-  "max": 67.0,
-  "p99": 61.5,
-  "p95": 56.0,
-  "p90": 54.0,
+  "passed": 8,
+  "max": 64.0,
+  "p99": 61.139999999999986,
+  "p95": 57.0,
+  "p90": 55.0,
   "median": 46.0,
   "top": [
    {
-    "symbol": "KOP",
-    "score": 67
-   },
-   {
     "symbol": "IVZ",
-    "score": 65
-   },
-   {
-    "symbol": "LPTH",
     "score": 64
    },
    {
-    "symbol": "TCBK",
-    "score": 64
-   },
-   {
-    "symbol": "EPR",
+    "symbol": "DXC",
     "score": 64
    },
    {
     "symbol": "AWR",
-    "score": 64
-   },
-   {
-    "symbol": "GDDY",
-    "score": 64
-   },
-   {
-    "symbol": "MAN",
     "score": 63
    },
    {
-    "symbol": "KMX",
-    "score": 63
-   },
-   {
-    "symbol": "GIB",
+    "symbol": "KOP",
     "score": 62
+   },
+   {
+    "symbol": "CXW",
+    "score": 61
+   },
+   {
+    "symbol": "CGAU",
+    "score": 61
+   },
+   {
+    "symbol": "B",
+    "score": 61
+   },
+   {
+    "symbol": "BKR",
+    "score": 61
+   },
+   {
+    "symbol": "CYRX",
+    "score": 60
+   },
+   {
+    "symbol": "HNI",
+    "score": 60
    }
   ],
-  "rvol_z_available": 1343,
+  "rvol_z_available": 387,
   "block_trend_wired": false,
-  "panel_sessions": 139,
+  "panel_sessions": 140,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14187,
-  "etfs_excluded": 5879
+  "finra_symbols_before_etf_exclusion": 14196,
+  "etfs_excluded": 5881
  },
- "generated_at": "2026-12-17T03:53:13.851736+00:00"
+ "generated_at": "2026-12-18T02:38:16.497463+00:00"
 }
