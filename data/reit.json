@@ -2,9 +2,189 @@
  "engine": "reit",
  "rows": [
   {
+   "ticker": "REG",
+   "name": "REGENCY CENTERS CORPORATION",
+   "score": 87,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on growth durability.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.growth_durability",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on shareholder return.",
+     "d": "It scores 48 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.shareholder_return",
+       "shown": "48"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Fcf unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Derivation warnings.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Some figures are voided as unavailable.",
+     "d": "fcf_payout, fcf_yield could not be derived, so nothing is shown for them rather than a zero.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "FFO derivable",
+      "need": "net income + depreciation - gains on sale",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "FFO-derivation",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "FFO payout",
+      "need": "at or under 90%",
+      "value": 55.512402729805075,
+      "ok": true,
+      "field": null,
+      "note": "the statute forces 90% of TAXABLE income out, which sits below FFO, so a healthy trust lands 65-85%",
+      "check": "ffo payout",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "FFO positive",
+      "need": "the portfolio covers its costs",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ffo positive",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "FFO growing",
+      "need": "5y CAGR at or above 0",
+      "value": 23.118856072047333,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ffo growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "No deep cut",
+      "need": "not cut by a third inside 3 years",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "distribution-cut",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Leverage",
+      "need": "net debt/EBITDA under 8x",
+      "value": 3.0217110406709913,
+      "ok": true,
+      "field": null,
+      "note": "property debt is secured against assets that produce the income; an industrial's 3.5x cap describes nothing here",
+      "check": "leverage",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Dilution",
+      "need": "share count under 8%/yr",
+      "value": 1.461887974955789,
+      "ok": true,
+      "field": null,
+      "note": "trusts fund growth by issuing, so the cap is looser than an operating company's",
+      "check": "dilution",
+      "state": "pass",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 7,
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
+   },
+   "yld": 3.95,
+   "pffo": 14.4,
+   "pffop": 14,
+   "ffopay": 56,
+   "affoy": null,
+   "ffog": 23.1,
+   "nd": 3.0,
+   "comp": [
+    85,
+    98,
+    100,
+    80,
+    48
+   ],
+   "note": "<p>FFO payout 56.0% of funds from operations, priced at 14.4x FFO against 14.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag. AFFO is unavailable: this filer tags no recurring capital improvements, only growth spend.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
+   "facts": [
+    [
+     "FFO payout",
+     "56.0%"
+    ],
+    [
+     "AFFO yield",
+     "n/a"
+    ],
+    [
+     "FFO 5y CAGR",
+     "23.1%"
+    ],
+    [
+     "Net debt/EBITDA",
+     "3.0x"
+    ]
+   ]
+  },
+  {
    "ticker": "RYN",
    "name": "RAYONIER INC.",
-   "score": 73,
+   "score": 75,
    "why": [
     {
      "k": "case",
@@ -135,21 +315,21 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "yld": 11.87,
-   "pffo": 7.9,
+   "yld": 13.41,
+   "pffo": 7.0,
    "pffop": 0,
    "ffopay": 40,
-   "affoy": 4.8,
+   "affoy": 5.4,
    "ffog": 11.4,
    "nd": 0.6,
    "comp": [
     100,
-    68,
+    74,
     50,
     60,
     69
    ],
-   "note": "<p>FFO payout 40.0% of funds from operations, priced at 7.9x FFO against 0.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> dividend record ambiguous, derivation warnings.</p>",
+   "note": "<p>FFO payout 40.0% of funds from operations, priced at 7.0x FFO against 0.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> dividend record ambiguous, derivation warnings.</p>",
    "facts": [
     [
      "FFO payout",
@@ -157,7 +337,7 @@
     ],
     [
      "AFFO yield",
-     "4.8%"
+     "5.4%"
     ],
     [
      "FFO 5y CAGR",
@@ -172,16 +352,16 @@
   {
    "ticker": "NNN",
    "name": "NNN REIT, INC.",
-   "score": 73,
+   "score": 74,
    "why": [
     {
      "k": "case",
      "t": "Strongest on valuation vs own history.",
-     "d": "It scores 96 out of 100 there, its highest component.",
+     "d": "It scores 98 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.valuation_vs_own_history",
-       "shown": "96"
+       "shown": "98"
       },
       {
        "field": "component scale",
@@ -321,21 +501,21 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "yld": 5.75,
-   "pffo": 12.7,
-   "pffop": 12,
+   "yld": 5.9,
+   "pffo": 12.3,
+   "pffop": 6,
    "ffopay": 73,
    "affoy": null,
    "ffog": 8.3,
    "nd": 0.2,
    "comp": [
-    96,
+    98,
     41,
     94,
     57,
-    64
+    65
    ],
-   "note": "<p>FFO payout 73.0% of funds from operations, priced at 12.7x FFO against 12.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag. AFFO is unavailable: this filer tags no recurring capital improvements, only growth spend.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, roic 5y is ttm fallback, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
+   "note": "<p>FFO payout 73.0% of funds from operations, priced at 12.3x FFO against 6.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag. AFFO is unavailable: this filer tags no recurring capital improvements, only growth spend.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, roic 5y is ttm fallback, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
    "facts": [
     [
      "FFO payout",
@@ -358,16 +538,16 @@
   {
    "ticker": "STAG",
    "name": "STAG Industrial,\u00a0Inc.",
-   "score": 68,
+   "score": 70,
    "why": [
     {
      "k": "case",
      "t": "Strongest on valuation vs own history.",
-     "d": "It scores 92 out of 100 there, its highest component.",
+     "d": "It scores 99 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.valuation_vs_own_history",
-       "shown": "92"
+       "shown": "99"
       },
       {
        "field": "component scale",
@@ -513,21 +693,21 @@
     "passed": 6,
     "summary": "6 of 6 checked, 1 cannot be"
    },
-   "yld": 4.0,
-   "pffo": 12.1,
-   "pffop": 20,
+   "yld": 4.11,
+   "pffo": 11.8,
+   "pffop": 11,
    "ffopay": 49,
-   "affoy": 5.3,
+   "affoy": 5.5,
    "ffog": 6.7,
    "nd": null,
    "comp": [
-    92,
-    73,
+    99,
+    75,
     92,
     0,
-    29
+    30
    ],
-   "note": "<p>FFO payout 49.0% of funds from operations, priced at 12.1x FFO against 20.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> ebit unavailable, gross profit unavailable, ev history degraded, voided fields, roic 5y is ttm fallback.</p><p><b>Voided as unavailable:</b> ev_ebit_percentile_10y, net_debt_ebitda.</p>",
+   "note": "<p>FFO payout 49.0% of funds from operations, priced at 11.8x FFO against 11.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> ebit unavailable, gross profit unavailable, ev history degraded, voided fields, roic 5y is ttm fallback.</p><p><b>Voided as unavailable:</b> ev_ebit_percentile_10y, net_debt_ebitda.</p>",
    "facts": [
     [
      "FFO payout",
@@ -535,7 +715,7 @@
     ],
     [
      "AFFO yield",
-     "5.3%"
+     "5.5%"
     ],
     [
      "FFO 5y CAGR",
@@ -546,38 +726,387 @@
      "\u2014"
     ]
    ]
+  },
+  {
+   "ticker": "HST",
+   "name": "HOST HOTELS & RESORTS, INC.",
+   "score": 64,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on coverage.",
+     "d": "It scores 88 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.coverage",
+       "shown": "88"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on growth durability.",
+     "d": "It scores 50 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.growth_durability",
+       "shown": "50"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Dividend record ambiguous.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "FFO derivable",
+      "need": "net income + depreciation - gains on sale",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "FFO-derivation",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "FFO payout",
+      "need": "at or under 90%",
+      "value": 43.96612561750177,
+      "ok": true,
+      "field": null,
+      "note": "the statute forces 90% of TAXABLE income out, which sits below FFO, so a healthy trust lands 65-85%",
+      "check": "ffo payout",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "FFO positive",
+      "need": "the portfolio covers its costs",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ffo positive",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "FFO growing",
+      "need": "5y CAGR at or above 0",
+      "value": 0.0,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ffo growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "No deep cut",
+      "need": "not cut by a third inside 3 years",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "distribution-cut",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Leverage",
+      "need": "net debt/EBITDA under 8x",
+      "value": 0.591812865497076,
+      "ok": true,
+      "field": null,
+      "note": "property debt is secured against assets that produce the income; an industrial's 3.5x cap describes nothing here",
+      "check": "leverage",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Dilution",
+      "need": "share count under 8%/yr",
+      "value": -0.3365831258675622,
+      "ok": true,
+      "field": null,
+      "note": "trusts fund growth by issuing, so the cap is looser than an operating company's",
+      "check": "dilution",
+      "state": "pass",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 7,
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
+   },
+   "yld": 3.95,
+   "pffo": 11.8,
+   "pffop": 74,
+   "ffopay": 44,
+   "affoy": 6.8,
+   "ffog": 0.0,
+   "nd": 0.6,
+   "comp": [
+    55,
+    88,
+    50,
+    64,
+    59
+   ],
+   "note": "<p>FFO payout 44.0% of funds from operations, priced at 11.8x FFO against 74.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
+   "facts": [
+    [
+     "FFO payout",
+     "44.0%"
+    ],
+    [
+     "AFFO yield",
+     "6.8%"
+    ],
+    [
+     "FFO 5y CAGR",
+     "0.0%"
+    ],
+    [
+     "Net debt/EBITDA",
+     "0.6x"
+    ]
+   ]
+  },
+  {
+   "ticker": "UDR",
+   "name": "UDR, Inc.",
+   "score": 64,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on growth durability.",
+     "d": "It scores 89 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.growth_durability",
+       "shown": "89"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on balance sheet.",
+     "d": "It scores 40 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.balance_sheet",
+       "shown": "40"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Derivation warnings.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "FFO derivable",
+      "need": "net income + depreciation - gains on sale",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "FFO-derivation",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "FFO payout",
+      "need": "at or under 90%",
+      "value": 69.6914433265507,
+      "ok": true,
+      "field": null,
+      "note": "the statute forces 90% of TAXABLE income out, which sits below FFO, so a healthy trust lands 65-85%",
+      "check": "ffo payout",
+      "state": "pass",
+      "margin": "close to the limit"
+     },
+     {
+      "label": "FFO positive",
+      "need": "the portfolio covers its costs",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ffo positive",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "FFO growing",
+      "need": "5y CAGR at or above 0",
+      "value": 7.65048845963181,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ffo growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "No deep cut",
+      "need": "not cut by a third inside 3 years",
+      "value": null,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "distribution-cut",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Leverage",
+      "need": "net debt/EBITDA under 8x",
+      "value": 4.717861193005096,
+      "ok": true,
+      "field": null,
+      "note": "property debt is secured against assets that produce the income; an industrial's 3.5x cap describes nothing here",
+      "check": "leverage",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Dilution",
+      "need": "share count under 8%/yr",
+      "value": 2.33792309976677,
+      "ok": true,
+      "field": null,
+      "note": "trusts fund growth by issuing, so the cap is looser than an operating company's",
+      "check": "dilution",
+      "state": "pass",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 7,
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
+   },
+   "yld": 4.64,
+   "pffo": 15.1,
+   "pffop": 11,
+   "ffopay": 70,
+   "affoy": 4.6,
+   "ffog": 7.7,
+   "nd": 4.7,
+   "comp": [
+    84,
+    41,
+    89,
+    40,
+    49
+   ],
+   "note": "<p>FFO payout 70.0% of funds from operations, priced at 15.1x FFO against 11.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> gross profit unavailable, derivation warnings.</p>",
+   "facts": [
+    [
+     "FFO payout",
+     "70.0%"
+    ],
+    [
+     "AFFO yield",
+     "4.6%"
+    ],
+    [
+     "FFO 5y CAGR",
+     "7.7%"
+    ],
+    [
+     "Net debt/EBITDA",
+     "4.7x"
+    ]
+   ]
   }
  ],
  "stats": {
-  "n": 3,
-  "mean": 71.3,
-  "median": 73,
-  "min": 68,
-  "max": 73,
-  "rows_emitted": 3
+  "n": 6,
+  "mean": 72.3,
+  "median": 72.0,
+  "min": 64,
+  "max": 87,
+  "rows_emitted": 6
  },
  "changes": {
   "first_run": false,
-  "since": "2026-11-29T22:09:56.845334+00:00",
-  "joined": [],
-  "dropped": [
+  "since": "2026-12-06T22:16:08.508272+00:00",
+  "joined": [
    {
     "ticker": "REG",
-    "prev_score": 84,
-    "reason": "no distribution recorded \u2014 a trust that distributes nothing is a data gap, not a policy"
+    "score": 87
+   },
+   {
+    "ticker": "HST",
+    "score": 64
+   },
+   {
+    "ticker": "UDR",
+    "score": 64
    }
   ],
+  "dropped": [],
   "moved": [
    {
-    "ticker": "NNN",
-    "from": 70,
-    "to": 73,
-    "delta": 3
+    "ticker": "RYN",
+    "from": 73,
+    "to": 75,
+    "delta": 2
    },
    {
     "ticker": "STAG",
-    "from": 67,
-    "to": 68,
+    "from": 68,
+    "to": 70,
+    "delta": 2
+   },
+   {
+    "ticker": "NNN",
+    "from": 73,
+    "to": 74,
     "delta": 1
    }
   ]
@@ -586,16 +1115,16 @@
   "universe": 61,
   "built": 61,
   "data_gated": 27,
-  "business_gated": 26,
-  "near_miss": 5,
-  "passed": 3
+  "business_gated": 20,
+  "near_miss": 8,
+  "passed": 6
  },
  "counts": {
   "universe": 61,
-  "passed": 3,
-  "near_miss": 5,
-  "gated": 53,
+  "passed": 6,
+  "near_miss": 8,
+  "gated": 47,
   "min_score": 60
  },
- "generated_at": "2026-12-06T22:16:08.508272+00:00"
+ "generated_at": "2026-12-20T19:15:29.056038+00:00"
 }

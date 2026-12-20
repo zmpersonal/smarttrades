@@ -4,9 +4,9 @@
   {
    "ticker": "KNSL",
    "name": "KINSALE CAPITAL GROUP, INC.",
-   "score": 69,
-   "yld": 0.16,
-   "yz": 0.46,
+   "score": 70,
+   "yld": 0.17,
+   "yz": 0.52,
    "med": 0.15,
    "cagr": 13.6,
    "ysd": 0.0292,
@@ -15,13 +15,13 @@
    "streak": 7,
    "nd": 0.09,
    "comp": [
-    27,
+    29,
     99,
     63,
     100,
     99
    ],
-   "note": "<p>Yield of 0.16% against a five-year median of 0.15%, with 7 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "note": "<p>Yield of 0.17% against a five-year median of 0.15%, with 7 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
    "why": [
     {
      "k": "case",
@@ -41,11 +41,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 0.16% against its own five-year median of 0.15% \u2014 0.5 standard deviations above it.",
+     "d": "The yield is 0.17% against its own five-year median of 0.15% \u2014 0.5 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "0.16"
+       "shown": "0.17"
       },
       {
        "field": "yield_median_5y",
@@ -86,11 +86,11 @@
     {
      "k": "counter",
      "t": "Weakest on yield vs own history.",
-     "d": "It scores 27 out of 100 there, its lowest component.",
+     "d": "It scores 29 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.yield_vs_own_history",
-       "shown": "27"
+       "shown": "29"
       },
       {
        "field": "component scale",
@@ -101,11 +101,11 @@
     {
      "k": "counter",
      "t": "Low income today.",
-     "d": "At 0.16%, this is a dividend-growth idea rather than an income stock.",
+     "d": "At 0.17%, this is a dividend-growth idea rather than an income stock.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "0.16"
+       "shown": "0.17"
       }
      ]
     },
@@ -256,24 +256,24 @@
   {
    "ticker": "MZTI",
    "name": "The Marzetti Company",
-   "score": 69,
-   "yld": 3.45,
-   "yz": 2.62,
+   "score": 67,
+   "yld": 3.34,
+   "yz": 2.41,
    "med": 1.96,
    "cagr": 6.0,
-   "ysd": 0.5687,
-   "chow": 9.5,
+   "ysd": 0.5747,
+   "chow": 9.4,
    "pay": 53,
    "streak": 15,
    "nd": 0.56,
    "comp": [
-    89,
+    83,
     70,
-    34,
-    75,
+    33,
+    74,
     92
    ],
-   "note": "<p>Yield of 3.45% against a five-year median of 1.96%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 3.34% against a five-year median of 1.96%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
@@ -293,11 +293,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 3.45% against its own five-year median of 1.96% \u2014 2.6 standard deviations above it.",
+     "d": "The yield is 3.34% against its own five-year median of 1.96% \u2014 2.4 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "3.45"
+       "shown": "3.34"
       },
       {
        "field": "yield_median_5y",
@@ -305,7 +305,7 @@
       },
       {
        "field": "yield_z",
-       "shown": "2.6"
+       "shown": "2.4"
       }
      ]
     },
@@ -327,11 +327,11 @@
     {
      "k": "counter",
      "t": "Weakest on growth durability.",
-     "d": "It scores 34 out of 100 there, its lowest component.",
+     "d": "It scores 33 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.growth_durability",
-       "shown": "34"
+       "shown": "33"
       },
       {
        "field": "component scale",
@@ -466,23 +466,23 @@
    "ticker": "AOS",
    "name": "A. O. Smith Corporation",
    "score": 64,
-   "yld": 2.05,
-   "yz": 1.05,
+   "yld": 2.06,
+   "yz": 1.09,
    "med": 1.74,
    "cagr": 7.1,
-   "ysd": 0.2946,
+   "ysd": 0.2932,
    "chow": 9.1,
    "pay": 36,
    "streak": 16,
    "nd": -0.02,
    "comp": [
-    44,
+    45,
     94,
     44,
-    62,
+    63,
     100
    ],
-   "note": "<p>Yield of 2.05% against a five-year median of 1.74%, with 16 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 2.06% against a five-year median of 1.74%, with 16 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
@@ -502,11 +502,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 2.05% against its own five-year median of 1.74% \u2014 1.1 standard deviations above it.",
+     "d": "The yield is 2.06% against its own five-year median of 1.74% \u2014 1.1 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "2.05"
+       "shown": "2.06"
       },
       {
        "field": "yield_median_5y",
@@ -685,24 +685,24 @@
   {
    "ticker": "MORN",
    "name": "MORNINGSTAR,\u00a0INC.",
-   "score": 64,
-   "yld": 0.8,
-   "yz": 1.25,
+   "score": 63,
+   "yld": 0.79,
+   "yz": 1.21,
    "med": 0.56,
    "cagr": 8.9,
-   "ysd": 0.1893,
+   "ysd": 0.1888,
    "chow": 9.7,
    "pay": 17,
    "streak": 15,
    "nd": 0.31,
    "comp": [
-    50,
+    49,
     95,
     43,
     57,
     80
    ],
-   "note": "<p>Yield of 0.8% against a five-year median of 0.56%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> derivation warnings, rotce unavailable.</p>",
+   "note": "<p>Yield of 0.79% against a five-year median of 0.56%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> derivation warnings, rotce unavailable.</p>",
    "why": [
     {
      "k": "case",
@@ -722,11 +722,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 0.8% against its own five-year median of 0.56% \u2014 1.2 standard deviations above it.",
+     "d": "The yield is 0.79% against its own five-year median of 0.56% \u2014 1.2 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "0.8"
+       "shown": "0.79"
       },
       {
        "field": "yield_median_5y",
@@ -782,11 +782,11 @@
     {
      "k": "counter",
      "t": "Low income today.",
-     "d": "At 0.8%, this is a dividend-growth idea rather than an income stock.",
+     "d": "At 0.79%, this is a dividend-growth idea rather than an income stock.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "0.8"
+       "shown": "0.79"
       }
      ]
     },
@@ -928,33 +928,33 @@
   {
    "ticker": "DLB",
    "name": "DOLBY LABORATORIES, INC.",
-   "score": 60,
-   "yld": 2.27,
-   "yz": 2.24,
+   "score": 63,
+   "yld": 2.39,
+   "yz": 2.52,
    "med": 1.4,
    "cagr": 9.6,
-   "ysd": 0.3889,
-   "chow": 11.9,
+   "ysd": 0.3908,
+   "chow": 12.0,
    "pay": 38,
    "streak": 12,
    "nd": null,
    "comp": [
-    78,
+    86,
     74,
     25,
-    50,
+    54,
     68
    ],
-   "note": "<p>Yield of 2.27% against a five-year median of 1.4%, with 12 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
+   "note": "<p>Yield of 2.39% against a five-year median of 1.4%, with 12 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
    "why": [
     {
      "k": "case",
      "t": "Strongest on yield vs own history.",
-     "d": "It scores 78 out of 100 there, its highest component.",
+     "d": "It scores 86 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.yield_vs_own_history",
-       "shown": "78"
+       "shown": "86"
       },
       {
        "field": "component scale",
@@ -965,11 +965,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 2.27% against its own five-year median of 1.4% \u2014 2.2 standard deviations above it.",
+     "d": "The yield is 2.39% against its own five-year median of 1.4% \u2014 2.5 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "2.27"
+       "shown": "2.39"
       },
       {
        "field": "yield_median_5y",
@@ -977,7 +977,7 @@
       },
       {
        "field": "yield_z",
-       "shown": "2.2"
+       "shown": "2.5"
       }
      ]
     },
@@ -1166,79 +1166,58 @@
  ],
  "stats": {
   "n": 5,
-  "mean": 65.2,
+  "mean": 65.4,
   "median": 64,
-  "min": 60,
-  "max": 69,
+  "min": 63,
+  "max": 70,
   "rows_emitted": 5
  },
  "changes": {
   "first_run": false,
-  "since": "2026-11-22T21:16:38.485247+00:00",
+  "since": "2026-11-29T22:09:56.578672+00:00",
   "joined": [],
-  "dropped": [
-   {
-    "ticker": "WMS",
-    "prev_score": 73,
-    "reason": "below size or liquidity floor"
-   },
-   {
-    "ticker": "POOL",
-    "prev_score": 67,
-    "reason": "below size or liquidity floor"
-   },
-   {
-    "ticker": "G",
-    "prev_score": 63,
-    "reason": "below size or liquidity floor"
-   },
-   {
-    "ticker": "BAH",
-    "prev_score": 62,
-    "reason": "below size or liquidity floor"
-   }
-  ],
+  "dropped": [],
   "moved": [
    {
-    "ticker": "AOS",
-    "from": 69,
-    "to": 64,
-    "delta": -5
+    "ticker": "DLB",
+    "from": 60,
+    "to": 63,
+    "delta": 3
    },
    {
     "ticker": "MZTI",
-    "from": 73,
-    "to": 69,
-    "delta": -4
-   },
-   {
-    "ticker": "DLB",
-    "from": 63,
-    "to": 60,
-    "delta": -3
+    "from": 69,
+    "to": 67,
+    "delta": -2
    },
    {
     "ticker": "KNSL",
-    "from": 71,
-    "to": 69,
-    "delta": -2
+    "from": 69,
+    "to": 70,
+    "delta": 1
+   },
+   {
+    "ticker": "MORN",
+    "from": 64,
+    "to": 63,
+    "delta": -1
    }
   ]
  },
  "funnel": {
-  "universe": 1433,
-  "built": 1433,
-  "data_gated": 686,
-  "business_gated": 737,
+  "universe": 1430,
+  "built": 1430,
+  "data_gated": 684,
+  "business_gated": 736,
   "near_miss": 5,
   "passed": 5
  },
  "counts": {
-  "universe": 1433,
+  "universe": 1430,
   "passed": 5,
   "near_miss": 5,
-  "gated": 1423,
+  "gated": 1420,
   "min_score": 60
  },
- "generated_at": "2026-11-29T22:09:56.578672+00:00"
+ "generated_at": "2026-12-06T22:16:08.034984+00:00"
 }
