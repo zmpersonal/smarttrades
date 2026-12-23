@@ -1,151 +1,34 @@
 {
  "engine": "darkpool",
- "rows": [
-  {
-   "ticker": "CYRX",
-   "name": "Cryoport, Inc.",
-   "score": 63,
-   "dpi": 60.2,
-   "dpiz": 1.76,
-   "oe": 35.9,
-   "rvol": 0.65,
-   "coil": 11,
-   "drift": 0.2,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    75,
-    75,
-    null,
-    39,
-    11,
-    99
-   ],
-   "note": "<p>DPI 60.2% over five sessions (z 1.76), off-exchange share 35.9%, relative volume 0.65x, range coil 11.0, 20-day move 0.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$13M"
-    ],
-    [
-     "DPI z",
-     "1.76"
-    ],
-    [
-     "Off-exchange share",
-     "35.9%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "BMBL",
-   "name": "Bumble Inc.",
-   "score": 61,
-   "dpi": 60.4,
-   "dpiz": 0.96,
-   "oe": 39.1,
-   "rvol": 0.75,
-   "coil": 84,
-   "drift": 1.0,
-   "si": null,
-   "state": "Neutral",
-   "comp": [
-    65,
-    35,
-    null,
-    47,
-    84,
-    94
-   ],
-   "note": "<p>DPI 60.4% over five sessions (z 0.96), off-exchange share 39.1%, relative volume 0.75x, range coil 84.0, 20-day move 1.0%. Read: Neutral.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$15M"
-    ],
-    [
-     "DPI z",
-     "0.96"
-    ],
-    [
-     "Off-exchange share",
-     "39.1%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  }
- ],
+ "rows": [],
  "funnel": {
-  "finra_symbols": 8308,
-  "tape_symbols": 3875,
-  "joined_symbols": 3709,
-  "latest_session": "2026-12-21",
-  "liquid": 1492,
-  "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 867,
-  "scored": 624,
+  "finra_symbols": 8299,
+  "tape_symbols": 1790,
+  "joined_symbols": 1707,
+  "latest_session": "2026-12-22",
+  "liquid": 10,
+  "excluded_uncomputable": 0,
+  "excluded_wrong_direction": 9,
+  "scored": 1,
   "min_score": 61,
-  "passed": 2,
-  "max": 63.0,
-  "p99": 57.0,
-  "p95": 52.0,
-  "p90": 49.0,
-  "median": 42.0,
+  "passed": 0,
+  "max": 29.0,
+  "p99": 29.0,
+  "p95": 29.0,
+  "p90": 29.0,
+  "median": 29.0,
   "top": [
    {
-    "symbol": "CYRX",
-    "score": 63
-   },
-   {
-    "symbol": "BMBL",
-    "score": 61
-   },
-   {
-    "symbol": "BP",
-    "score": 60
-   },
-   {
-    "symbol": "FCEL",
-    "score": 60
-   },
-   {
-    "symbol": "GFR",
-    "score": 60
-   },
-   {
-    "symbol": "IVZ",
-    "score": 59
-   },
-   {
-    "symbol": "CNK",
-    "score": 57
-   },
-   {
-    "symbol": "HTLD",
-    "score": 57
-   },
-   {
-    "symbol": "ACEL",
-    "score": 56
-   },
-   {
-    "symbol": "CIGI",
-    "score": 56
+    "symbol": "ADEA",
+    "score": 29
    }
   ],
-  "rvol_z_available": 620,
+  "rvol_z_available": 1,
   "block_trend_wired": false,
   "panel_sessions": 138,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14189,
-  "etfs_excluded": 5881
+  "finra_symbols_before_etf_exclusion": 14183,
+  "etfs_excluded": 5884
  },
- "generated_at": "2026-12-22T04:13:08.022330+00:00"
+ "generated_at": "2026-12-23T03:29:08.135312+00:00"
 }

@@ -1,22 +1,22 @@
 {
  "engine": "recession",
  "oas": {
-  "level": 3.65,
+  "level": 3.57,
   "band": "normal",
   "level_score": 20,
-  "percentile_in_window": 94.8,
-  "vs_200d": 0.66,
+  "percentile_in_window": 93.0,
+  "vs_200d": 0.58,
   "above_200d": true,
-  "change_1m": 0.18,
-  "change_3m": 0.97,
-  "momentum_score": 36.7,
+  "change_1m": -0.19,
+  "change_3m": 0.91,
+  "momentum_score": 12.9,
   "caveat": "Percentile is against a 3-year FRED window, not a full cycle."
  },
  "dispersion": {
   "dispersion": 11.32,
-  "percentile_in_window": 96.8,
-  "change_3m": 2.04,
-  "score": 96.8,
+  "percentile_in_window": 96.7,
+  "change_3m": 2.08,
+  "score": 96.7,
   "widening": true
  },
  "probit": {
@@ -34,39 +34,38 @@
  "uninversion": {
   "months_since": 27.5,
   "in_historical_window": false,
-  "score": 27.0,
+  "score": 26.9,
   "window": "6-12 months post un-inversion"
  },
  "composite": {
-  "lead_score": 36.6,
-  "stress_score": 21.2,
-  "divergence": 15.3,
-  "read": "Mixed. No clean configuration.",
-  "posture": "Watch the gap. Credit early warning is active \u2014 see the flag.",
+  "lead_score": 36.5,
+  "stress_score": 14.1,
+  "divergence": 22.4,
+  "read": "Late cycle, unpriced. Conditions for a recession are in place and credit has not repriced. Historically the most dangerous configuration to be complacent in, and the least dramatic to look at.",
+  "posture": "Reduce risk gradually. Nothing is broken yet. Credit early warning is active \u2014 see the flag.",
   "credit_early_warning": {
    "flag": "CREDIT EARLY WARNING",
    "dispersion": 11.32,
-   "percentile": 96.8,
-   "change_3m": 2.04,
+   "percentile": 96.7,
+   "change_3m": 2.08,
    "read": "The low-quality tail is repricing while the index still looks calm. CCC-BB turns before headline HY OAS, so a calm headline here is expected rather than reassuring."
   },
   "lead_components": {
    "curve_probit": 18.1,
-   "uninversion_clock": 27.0,
-   "quality_dispersion": 96.8,
+   "uninversion_clock": 26.9,
+   "quality_dispersion": 96.7,
    "claims_trend": 0.0,
    "lei_trend": 50.0
   },
   "stress_components": {
    "oas_level": 20,
-   "oas_momentum": 36.7,
+   "oas_momentum": 12.9,
    "sahm": 0.0,
    "financial_conditions": 28.3
   }
  },
  "series": {
   "t": [
-   "2023-12-22",
    "2023-12-26",
    "2023-12-27",
    "2023-12-28",
@@ -849,10 +848,10 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-21"
   ],
   "hy": [
-   3.39,
    3.37,
    3.34,
    3.32,
@@ -1635,10 +1634,10 @@
    3.91,
    3.89,
    3.71,
-   3.65
+   3.65,
+   3.57
   ],
   "ccc": [
-   8.72,
    8.66,
    8.62,
    8.57,
@@ -2421,10 +2420,10 @@
    13.7,
    13.7,
    13.54,
-   13.49
+   13.49,
+   13.42
   ],
   "bb": [
-   2.07,
    2.06,
    2.04,
    2.02,
@@ -3207,28 +3206,29 @@
    2.41,
    2.39,
    2.22,
-   2.17
+   2.17,
+   2.1
   ]
  },
  "curve": {
   "t10y3m": {
    "value": 0.57,
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   "t10y2y": {
-   "value": 0.16,
-   "date": "2026-12-21"
+   "value": 0.17,
+   "date": "2026-12-22"
   }
  },
  "as_of": {
-  "hy": "2026-12-18",
-  "bb": "2026-12-18",
-  "ccc": "2026-12-18",
-  "t10y3m": "2026-12-21",
-  "t10y2y": "2026-12-21",
+  "hy": "2026-12-21",
+  "bb": "2026-12-21",
+  "ccc": "2026-12-21",
+  "t10y3m": "2026-12-22",
+  "t10y2y": "2026-12-22",
   "sahm": "2026-11-01",
   "nfci": "2026-12-11",
   "claims": "2026-12-12"
  },
- "generated_at": "2026-12-22T04:13:10.149018+00:00"
+ "generated_at": "2026-12-23T03:29:28.266679+00:00"
 }
