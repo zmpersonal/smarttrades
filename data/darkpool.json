@@ -1,34 +1,111 @@
 {
  "engine": "darkpool",
- "rows": [],
+ "rows": [
+  {
+   "ticker": "BP",
+   "name": "BP PLC",
+   "score": 61,
+   "dpi": 52.2,
+   "dpiz": 2.12,
+   "oe": 33.8,
+   "rvol": 1.05,
+   "coil": 24,
+   "drift": 0.6,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    79,
+    47,
+    null,
+    53,
+    24,
+    96
+   ],
+   "note": "<p>DPI 52.2% over five sessions (z 2.12), off-exchange share 33.8%, relative volume 1.05x, range coil 24.0, 20-day move 0.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$272M"
+    ],
+    [
+     "DPI z",
+     "2.12"
+    ],
+    [
+     "Off-exchange share",
+     "33.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  }
+ ],
  "funnel": {
-  "finra_symbols": 8299,
-  "tape_symbols": 1790,
-  "joined_symbols": 1707,
-  "latest_session": "2026-12-22",
-  "liquid": 10,
-  "excluded_uncomputable": 0,
-  "excluded_wrong_direction": 9,
-  "scored": 1,
+  "finra_symbols": 8306,
+  "tape_symbols": 2954,
+  "joined_symbols": 2825,
+  "latest_session": "2026-12-23",
+  "liquid": 672,
+  "excluded_uncomputable": 1,
+  "excluded_wrong_direction": 409,
+  "scored": 262,
   "min_score": 61,
-  "passed": 0,
-  "max": 29.0,
-  "p99": 29.0,
-  "p95": 29.0,
-  "p90": 29.0,
-  "median": 29.0,
+  "passed": 1,
+  "max": 61.0,
+  "p99": 57.389999999999986,
+  "p95": 51.0,
+  "p90": 49.0,
+  "median": 42.0,
   "top": [
    {
-    "symbol": "ADEA",
-    "score": 29
+    "symbol": "BP",
+    "score": 61
+   },
+   {
+    "symbol": "BTZ",
+    "score": 59
+   },
+   {
+    "symbol": "CYRX",
+    "score": 58
+   },
+   {
+    "symbol": "CNK",
+    "score": 57
+   },
+   {
+    "symbol": "CIGI",
+    "score": 57
+   },
+   {
+    "symbol": "FCEL",
+    "score": 55
+   },
+   {
+    "symbol": "DOC",
+    "score": 53
+   },
+   {
+    "symbol": "DJP",
+    "score": 53
+   },
+   {
+    "symbol": "EMA",
+    "score": 53
+   },
+   {
+    "symbol": "ENSG",
+    "score": 52
    }
   ],
-  "rvol_z_available": 1,
+  "rvol_z_available": 262,
   "block_trend_wired": false,
-  "panel_sessions": 138,
+  "panel_sessions": 139,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14183,
-  "etfs_excluded": 5884
+  "finra_symbols_before_etf_exclusion": 14191,
+  "etfs_excluded": 5885
  },
- "generated_at": "2026-12-23T03:29:08.135312+00:00"
+ "generated_at": "2026-12-24T03:30:38.907297+00:00"
 }
