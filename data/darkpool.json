@@ -2,38 +2,78 @@
  "engine": "darkpool",
  "rows": [
   {
-   "ticker": "BP",
-   "name": "BP PLC",
-   "score": 61,
-   "dpi": 52.2,
-   "dpiz": 2.12,
-   "oe": 33.8,
-   "rvol": 1.05,
-   "coil": 24,
-   "drift": 0.6,
+   "ticker": "BEP",
+   "name": "Brookfield Renewable Partners Inc.",
+   "score": 64,
+   "dpi": 51.2,
+   "dpiz": 2.7,
+   "oe": 29.4,
+   "rvol": 5.0,
+   "coil": 0,
+   "drift": 13.7,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    79,
-    47,
+    84,
+    77,
     null,
-    53,
-    24,
-    96
+    98,
+    0,
+    18
    ],
-   "note": "<p>DPI 52.2% over five sessions (z 2.12), off-exchange share 33.8%, relative volume 1.05x, range coil 24.0, 20-day move 0.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 51.2% over five sessions (z 2.7), off-exchange share 29.4%, relative volume 5.0x, range coil 0.0, 20-day move 13.7%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$272M"
+     "$67M"
     ],
     [
      "DPI z",
-     "2.12"
+     "2.7"
     ],
     [
      "Off-exchange share",
-     "33.8%"
+     "29.4%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "BGSI",
+   "name": "Boyd Group Services Inc.",
+   "score": 63,
+   "dpi": 68.6,
+   "dpiz": 1.15,
+   "oe": 38.5,
+   "rvol": 1.73,
+   "coil": 10,
+   "drift": 4.4,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    67,
+    80,
+    null,
+    68,
+    10,
+    74
+   ],
+   "note": "<p>DPI 68.6% over five sessions (z 1.15), off-exchange share 38.5%, relative volume 1.73x, range coil 10.0, 20-day move 4.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$5M"
+    ],
+    [
+     "DPI z",
+     "1.15"
+    ],
+    [
+     "Off-exchange share",
+     "38.5%"
     ],
     [
      "Short interest",
@@ -43,69 +83,69 @@
   }
  ],
  "funnel": {
-  "finra_symbols": 8306,
-  "tape_symbols": 2954,
-  "joined_symbols": 2825,
-  "latest_session": "2026-12-23",
-  "liquid": 672,
-  "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 409,
-  "scored": 262,
+  "finra_symbols": 8310,
+  "tape_symbols": 1775,
+  "joined_symbols": 1681,
+  "latest_session": "2026-12-24",
+  "liquid": 702,
+  "excluded_uncomputable": 0,
+  "excluded_wrong_direction": 418,
+  "scored": 284,
   "min_score": 61,
-  "passed": 1,
-  "max": 61.0,
-  "p99": 57.389999999999986,
-  "p95": 51.0,
-  "p90": 49.0,
+  "passed": 2,
+  "max": 64.0,
+  "p99": 59.170000000000016,
+  "p95": 53.0,
+  "p90": 50.0,
   "median": 42.0,
   "top": [
    {
-    "symbol": "BP",
-    "score": 61
+    "symbol": "BEP",
+    "score": 64
    },
    {
-    "symbol": "BTZ",
+    "symbol": "BGSI",
+    "score": 63
+   },
+   {
+    "symbol": "CLBT",
+    "score": 60
+   },
+   {
+    "symbol": "BRZE",
     "score": 59
    },
    {
-    "symbol": "CYRX",
+    "symbol": "AA",
+    "score": 59
+   },
+   {
+    "symbol": "BTZ",
     "score": 58
    },
    {
-    "symbol": "CNK",
-    "score": 57
+    "symbol": "AYI",
+    "score": 56
    },
    {
-    "symbol": "CIGI",
-    "score": 57
+    "symbol": "BP",
+    "score": 56
    },
    {
-    "symbol": "FCEL",
-    "score": 55
+    "symbol": "CNL",
+    "score": 56
    },
    {
-    "symbol": "DOC",
-    "score": 53
-   },
-   {
-    "symbol": "DJP",
-    "score": 53
-   },
-   {
-    "symbol": "EMA",
-    "score": 53
-   },
-   {
-    "symbol": "ENSG",
-    "score": 52
+    "symbol": "BULL",
+    "score": 56
    }
   ],
-  "rvol_z_available": 262,
+  "rvol_z_available": 280,
   "block_trend_wired": false,
-  "panel_sessions": 139,
+  "panel_sessions": 140,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14191,
+  "finra_symbols_before_etf_exclusion": 14195,
   "etfs_excluded": 5885
  },
- "generated_at": "2026-12-24T03:30:38.907297+00:00"
+ "generated_at": "2026-12-25T03:18:56.052141+00:00"
 }
