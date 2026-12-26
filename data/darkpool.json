@@ -83,20 +83,20 @@
   }
  ],
  "funnel": {
-  "finra_symbols": 8310,
-  "tape_symbols": 1775,
-  "joined_symbols": 1681,
+  "finra_symbols": 8304,
+  "tape_symbols": 4040,
+  "joined_symbols": 3836,
   "latest_session": "2026-12-24",
-  "liquid": 702,
-  "excluded_uncomputable": 0,
-  "excluded_wrong_direction": 418,
-  "scored": 284,
+  "liquid": 1543,
+  "excluded_uncomputable": 1,
+  "excluded_wrong_direction": 920,
+  "scored": 622,
   "min_score": 61,
   "passed": 2,
   "max": 64.0,
-  "p99": 59.170000000000016,
+  "p99": 58.789999999999964,
   "p95": 53.0,
-  "p90": 50.0,
+  "p90": 51.0,
   "median": 42.0,
   "top": [
    {
@@ -108,44 +108,44 @@
     "score": 63
    },
    {
-    "symbol": "CLBT",
+    "symbol": "ELVN",
     "score": 60
    },
    {
-    "symbol": "BRZE",
-    "score": 59
+    "symbol": "CLBT",
+    "score": 60
    },
    {
     "symbol": "AA",
     "score": 59
    },
    {
+    "symbol": "BRZE",
+    "score": 59
+   },
+   {
+    "symbol": "KEP",
+    "score": 59
+   },
+   {
+    "symbol": "INVA",
+    "score": 58
+   },
+   {
     "symbol": "BTZ",
     "score": 58
    },
    {
-    "symbol": "AYI",
-    "score": 56
-   },
-   {
-    "symbol": "BP",
-    "score": 56
-   },
-   {
-    "symbol": "CNL",
-    "score": 56
-   },
-   {
-    "symbol": "BULL",
-    "score": 56
+    "symbol": "KNF",
+    "score": 57
    }
   ],
-  "rvol_z_available": 280,
+  "rvol_z_available": 615,
   "block_trend_wired": false,
-  "panel_sessions": 140,
+  "panel_sessions": 139,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14195,
+  "finra_symbols_before_etf_exclusion": 14189,
   "etfs_excluded": 5885
  },
- "generated_at": "2026-12-25T03:18:56.052141+00:00"
+ "generated_at": "2026-12-26T03:24:57.657547+00:00"
 }

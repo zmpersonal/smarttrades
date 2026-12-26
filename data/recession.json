@@ -34,7 +34,7 @@
  "uninversion": {
   "months_since": 27.6,
   "in_historical_window": false,
-  "score": 26.6,
+  "score": 26.5,
   "window": "6-12 months post un-inversion"
  },
  "composite": {
@@ -52,7 +52,7 @@
   },
   "lead_components": {
    "curve_probit": 17.9,
-   "uninversion_clock": 26.6,
+   "uninversion_clock": 26.5,
    "quality_dispersion": 95.3,
    "claims_trend": 0.0,
    "lei_trend": 50.0
@@ -3238,5 +3238,5 @@
   "nfci": "2026-12-18",
   "claims": "2026-12-19"
  },
- "generated_at": "2026-12-25T03:19:13.199583+00:00"
+ "generated_at": "2026-12-26T03:25:14.379692+00:00"
 }
