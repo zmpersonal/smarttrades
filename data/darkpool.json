@@ -2,6 +2,46 @@
  "engine": "darkpool",
  "rows": [
   {
+   "ticker": "LYG",
+   "name": "Lloyds Banking Group plc",
+   "score": 65,
+   "dpi": 58.7,
+   "dpiz": 2.49,
+   "oe": 46.4,
+   "rvol": 0.3,
+   "coil": 20,
+   "drift": -3.6,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    83,
+    88,
+    null,
+    20,
+    20,
+    78
+   ],
+   "note": "<p>DPI 58.7% over five sessions (z 2.49), off-exchange share 46.4%, relative volume 0.3x, range coil 20.0, 20-day move -3.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$121M"
+    ],
+    [
+     "DPI z",
+     "2.49"
+    ],
+    [
+     "Off-exchange share",
+     "46.4%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
    "ticker": "BEP",
    "name": "Brookfield Renewable Partners Inc.",
    "score": 64,
@@ -34,6 +74,46 @@
     [
      "Off-exchange share",
      "29.4%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "SLN",
+   "name": "Silence Therapeutics plc",
+   "score": 64,
+   "dpi": 53.9,
+   "dpiz": 1.97,
+   "oe": 32.1,
+   "rvol": 0.14,
+   "coil": 84,
+   "drift": -0.3,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    77,
+    31,
+    null,
+    43,
+    84,
+    98
+   ],
+   "note": "<p>DPI 53.9% over five sessions (z 1.97), off-exchange share 32.1%, relative volume 0.14x, range coil 84.0, 20-day move -0.3%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$14M"
+    ],
+    [
+     "DPI z",
+     "1.97"
+    ],
+    [
+     "Off-exchange share",
+     "32.1%"
     ],
     [
      "Short interest",
@@ -80,32 +160,84 @@
      "not sourced"
     ]
    ]
+  },
+  {
+   "ticker": "STN",
+   "name": "STANTEC INC",
+   "score": 62,
+   "dpi": 73.3,
+   "dpiz": 1.99,
+   "oe": 33.0,
+   "rvol": 0.35,
+   "coil": 15,
+   "drift": 5.2,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    78,
+    85,
+    null,
+    28,
+    15,
+    69
+   ],
+   "note": "<p>DPI 73.3% over five sessions (z 1.99), off-exchange share 33.0%, relative volume 0.35x, range coil 15.0, 20-day move 5.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$28M"
+    ],
+    [
+     "DPI z",
+     "1.99"
+    ],
+    [
+     "Off-exchange share",
+     "33.0%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
   }
  ],
  "funnel": {
-  "finra_symbols": 8304,
-  "tape_symbols": 4040,
-  "joined_symbols": 3836,
+  "finra_symbols": 8289,
+  "tape_symbols": 7440,
+  "joined_symbols": 7083,
   "latest_session": "2026-12-24",
-  "liquid": 1543,
+  "liquid": 2858,
   "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 920,
-  "scored": 622,
+  "excluded_wrong_direction": 1736,
+  "scored": 1121,
   "min_score": 61,
-  "passed": 2,
-  "max": 64.0,
-  "p99": 58.789999999999964,
+  "passed": 5,
+  "max": 65.0,
+  "p99": 59.0,
   "p95": 53.0,
   "p90": 51.0,
   "median": 42.0,
   "top": [
    {
+    "symbol": "LYG",
+    "score": 65
+   },
+   {
     "symbol": "BEP",
+    "score": 64
+   },
+   {
+    "symbol": "SLN",
     "score": 64
    },
    {
     "symbol": "BGSI",
     "score": 63
+   },
+   {
+    "symbol": "STN",
+    "score": 62
    },
    {
     "symbol": "ELVN",
@@ -116,36 +248,24 @@
     "score": 60
    },
    {
-    "symbol": "AA",
+    "symbol": "TAL",
+    "score": 60
+   },
+   {
+    "symbol": "SNY",
     "score": 59
    },
    {
-    "symbol": "BRZE",
+    "symbol": "NVS",
     "score": 59
-   },
-   {
-    "symbol": "KEP",
-    "score": 59
-   },
-   {
-    "symbol": "INVA",
-    "score": 58
-   },
-   {
-    "symbol": "BTZ",
-    "score": 58
-   },
-   {
-    "symbol": "KNF",
-    "score": 57
    }
   ],
-  "rvol_z_available": 615,
+  "rvol_z_available": 1110,
   "block_trend_wired": false,
-  "panel_sessions": 139,
+  "panel_sessions": 138,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14189,
+  "finra_symbols_before_etf_exclusion": 14174,
   "etfs_excluded": 5885
  },
- "generated_at": "2026-12-26T03:24:57.657547+00:00"
+ "generated_at": "2026-12-27T19:22:42.848108+00:00"
 }

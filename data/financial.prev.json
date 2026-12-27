@@ -2,178 +2,9 @@
  "engine": "financial",
  "rows": [
   {
-   "ticker": "PGR",
-   "name": "PROGRESSIVE CORP/OH/",
-   "score": 74,
-   "why": [
-    {
-     "k": "case",
-     "t": "Strongest on returns.",
-     "d": "It scores 100 out of 100 there, its highest component.",
-     "vals": [
-      {
-       "field": "components.returns",
-       "shown": "100"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "counter",
-     "t": "Weakest on shareholder return.",
-     "d": "It scores 0 out of 100 there, its lowest component.",
-     "vals": [
-      {
-       "field": "components.shareholder_return",
-       "shown": "0"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "data",
-     "t": "Gross profit unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Dividend record ambiguous.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    }
-   ],
-   "rules": {
-    "rules": [
-     {
-      "label": "Return on equity",
-      "need": "5y ROE over 10%",
-      "value": 22.518752461000446,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "return on equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE beats its cost",
-      "need": "above cost of equity 9.5%",
-      "value": 22.518752461000446,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-versus-cost-of-equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Capital strength",
-      "need": "equity/assets over 12%",
-      "value": 24.645031250253986,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "capital strength",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Tangible book",
-      "need": "above zero",
-      "value": 30008700000.0,
-      "ok": true,
-      "field": null,
-      "note": "intangibles exceed equity if this fails",
-      "check": "tangible book",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE not eroding",
-      "need": "not 3 straight falling years below 12%",
-      "value": 1,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-trend",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Share count",
-      "need": "flat or shrinking",
-      "value": 0.017012590300802266,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "share count",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Revenue growing",
-      "need": "5y CAGR above 0",
-      "value": 15.497049664906392,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "revenue growing",
-      "state": "pass",
-      "margin": null
-     }
-    ],
-    "checked": 7,
-    "total": 7,
-    "unchecked": 0,
-    "passed": 7,
-    "summary": "7 of 7 checked"
-   },
-   "roe": 22.5,
-   "rotce": 37.7,
-   "ea": 24.6,
-   "ptbv": null,
-   "ptbvp": null,
-   "spread": 13.0,
-   "tbv": null,
-   "sub": "insurer",
-   "comp": [
-    100,
-    78,
-    50,
-    100,
-    0
-   ],
-   "note": "<p>ROE of 22.5% against an assumed 9.5% cost of equity, on 24.6% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
-   "facts": [
-    [
-     "ROE less cost of equity",
-     "13.0pts"
-    ],
-    [
-     "ROTCE",
-     "37.7%"
-    ],
-    [
-     "TBVPS 5y CAGR",
-     "\u2014"
-    ],
-    [
-     "Sub-bucket",
-     "insurer"
-    ]
-   ]
-  },
-  {
    "ticker": "SLM",
    "name": "SLM Corp",
-   "score": 73,
+   "score": 74,
    "why": [
     {
      "k": "case",
@@ -319,19 +150,19 @@
    "roe": 34.1,
    "rotce": 31.1,
    "ea": 8.2,
-   "ptbv": 1.42,
-   "ptbvp": 13,
+   "ptbv": 1.31,
+   "ptbvp": 10,
    "spread": 23.6,
    "tbv": 11.4,
    "sub": "depository",
    "comp": [
     68,
     60,
-    90,
+    94,
     57,
     100
    ],
-   "note": "<p>ROE of 34.1% against an assumed 10.5% cost of equity, on 8.2% equity-to-assets. Priced at 1.42x tangible book.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
+   "note": "<p>ROE of 34.1% against an assumed 10.5% cost of equity, on 8.2% equity-to-assets. Priced at 1.31x tangible book.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
    "facts": [
     [
      "ROE less cost of equity",
@@ -348,6 +179,374 @@
     [
      "Sub-bucket",
      "depository"
+    ]
+   ]
+  },
+  {
+   "ticker": "BAM",
+   "name": "BROOKFIELD ASSET MANAGEMENT LTD.",
+   "score": 73,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on returns.",
+     "d": "It scores 99 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.returns",
+       "shown": "99"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on shareholder return.",
+     "d": "It scores 0 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.shareholder_return",
+       "shown": "0"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Ev history degraded.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Adr ratio unknown.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Debt unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Some figures are voided as unavailable.",
+     "d": "altman_z, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda could not be derived, so nothing is shown for them rather than a zero.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The share count check could not run.",
+     "d": "The input is unavailable for this company.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The revenue growing check could not run.",
+     "d": "The input is unavailable for this company.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Return on equity",
+      "need": "5y ROE over 10%",
+      "value": 21.68073389048102,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a broker",
+      "check": "return on equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE beats its cost",
+      "need": "above cost of equity 11.0%",
+      "value": 21.68073389048102,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-versus-cost-of-equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Capital strength",
+      "need": "equity/assets over 8%",
+      "value": 52.27899337126767,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a broker",
+      "check": "capital strength",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Tangible book",
+      "need": "above zero",
+      "value": 8442000000.0,
+      "ok": true,
+      "field": null,
+      "note": "intangibles exceed equity if this fails",
+      "check": "tangible book",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE not eroding",
+      "need": "not 3 straight falling years below 12%",
+      "value": 1,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-trend",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Share count",
+      "need": "flat or shrinking",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": null,
+      "check": "share count",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 5,
+    "total": 7,
+    "unchecked": 2,
+    "passed": 5,
+    "summary": "5 of 5 checked, 2 cannot be"
+   },
+   "roe": 21.7,
+   "rotce": 28.4,
+   "ea": 52.3,
+   "ptbv": 2.37,
+   "ptbvp": 21,
+   "spread": 10.7,
+   "tbv": null,
+   "sub": "broker",
+   "comp": [
+    99,
+    86,
+    65,
+    50,
+    0
+   ],
+   "note": "<p>ROE of 21.7% against an assumed 11.0% cost of equity, on 52.3% equity-to-assets. Priced at 2.37x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, ev history degraded, voided fields, adr ratio unknown, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
+   "facts": [
+    [
+     "ROE less cost of equity",
+     "10.7pts"
+    ],
+    [
+     "ROTCE",
+     "28.4%"
+    ],
+    [
+     "TBVPS 5y CAGR",
+     "\u2014"
+    ],
+    [
+     "Sub-bucket",
+     "broker"
+    ]
+   ]
+  },
+  {
+   "ticker": "PGR",
+   "name": "PROGRESSIVE CORP/OH/",
+   "score": 72,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on returns.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.returns",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on valuation vs own history.",
+     "d": "It scores 19 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.valuation_vs_own_history",
+       "shown": "19"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Dividend record ambiguous.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Return on equity",
+      "need": "5y ROE over 10%",
+      "value": 22.518752461000446,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a insurer",
+      "check": "return on equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE beats its cost",
+      "need": "above cost of equity 9.5%",
+      "value": 22.518752461000446,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-versus-cost-of-equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Capital strength",
+      "need": "equity/assets over 12%",
+      "value": 24.645031250253986,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a insurer",
+      "check": "capital strength",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Tangible book",
+      "need": "above zero",
+      "value": 30008700000.0,
+      "ok": true,
+      "field": null,
+      "note": "intangibles exceed equity if this fails",
+      "check": "tangible book",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE not eroding",
+      "need": "not 3 straight falling years below 12%",
+      "value": 1,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-trend",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Share count",
+      "need": "flat or shrinking",
+      "value": 0.017012590300802266,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "share count",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 15.497049664906392,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 7,
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
+   },
+   "roe": 22.5,
+   "rotce": 37.7,
+   "ea": 24.6,
+   "ptbv": 4.43,
+   "ptbvp": 53,
+   "spread": 13.0,
+   "tbv": 13.0,
+   "sub": "insurer",
+   "comp": [
+    100,
+    78,
+    19,
+    100,
+    77
+   ],
+   "note": "<p>ROE of 22.5% against an assumed 9.5% cost of equity, on 24.6% equity-to-assets. Priced at 4.43x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
+   "facts": [
+    [
+     "ROE less cost of equity",
+     "13.0pts"
+    ],
+    [
+     "ROTCE",
+     "37.7%"
+    ],
+    [
+     "TBVPS 5y CAGR",
+     "13.0%"
+    ],
+    [
+     "Sub-bucket",
+     "insurer"
     ]
    ]
   },
@@ -527,18 +726,18 @@
    ]
   },
   {
-   "ticker": "BAM",
-   "name": "BROOKFIELD ASSET MANAGEMENT LTD.",
-   "score": 70,
+   "ticker": "WTM",
+   "name": "WHITE MOUNTAINS INSURANCE GROUP,\u00a0LTD",
+   "score": 71,
    "why": [
     {
      "k": "case",
-     "t": "Strongest on returns.",
-     "d": "It scores 99 out of 100 there, its highest component.",
+     "t": "Strongest on growth durability.",
+     "d": "It scores 97 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.returns",
-       "shown": "99"
+       "field": "components.growth_durability",
+       "shown": "97"
       },
       {
        "field": "component scale",
@@ -549,11 +748,11 @@
     {
      "k": "counter",
      "t": "Weakest on shareholder return.",
-     "d": "It scores 0 out of 100 there, its lowest component.",
+     "d": "It scores 49 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.shareholder_return",
-       "shown": "0"
+       "shown": "49"
       },
       {
        "field": "component scale",
@@ -563,38 +762,26 @@
     },
     {
      "k": "data",
+     "t": "Fcf unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
      "t": "Gross profit unavailable.",
      "d": "This name ranks despite that input being degraded.",
      "vals": []
     },
     {
      "k": "data",
-     "t": "Adr ratio unknown.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Debt unavailable.",
+     "t": "Derivation warnings.",
      "d": "This name ranks despite that input being degraded.",
      "vals": []
     },
     {
      "k": "data",
      "t": "Some figures are voided as unavailable.",
-     "d": "altman_z, ev_ebit_percentile_10y, net_debt_ebitda could not be derived, so nothing is shown for them rather than a zero.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "The share count check could not run.",
-     "d": "The input is unavailable for this company.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "The revenue growing check could not run.",
-     "d": "The input is unavailable for this company.",
+     "d": "fcf_payout, fcf_yield could not be derived, so nothing is shown for them rather than a zero.",
      "vals": []
     }
    ],
@@ -603,32 +790,32 @@
      {
       "label": "Return on equity",
       "need": "5y ROE over 10%",
-      "value": 21.68073389048102,
+      "value": 10.425418522928199,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a broker",
+      "note": "floor is per sub-bucket; this is a insurer",
       "check": "return on equity",
       "state": "pass",
       "margin": null
      },
      {
       "label": "ROE beats its cost",
-      "need": "above cost of equity 11.0%",
-      "value": 21.68073389048102,
+      "need": "above cost of equity 9.5%",
+      "value": 10.425418522928199,
       "ok": true,
       "field": null,
       "note": null,
       "check": "ROE-versus-cost-of-equity",
       "state": "pass",
-      "margin": null
+      "margin": "close to the limit"
      },
      {
       "label": "Capital strength",
-      "need": "equity/assets over 8%",
-      "value": 52.27899337126767,
+      "need": "equity/assets over 12%",
+      "value": 44.08564579693658,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a broker",
+      "note": "floor is per sub-bucket; this is a insurer",
       "check": "capital strength",
       "state": "pass",
       "margin": "far inside"
@@ -636,7 +823,7 @@
      {
       "label": "Tangible book",
       "need": "above zero",
-      "value": 8442000000.0,
+      "value": 4405200000.0,
       "ok": true,
       "field": null,
       "note": "intangibles exceed equity if this fails",
@@ -647,7 +834,7 @@
      {
       "label": "ROE not eroding",
       "need": "not 3 straight falling years below 12%",
-      "value": 1,
+      "value": 2,
       "ok": true,
       "field": null,
       "note": null,
@@ -658,64 +845,64 @@
      {
       "label": "Share count",
       "need": "flat or shrinking",
-      "value": null,
-      "ok": null,
+      "value": -3.83390323139986,
+      "ok": true,
       "field": null,
       "note": null,
       "check": "share count",
-      "state": "unchecked",
+      "state": "pass",
       "margin": null
      },
      {
       "label": "Revenue growing",
       "need": "5y CAGR above 0",
-      "value": null,
-      "ok": null,
+      "value": 25.90129829612584,
+      "ok": true,
       "field": null,
       "note": null,
       "check": "revenue growing",
-      "state": "unchecked",
+      "state": "pass",
       "margin": null
      }
     ],
-    "checked": 5,
+    "checked": 7,
     "total": 7,
-    "unchecked": 2,
-    "passed": 5,
-    "summary": "5 of 5 checked, 2 cannot be"
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
    },
-   "roe": 21.7,
-   "rotce": 28.4,
-   "ea": 52.3,
-   "ptbv": null,
-   "ptbvp": null,
-   "spread": 10.7,
-   "tbv": null,
-   "sub": "broker",
+   "roe": 10.4,
+   "rotce": 27.3,
+   "ea": 44.1,
+   "ptbv": 1.14,
+   "ptbvp": 27,
+   "spread": 0.9,
+   "tbv": 11.3,
+   "sub": "insurer",
    "comp": [
-    99,
-    86,
+    71,
     50,
-    50,
-    0
+    85,
+    97,
+    49
    ],
-   "note": "<p>ROE of 21.7% against an assumed 11.0% cost of equity, on 52.3% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, voided fields, adr ratio unknown, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
+   "note": "<p>ROE of 10.4% against an assumed 9.5% cost of equity, on 44.1% equity-to-assets. Priced at 1.14x tangible book.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
    "facts": [
     [
      "ROE less cost of equity",
-     "10.7pts"
+     "0.9pts"
     ],
     [
      "ROTCE",
-     "28.4%"
+     "27.3%"
     ],
     [
      "TBVPS 5y CAGR",
-     "\u2014"
+     "11.3%"
     ],
     [
      "Sub-bucket",
-     "broker"
+     "insurer"
     ]
    ]
   },
@@ -850,19 +1037,19 @@
    "roe": 25.0,
    "rotce": 25.7,
    "ea": 32.4,
-   "ptbv": 4.86,
-   "ptbvp": 21,
+   "ptbv": 4.8,
+   "ptbvp": 20,
    "spread": 15.5,
    "tbv": 27.3,
    "sub": "insurer",
    "comp": [
     82,
     92,
-    42,
+    43,
     100,
     2
    ],
-   "note": "<p>ROE of 25.0% against an assumed 9.5% cost of equity, on 32.4% equity-to-assets. Priced at 4.86x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "note": "<p>ROE of 25.0% against an assumed 9.5% cost of equity, on 32.4% equity-to-assets. Priced at 4.8x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
    "facts": [
     [
      "ROE less cost of equity",
@@ -883,9 +1070,196 @@
    ]
   },
   {
-   "ticker": "EVR",
-   "name": "EVERCORE INC.",
-   "score": 67,
+   "ticker": "PRI",
+   "name": "Primerica, Inc.",
+   "score": 70,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on returns.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.returns",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on valuation vs own history.",
+     "d": "It scores 31 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.valuation_vs_own_history",
+       "shown": "31"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Fcf unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Roic 5y is ttm fallback.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Derivation warnings.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Some figures are voided as unavailable.",
+     "d": "fcf_payout, fcf_yield could not be derived, so nothing is shown for them rather than a zero.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Return on equity",
+      "need": "5y ROE over 10%",
+      "value": 23.73779846074381,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a insurer",
+      "check": "return on equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE beats its cost",
+      "need": "above cost of equity 9.5%",
+      "value": 23.73779846074381,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-versus-cost-of-equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Capital strength",
+      "need": "equity/assets over 12%",
+      "value": 16.292614287343422,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a insurer",
+      "check": "capital strength",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Tangible book",
+      "need": "above zero",
+      "value": 2272920000.0,
+      "ok": true,
+      "field": null,
+      "note": "intangibles exceed equity if this fails",
+      "check": "tangible book",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE not eroding",
+      "need": "not 3 straight falling years below 12%",
+      "value": 1,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-trend",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Share count",
+      "need": "flat or shrinking",
+      "value": -4.143633253938173,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "share count",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 8.220630762464776,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 7,
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
+   },
+   "roe": 23.7,
+   "rotce": 33.1,
+   "ea": 16.3,
+   "ptbv": 3.64,
+   "ptbvp": 37,
+   "spread": 14.2,
+   "tbv": 10.6,
+   "sub": "insurer",
+   "comp": [
+    100,
+    64,
+    31,
+    85,
+    72
+   ],
+   "note": "<p>ROE of 23.7% against an assumed 9.5% cost of equity, on 16.3% equity-to-assets. Priced at 3.64x tangible book.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, roic 5y is ttm fallback, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
+   "facts": [
+    [
+     "ROE less cost of equity",
+     "14.2pts"
+    ],
+    [
+     "ROTCE",
+     "33.1%"
+    ],
+    [
+     "TBVPS 5y CAGR",
+     "10.6%"
+    ],
+    [
+     "Sub-bucket",
+     "insurer"
+    ]
+   ]
+  },
+  {
+   "ticker": "ACGL",
+   "name": "ARCH CAPITAL GROUP LTD.",
+   "score": 69,
    "why": [
     {
      "k": "case",
@@ -904,12 +1278,12 @@
     },
     {
      "k": "counter",
-     "t": "Weakest on shareholder return.",
-     "d": "It scores 0 out of 100 there, its lowest component.",
+     "t": "Weakest on valuation vs own history.",
+     "d": "It scores 57 out of 100 there, its lowest component.",
      "vals": [
       {
-       "field": "components.shareholder_return",
-       "shown": "0"
+       "field": "components.valuation_vs_own_history",
+       "shown": "57"
       },
       {
        "field": "component scale",
@@ -932,7 +1306,7 @@
     {
      "k": "data",
      "t": "Some figures are voided as unavailable.",
-     "d": "altman_z, ev_ebit_percentile_10y, net_debt_ebitda could not be derived, so nothing is shown for them rather than a zero.",
+     "d": "altman_z, ev_ebit, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda could not be derived, so nothing is shown for them rather than a zero.",
      "vals": []
     }
    ],
@@ -940,19 +1314,19 @@
     "rules": [
      {
       "label": "Return on equity",
-      "need": "5y ROE over 12%",
-      "value": 26.437946405872747,
+      "need": "5y ROE over 10%",
+      "value": 18.0910597464499,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a manager",
+      "note": "floor is per sub-bucket; this is a insurer",
       "check": "return on equity",
       "state": "pass",
       "margin": null
      },
      {
       "label": "ROE beats its cost",
-      "need": "above cost of equity 11.5%",
-      "value": 26.437946405872747,
+      "need": "above cost of equity 9.5%",
+      "value": 18.0910597464499,
       "ok": true,
       "field": null,
       "note": null,
@@ -962,11 +1336,11 @@
      },
      {
       "label": "Capital strength",
-      "need": "equity/assets over 15%",
-      "value": 43.29645394624248,
+      "need": "equity/assets over 12%",
+      "value": 30.54731767645537,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a manager",
+      "note": "floor is per sub-bucket; this is a insurer",
       "check": "capital strength",
       "state": "pass",
       "margin": "far inside"
@@ -974,7 +1348,7 @@
      {
       "label": "Tangible book",
       "need": "above zero",
-      "value": 2058993000.0,
+      "value": 23065000000.0,
       "ok": true,
       "field": null,
       "note": "intangibles exceed equity if this fails",
@@ -985,7 +1359,7 @@
      {
       "label": "ROE not eroding",
       "need": "not 3 straight falling years below 12%",
-      "value": 2,
+      "value": 3,
       "ok": true,
       "field": null,
       "note": null,
@@ -996,7 +1370,7 @@
      {
       "label": "Share count",
       "need": "flat or shrinking",
-      "value": -0.2319346533199207,
+      "value": -1.7341205317116026,
       "ok": true,
       "field": null,
       "note": null,
@@ -1007,7 +1381,7 @@
      {
       "label": "Revenue growing",
       "need": "5y CAGR above 0",
-      "value": 11.16776118923839,
+      "value": 18.51011567947043,
       "ok": true,
       "field": null,
       "note": null,
@@ -1022,38 +1396,38 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "roe": 26.4,
-   "rotce": 28.7,
-   "ea": 43.3,
-   "ptbv": null,
-   "ptbvp": null,
-   "spread": 14.9,
-   "tbv": null,
-   "sub": "manager",
+   "roe": 18.1,
+   "rotce": 19.1,
+   "ea": 30.5,
+   "ptbv": 1.63,
+   "ptbvp": 53,
+   "spread": 8.6,
+   "tbv": 15.0,
+   "sub": "insurer",
    "comp": [
-    79,
+    58,
     75,
-    50,
+    57,
     100,
-    0
+    84
    ],
-   "note": "<p>ROE of 26.4% against an assumed 11.5% cost of equity, on 43.3% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
+   "note": "<p>ROE of 18.1% against an assumed 9.5% cost of equity, on 30.5% equity-to-assets. Priced at 1.63x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
    "facts": [
     [
      "ROE less cost of equity",
-     "14.9pts"
+     "8.6pts"
     ],
     [
      "ROTCE",
-     "28.7%"
+     "19.1%"
     ],
     [
      "TBVPS 5y CAGR",
-     "\u2014"
+     "15.0%"
     ],
     [
      "Sub-bucket",
-     "manager"
+     "insurer"
     ]
    ]
   },
@@ -1227,9 +1601,9 @@
    ]
   },
   {
-   "ticker": "PRI",
-   "name": "Primerica, Inc.",
-   "score": 67,
+   "ticker": "VIRT",
+   "name": "Virtu Financial,\u00a0Inc.",
+   "score": 65,
    "why": [
     {
      "k": "case",
@@ -1248,211 +1622,18 @@
     },
     {
      "k": "counter",
-     "t": "Weakest on valuation vs own history.",
-     "d": "It scores 19 out of 100 there, its lowest component.",
-     "vals": [
-      {
-       "field": "components.valuation_vs_own_history",
-       "shown": "19"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "data",
-     "t": "Fcf unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Gross profit unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Roic 5y is ttm fallback.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Derivation warnings.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Some figures are voided as unavailable.",
-     "d": "fcf_payout, fcf_yield could not be derived, so nothing is shown for them rather than a zero.",
-     "vals": []
-    }
-   ],
-   "rules": {
-    "rules": [
-     {
-      "label": "Return on equity",
-      "need": "5y ROE over 10%",
-      "value": 23.73779846074381,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "return on equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE beats its cost",
-      "need": "above cost of equity 9.5%",
-      "value": 23.73779846074381,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-versus-cost-of-equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Capital strength",
-      "need": "equity/assets over 12%",
-      "value": 16.292614287343422,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "capital strength",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Tangible book",
-      "need": "above zero",
-      "value": 2272920000.0,
-      "ok": true,
-      "field": null,
-      "note": "intangibles exceed equity if this fails",
-      "check": "tangible book",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE not eroding",
-      "need": "not 3 straight falling years below 12%",
-      "value": 1,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-trend",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Share count",
-      "need": "flat or shrinking",
-      "value": -4.143633253938173,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "share count",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Revenue growing",
-      "need": "5y CAGR above 0",
-      "value": 8.220630762464776,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "revenue growing",
-      "state": "pass",
-      "margin": null
-     }
-    ],
-    "checked": 7,
-    "total": 7,
-    "unchecked": 0,
-    "passed": 7,
-    "summary": "7 of 7 checked"
-   },
-   "roe": 23.7,
-   "rotce": 33.1,
-   "ea": 16.3,
-   "ptbv": 3.95,
-   "ptbvp": 53,
-   "spread": 14.2,
-   "tbv": 10.6,
-   "sub": "insurer",
-   "comp": [
-    100,
-    64,
-    19,
-    85,
-    70
-   ],
-   "note": "<p>ROE of 23.7% against an assumed 9.5% cost of equity, on 16.3% equity-to-assets. Priced at 3.95x tangible book.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, roic 5y is ttm fallback, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
-   "facts": [
-    [
-     "ROE less cost of equity",
-     "14.2pts"
-    ],
-    [
-     "ROTCE",
-     "33.1%"
-    ],
-    [
-     "TBVPS 5y CAGR",
-     "10.6%"
-    ],
-    [
-     "Sub-bucket",
-     "insurer"
-    ]
-   ]
-  },
-  {
-   "ticker": "WTM",
-   "name": "WHITE MOUNTAINS INSURANCE GROUP,\u00a0LTD",
-   "score": 66,
-   "why": [
-    {
-     "k": "case",
-     "t": "Strongest on growth durability.",
-     "d": "It scores 97 out of 100 there, its highest component.",
+     "t": "Weakest on growth durability.",
+     "d": "It scores 23 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.growth_durability",
-       "shown": "97"
+       "shown": "23"
       },
       {
        "field": "component scale",
        "shown": "100"
       }
      ]
-    },
-    {
-     "k": "counter",
-     "t": "Weakest on shareholder return.",
-     "d": "It scores 49 out of 100 there, its lowest component.",
-     "vals": [
-      {
-       "field": "components.shareholder_return",
-       "shown": "49"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "data",
-     "t": "Fcf unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
     },
     {
      "k": "data",
@@ -1462,14 +1643,8 @@
     },
     {
      "k": "data",
-     "t": "Derivation warnings.",
+     "t": "Cagr discontinuity.",
      "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Some figures are voided as unavailable.",
-     "d": "fcf_payout, fcf_yield could not be derived, so nothing is shown for them rather than a zero.",
      "vals": []
     }
    ],
@@ -1478,40 +1653,40 @@
      {
       "label": "Return on equity",
       "need": "5y ROE over 10%",
-      "value": 10.425418522928199,
+      "value": 34.73870981758665,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
+      "note": "floor is per sub-bucket; this is a broker",
       "check": "return on equity",
       "state": "pass",
       "margin": null
      },
      {
       "label": "ROE beats its cost",
-      "need": "above cost of equity 9.5%",
-      "value": 10.425418522928199,
+      "need": "above cost of equity 11.0%",
+      "value": 34.73870981758665,
       "ok": true,
       "field": null,
       "note": null,
       "check": "ROE-versus-cost-of-equity",
-      "state": "pass",
-      "margin": "close to the limit"
-     },
-     {
-      "label": "Capital strength",
-      "need": "equity/assets over 12%",
-      "value": 44.08564579693658,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "capital strength",
       "state": "pass",
       "margin": "far inside"
      },
      {
+      "label": "Capital strength",
+      "need": "equity/assets over 8%",
+      "value": 9.79320556827304,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a broker",
+      "check": "capital strength",
+      "state": "pass",
+      "margin": "close to the limit"
+     },
+     {
       "label": "Tangible book",
       "need": "above zero",
-      "value": 4405200000.0,
+      "value": 669546000.0,
       "ok": true,
       "field": null,
       "note": "intangibles exceed equity if this fails",
@@ -1533,7 +1708,7 @@
      {
       "label": "Share count",
       "need": "flat or shrinking",
-      "value": -3.83390323139986,
+      "value": -6.953417409692186,
       "ok": true,
       "field": null,
       "note": null,
@@ -1544,7 +1719,7 @@
      {
       "label": "Revenue growing",
       "need": "5y CAGR above 0",
-      "value": 25.90129829612584,
+      "value": 2.3153806792595155,
       "ok": true,
       "field": null,
       "note": null,
@@ -1559,45 +1734,202 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "roe": 10.4,
-   "rotce": 27.3,
-   "ea": 44.1,
-   "ptbv": 1.21,
-   "ptbvp": 50,
-   "spread": 0.9,
-   "tbv": 11.3,
-   "sub": "insurer",
+   "roe": 34.7,
+   "rotce": 136.3,
+   "ea": 9.8,
+   "ptbv": 6.95,
+   "ptbvp": 22,
+   "spread": 23.7,
+   "tbv": null,
+   "sub": "broker",
    "comp": [
-    71,
-    50,
-    67,
-    97,
-    49
+    100,
+    56,
+    41,
+    23,
+    92
    ],
-   "note": "<p>ROE of 10.4% against an assumed 9.5% cost of equity, on 44.1% equity-to-assets. Priced at 1.21x tangible book.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
+   "note": "<p>ROE of 34.7% against an assumed 11.0% cost of equity, on 9.8% equity-to-assets. Priced at 6.95x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, cagr discontinuity.</p>",
    "facts": [
     [
      "ROE less cost of equity",
-     "0.9pts"
+     "23.7pts"
     ],
     [
      "ROTCE",
-     "27.3%"
+     "136.3%"
     ],
     [
      "TBVPS 5y CAGR",
-     "11.3%"
+     "\u2014"
     ],
     [
      "Sub-bucket",
-     "insurer"
+     "broker"
+    ]
+   ]
+  },
+  {
+   "ticker": "ENVA",
+   "name": "Enova International, Inc.",
+   "score": 65,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on growth durability.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.growth_durability",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on valuation vs own history.",
+     "d": "It scores 15 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.valuation_vs_own_history",
+       "shown": "15"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Return on equity",
+      "need": "5y ROE over 10%",
+      "value": 19.12496537418117,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a broker",
+      "check": "return on equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE beats its cost",
+      "need": "above cost of equity 11.0%",
+      "value": 19.12496537418117,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-versus-cost-of-equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Capital strength",
+      "need": "equity/assets over 8%",
+      "value": 20.66534826369049,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a broker",
+      "check": "capital strength",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Tangible book",
+      "need": "above zero",
+      "value": 1053789000.0,
+      "ok": true,
+      "field": null,
+      "note": "intangibles exceed equity if this fails",
+      "check": "tangible book",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE not eroding",
+      "need": "not 3 straight falling years below 12%",
+      "value": 2,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-trend",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Share count",
+      "need": "flat or shrinking",
+      "value": -3.6836506388310486,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "share count",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 23.80125945452456,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 7,
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
+   },
+   "roe": 19.1,
+   "rotce": 29.3,
+   "ea": 20.7,
+   "ptbv": 4.29,
+   "ptbvp": 59,
+   "spread": 8.1,
+   "tbv": 15.3,
+   "sub": "broker",
+   "comp": [
+    93,
+    54,
+    15,
+    100,
+    100
+   ],
+   "note": "<p>ROE of 19.1% against an assumed 11.0% cost of equity, on 20.7% equity-to-assets. Priced at 4.29x tangible book.</p>",
+   "facts": [
+    [
+     "ROE less cost of equity",
+     "8.1pts"
+    ],
+    [
+     "ROTCE",
+     "29.3%"
+    ],
+    [
+     "TBVPS 5y CAGR",
+     "15.3%"
+    ],
+    [
+     "Sub-bucket",
+     "broker"
     ]
    ]
   },
   {
    "ticker": "MKTX",
    "name": "MARKETAXESS HOLDINGS INC.",
-   "score": 65,
+   "score": 64,
    "why": [
     {
      "k": "case",
@@ -1616,12 +1948,12 @@
     },
     {
      "k": "counter",
-     "t": "Weakest on shareholder return.",
-     "d": "It scores 0 out of 100 there, its lowest component.",
+     "t": "Weakest on growth durability.",
+     "d": "It scores 28 out of 100 there, its lowest component.",
      "vals": [
       {
-       "field": "components.shareholder_return",
-       "shown": "0"
+       "field": "components.growth_durability",
+       "shown": "28"
       },
       {
        "field": "component scale",
@@ -1725,19 +2057,19 @@
    "roe": 21.8,
    "rotce": 32.8,
    "ea": 59.2,
-   "ptbv": null,
-   "ptbvp": null,
+   "ptbv": 8.26,
+   "ptbvp": 19,
    "spread": 10.8,
-   "tbv": null,
+   "tbv": 1.6,
    "sub": "broker",
    "comp": [
     82,
     92,
-    50,
-    42,
-    0
+    43,
+    28,
+    29
    ],
-   "note": "<p>ROE of 21.8% against an assumed 11.0% cost of equity, on 59.2% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "note": "<p>ROE of 21.8% against an assumed 11.0% cost of equity, on 59.2% equity-to-assets. Priced at 8.26x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
    "facts": [
     [
      "ROE less cost of equity",
@@ -1749,7 +2081,7 @@
     ],
     [
      "TBVPS 5y CAGR",
-     "\u2014"
+     "1.6%"
     ],
     [
      "Sub-bucket",
@@ -1758,18 +2090,18 @@
    ]
   },
   {
-   "ticker": "ENVA",
-   "name": "Enova International, Inc.",
-   "score": 65,
+   "ticker": "CBOE",
+   "name": "Cboe Global Markets, Inc.",
+   "score": 63,
    "why": [
     {
      "k": "case",
-     "t": "Strongest on growth durability.",
-     "d": "It scores 100 out of 100 there, its highest component.",
+     "t": "Strongest on returns.",
+     "d": "It scores 78 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.growth_durability",
-       "shown": "100"
+       "field": "components.returns",
+       "shown": "78"
       },
       {
        "field": "component scale",
@@ -1779,37 +2111,61 @@
     },
     {
      "k": "counter",
-     "t": "Weakest on valuation vs own history.",
-     "d": "It scores 16 out of 100 there, its lowest component.",
+     "t": "Weakest on shareholder return.",
+     "d": "It scores 19 out of 100 there, its lowest component.",
      "vals": [
       {
-       "field": "components.valuation_vs_own_history",
-       "shown": "16"
+       "field": "components.shareholder_return",
+       "shown": "19"
       },
       {
        "field": "component scale",
        "shown": "100"
       }
      ]
+    },
+    {
+     "k": "data",
+     "t": "Derivation warnings.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Rotce unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Tangible book unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The tangible book check could not run.",
+     "d": "Intangibles exceed equity if this fails.",
+     "vals": []
     }
    ],
    "rules": {
     "rules": [
      {
       "label": "Return on equity",
-      "need": "5y ROE over 10%",
-      "value": 19.12496537418117,
+      "need": "5y ROE over 12%",
+      "value": 15.968814372409259,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a broker",
+      "note": "floor is per sub-bucket; this is a fee_based",
       "check": "return on equity",
       "state": "pass",
       "margin": null
      },
      {
       "label": "ROE beats its cost",
-      "need": "above cost of equity 11.0%",
-      "value": 19.12496537418117,
+      "need": "above cost of equity 10.0%",
+      "value": 15.968814372409259,
       "ok": true,
       "field": null,
       "note": null,
@@ -1819,11 +2175,11 @@
      },
      {
       "label": "Capital strength",
-      "need": "equity/assets over 8%",
-      "value": 20.66534826369049,
+      "need": "equity/assets over 15%",
+      "value": 55.21906870278228,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a broker",
+      "note": "floor is per sub-bucket; this is a fee_based",
       "check": "capital strength",
       "state": "pass",
       "margin": "far inside"
@@ -1831,12 +2187,12 @@
      {
       "label": "Tangible book",
       "need": "above zero",
-      "value": 1053789000.0,
-      "ok": true,
+      "value": null,
+      "ok": null,
       "field": null,
       "note": "intangibles exceed equity if this fails",
       "check": "tangible book",
-      "state": "pass",
+      "state": "unchecked",
       "margin": null
      },
      {
@@ -1853,7 +2209,7 @@
      {
       "label": "Share count",
       "need": "flat or shrinking",
-      "value": -3.6836506388310486,
+      "value": -0.7806195619496248,
       "ok": true,
       "field": null,
       "note": null,
@@ -1864,7 +2220,7 @@
      {
       "label": "Revenue growing",
       "need": "5y CAGR above 0",
-      "value": 23.80125945452456,
+      "value": 6.585038230655771,
       "ok": true,
       "field": null,
       "note": null,
@@ -1873,59 +2229,59 @@
       "margin": null
      }
     ],
-    "checked": 7,
+    "checked": 6,
     "total": 7,
-    "unchecked": 0,
-    "passed": 7,
-    "summary": "7 of 7 checked"
+    "unchecked": 1,
+    "passed": 6,
+    "summary": "6 of 6 checked, 1 cannot be"
    },
-   "roe": 19.1,
-   "rotce": 29.3,
-   "ea": 20.7,
-   "ptbv": 4.21,
-   "ptbvp": 58,
-   "spread": 8.1,
-   "tbv": 15.3,
-   "sub": "broker",
+   "roe": 16.0,
+   "rotce": null,
+   "ea": 55.2,
+   "ptbv": null,
+   "ptbvp": null,
+   "spread": 6.0,
+   "tbv": null,
+   "sub": "fee_based",
    "comp": [
-    93,
-    54,
-    16,
-    100,
-    100
+    78,
+    69,
+    50,
+    66,
+    19
    ],
-   "note": "<p>ROE of 19.1% against an assumed 11.0% cost of equity, on 20.7% equity-to-assets. Priced at 4.21x tangible book.</p>",
+   "note": "<p>ROE of 16.0% against an assumed 10.0% cost of equity, on 55.2% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> derivation warnings, rotce unavailable, tangible book unavailable.</p>",
    "facts": [
     [
      "ROE less cost of equity",
-     "8.1pts"
+     "6.0pts"
     ],
     [
      "ROTCE",
-     "29.3%"
+     "n/a"
     ],
     [
      "TBVPS 5y CAGR",
-     "15.3%"
+     "\u2014"
     ],
     [
      "Sub-bucket",
-     "broker"
+     "fee_based"
     ]
    ]
   },
   {
-   "ticker": "HLI",
-   "name": "Houlihan Lokey, Inc.",
-   "score": 64,
+   "ticker": "CACC",
+   "name": "CREDIT ACCEPTANCE CORP",
+   "score": 63,
    "why": [
     {
      "k": "case",
-     "t": "Strongest on growth durability.",
+     "t": "Strongest on shareholder return.",
      "d": "It scores 100 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.growth_durability",
+       "field": "components.shareholder_return",
        "shown": "100"
       },
       {
@@ -1936,12 +2292,12 @@
     },
     {
      "k": "counter",
-     "t": "Weakest on shareholder return.",
-     "d": "It scores 0 out of 100 there, its lowest component.",
+     "t": "Weakest on growth durability.",
+     "d": "It scores 35 out of 100 there, its lowest component.",
      "vals": [
       {
-       "field": "components.shareholder_return",
-       "shown": "0"
+       "field": "components.growth_durability",
+       "shown": "35"
       },
       {
        "field": "component scale",
@@ -1960,12 +2316,6 @@
      "t": "Roic 5y is ttm fallback.",
      "d": "This name ranks despite that input being degraded.",
      "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Some figures are voided as unavailable.",
-     "d": "gross_margin_delta_3y could not be derived, so nothing is shown for them rather than a zero.",
-     "vals": []
     }
    ],
    "rules": {
@@ -1973,40 +2323,40 @@
      {
       "label": "Return on equity",
       "need": "5y ROE over 12%",
-      "value": 19.573397935139692,
+      "value": 28.766104528909672,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a manager",
+      "note": "floor is per sub-bucket; this is a fee_based",
       "check": "return on equity",
       "state": "pass",
       "margin": null
      },
      {
       "label": "ROE beats its cost",
-      "need": "above cost of equity 11.5%",
-      "value": 19.573397935139692,
+      "need": "above cost of equity 10.0%",
+      "value": 28.766104528909672,
       "ok": true,
       "field": null,
       "note": null,
       "check": "ROE-versus-cost-of-equity",
       "state": "pass",
-      "margin": null
+      "margin": "far inside"
      },
      {
       "label": "Capital strength",
       "need": "equity/assets over 15%",
-      "value": 54.360674455871546,
+      "value": 17.651215867094546,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a manager",
+      "note": "floor is per sub-bucket; this is a fee_based",
       "check": "capital strength",
       "state": "pass",
-      "margin": "far inside"
+      "margin": "close to the limit"
      },
      {
       "label": "Tangible book",
       "need": "above zero",
-      "value": 946520000.0,
+      "value": 1523600000.0,
       "ok": true,
       "field": null,
       "note": "intangibles exceed equity if this fails",
@@ -2028,7 +2378,7 @@
      {
       "label": "Share count",
       "need": "flat or shrinking",
-      "value": -0.06893075924191416,
+      "value": -8.266724861157826,
       "ok": true,
       "field": null,
       "note": null,
@@ -2039,7 +2389,7 @@
      {
       "label": "Revenue growing",
       "need": "5y CAGR above 0",
-      "value": 11.403326661658909,
+      "value": 6.778994093174195,
       "ok": true,
       "field": null,
       "note": null,
@@ -2054,38 +2404,207 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "roe": 19.6,
-   "rotce": 44.8,
-   "ea": 54.4,
-   "ptbv": null,
-   "ptbvp": null,
-   "spread": 8.1,
-   "tbv": null,
-   "sub": "manager",
+   "roe": 28.8,
+   "rotce": 27.8,
+   "ea": 17.7,
+   "ptbv": 3.47,
+   "ptbvp": 21,
+   "spread": 18.8,
+   "tbv": 0.4,
+   "sub": "fee_based",
    "comp": [
-    71,
-    71,
-    50,
-    100,
-    0
+    79,
+    64,
+    43,
+    35,
+    100
    ],
-   "note": "<p>ROE of 19.6% against an assumed 11.5% cost of equity, on 54.4% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, voided fields, roic 5y is ttm fallback.</p><p><b>Voided as unavailable:</b> gross_margin_delta_3y.</p>",
+   "note": "<p>ROE of 28.8% against an assumed 10.0% cost of equity, on 17.7% equity-to-assets. Priced at 3.47x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, roic 5y is ttm fallback.</p>",
    "facts": [
     [
      "ROE less cost of equity",
-     "8.1pts"
+     "18.8pts"
     ],
     [
      "ROTCE",
-     "44.8%"
+     "27.8%"
     ],
     [
      "TBVPS 5y CAGR",
-     "\u2014"
+     "0.4%"
     ],
     [
      "Sub-bucket",
-     "manager"
+     "fee_based"
+    ]
+   ]
+  },
+  {
+   "ticker": "MTG",
+   "name": "MGIC Investment Corp",
+   "score": 63,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on shareholder return.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.shareholder_return",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on returns.",
+     "d": "It scores 39 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.returns",
+       "shown": "39"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Derivation warnings.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Return on equity",
+      "need": "5y ROE over 10%",
+      "value": 14.970407626956675,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a insurer",
+      "check": "return on equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE beats its cost",
+      "need": "above cost of equity 9.5%",
+      "value": 14.970407626956675,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-versus-cost-of-equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Capital strength",
+      "need": "equity/assets over 12%",
+      "value": 77.52935995346628,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a insurer",
+      "check": "capital strength",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Tangible book",
+      "need": "above zero",
+      "value": 5147551000.0,
+      "ok": true,
+      "field": null,
+      "note": "intangibles exceed equity if this fails",
+      "check": "tangible book",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE not eroding",
+      "need": "not 3 straight falling years below 12%",
+      "value": 2,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-trend",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Share count",
+      "need": "flat or shrinking",
+      "value": -8.13281579166828,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "share count",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 0.24051228086452436,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 7,
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
+   },
+   "roe": 15.0,
+   "rotce": 14.3,
+   "ea": 77.5,
+   "ptbv": 1.17,
+   "ptbvp": 36,
+   "spread": 5.5,
+   "tbv": 10.9,
+   "sub": "insurer",
+   "comp": [
+    39,
+    72,
+    78,
+    46,
+    100
+   ],
+   "note": "<p>ROE of 15.0% against an assumed 9.5% cost of equity, on 77.5% equity-to-assets. Priced at 1.17x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, derivation warnings.</p>",
+   "facts": [
+    [
+     "ROE less cost of equity",
+     "5.5pts"
+    ],
+    [
+     "ROTCE",
+     "14.3%"
+    ],
+    [
+     "TBVPS 5y CAGR",
+     "10.9%"
+    ],
+    [
+     "Sub-bucket",
+     "insurer"
     ]
    ]
   },
@@ -2271,18 +2790,18 @@
    ]
   },
   {
-   "ticker": "CBOE",
-   "name": "Cboe Global Markets, Inc.",
+   "ticker": "HLI",
+   "name": "Houlihan Lokey, Inc.",
    "score": 61,
    "why": [
     {
      "k": "case",
-     "t": "Strongest on returns.",
-     "d": "It scores 78 out of 100 there, its highest component.",
+     "t": "Strongest on growth durability.",
+     "d": "It scores 75 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.returns",
-       "shown": "78"
+       "field": "components.growth_durability",
+       "shown": "75"
       },
       {
        "field": "component scale",
@@ -2293,11 +2812,11 @@
     {
      "k": "counter",
      "t": "Weakest on shareholder return.",
-     "d": "It scores 0 out of 100 there, its lowest component.",
+     "d": "It scores 9 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.shareholder_return",
-       "shown": "0"
+       "shown": "9"
       },
       {
        "field": "component scale",
@@ -2307,7 +2826,182 @@
     },
     {
      "k": "data",
-     "t": "Derivation warnings.",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Roic 5y is ttm fallback.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Some figures are voided as unavailable.",
+     "d": "gross_margin_delta_3y could not be derived, so nothing is shown for them rather than a zero.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Return on equity",
+      "need": "5y ROE over 12%",
+      "value": 19.573397935139692,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a manager",
+      "check": "return on equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE beats its cost",
+      "need": "above cost of equity 11.5%",
+      "value": 19.573397935139692,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-versus-cost-of-equity",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Capital strength",
+      "need": "equity/assets over 15%",
+      "value": 54.360674455871546,
+      "ok": true,
+      "field": null,
+      "note": "floor is per sub-bucket; this is a manager",
+      "check": "capital strength",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Tangible book",
+      "need": "above zero",
+      "value": 946520000.0,
+      "ok": true,
+      "field": null,
+      "note": "intangibles exceed equity if this fails",
+      "check": "tangible book",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "ROE not eroding",
+      "need": "not 3 straight falling years below 12%",
+      "value": 3,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "ROE-trend",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Share count",
+      "need": "flat or shrinking",
+      "value": -0.06893075924191416,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "share count",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 11.403326661658909,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 7,
+    "unchecked": 0,
+    "passed": 7,
+    "summary": "7 of 7 checked"
+   },
+   "roe": 19.6,
+   "rotce": 44.8,
+   "ea": 54.4,
+   "ptbv": 9.27,
+   "ptbvp": 11,
+   "spread": 8.1,
+   "tbv": 5.9,
+   "sub": "manager",
+   "comp": [
+    71,
+    71,
+    50,
+    75,
+    9
+   ],
+   "note": "<p>ROE of 19.6% against an assumed 11.5% cost of equity, on 54.4% equity-to-assets. Priced at 9.27x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, voided fields, roic 5y is ttm fallback.</p><p><b>Voided as unavailable:</b> gross_margin_delta_3y.</p>",
+   "facts": [
+    [
+     "ROE less cost of equity",
+     "8.1pts"
+    ],
+    [
+     "ROTCE",
+     "44.8%"
+    ],
+    [
+     "TBVPS 5y CAGR",
+     "5.9%"
+    ],
+    [
+     "Sub-bucket",
+     "manager"
+    ]
+   ]
+  },
+  {
+   "ticker": "LPLA",
+   "name": "LPL Financial Holdings Inc.",
+   "score": 60,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on growth durability.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.growth_durability",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on shareholder return.",
+     "d": "It scores 11 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.shareholder_return",
+       "shown": "11"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
      "d": "This name ranks despite that input being degraded.",
      "vals": []
     },
@@ -2334,33 +3028,33 @@
     "rules": [
      {
       "label": "Return on equity",
-      "need": "5y ROE over 12%",
-      "value": 15.968814372409259,
+      "need": "5y ROE over 10%",
+      "value": 34.020500937963774,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a fee_based",
+      "note": "floor is per sub-bucket; this is a broker",
       "check": "return on equity",
       "state": "pass",
       "margin": null
      },
      {
       "label": "ROE beats its cost",
-      "need": "above cost of equity 10.0%",
-      "value": 15.968814372409259,
+      "need": "above cost of equity 11.0%",
+      "value": 34.020500937963774,
       "ok": true,
       "field": null,
       "note": null,
       "check": "ROE-versus-cost-of-equity",
       "state": "pass",
-      "margin": null
+      "margin": "far inside"
      },
      {
       "label": "Capital strength",
-      "need": "equity/assets over 15%",
-      "value": 55.21906870278228,
+      "need": "equity/assets over 8%",
+      "value": 28.900429265453337,
       "ok": true,
       "field": null,
-      "note": "floor is per sub-bucket; this is a fee_based",
+      "note": "floor is per sub-bucket; this is a broker",
       "check": "capital strength",
       "state": "pass",
       "margin": "far inside"
@@ -2390,7 +3084,7 @@
      {
       "label": "Share count",
       "need": "flat or shrinking",
-      "value": -0.7806195619496248,
+      "value": -0.41003010572785437,
       "ok": true,
       "field": null,
       "note": null,
@@ -2401,7 +3095,7 @@
      {
       "label": "Revenue growing",
       "need": "5y CAGR above 0",
-      "value": 6.585038230655771,
+      "value": 23.67562908579717,
       "ok": true,
       "field": null,
       "note": null,
@@ -2416,26 +3110,26 @@
     "passed": 6,
     "summary": "6 of 6 checked, 1 cannot be"
    },
-   "roe": 16.0,
+   "roe": 34.0,
    "rotce": null,
-   "ea": 55.2,
+   "ea": 28.9,
    "ptbv": null,
    "ptbvp": null,
-   "spread": 6.0,
+   "spread": 23.0,
    "tbv": null,
-   "sub": "fee_based",
+   "sub": "broker",
    "comp": [
-    78,
-    69,
     50,
-    66,
-    0
+    79,
+    50,
+    100,
+    11
    ],
-   "note": "<p>ROE of 16.0% against an assumed 10.0% cost of equity, on 55.2% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> derivation warnings, rotce unavailable, tangible book unavailable.</p>",
+   "note": "<p>ROE of 34.0% against an assumed 11.0% cost of equity, on 28.9% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, rotce unavailable, tangible book unavailable.</p>",
    "facts": [
     [
      "ROE less cost of equity",
-     "6.0pts"
+     "23.0pts"
     ],
     [
      "ROTCE",
@@ -2447,561 +3141,105 @@
     ],
     [
      "Sub-bucket",
-     "fee_based"
-    ]
-   ]
-  },
-  {
-   "ticker": "ACGL",
-   "name": "ARCH CAPITAL GROUP LTD.",
-   "score": 61,
-   "why": [
-    {
-     "k": "case",
-     "t": "Strongest on growth durability.",
-     "d": "It scores 100 out of 100 there, its highest component.",
-     "vals": [
-      {
-       "field": "components.growth_durability",
-       "shown": "100"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "counter",
-     "t": "Weakest on shareholder return.",
-     "d": "It scores 0 out of 100 there, its lowest component.",
-     "vals": [
-      {
-       "field": "components.shareholder_return",
-       "shown": "0"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "data",
-     "t": "Gross profit unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Debt unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Some figures are voided as unavailable.",
-     "d": "altman_z, ev_ebit_percentile_10y, net_debt_ebitda could not be derived, so nothing is shown for them rather than a zero.",
-     "vals": []
-    }
-   ],
-   "rules": {
-    "rules": [
-     {
-      "label": "Return on equity",
-      "need": "5y ROE over 10%",
-      "value": 18.0910597464499,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "return on equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE beats its cost",
-      "need": "above cost of equity 9.5%",
-      "value": 18.0910597464499,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-versus-cost-of-equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Capital strength",
-      "need": "equity/assets over 12%",
-      "value": 30.54731767645537,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "capital strength",
-      "state": "pass",
-      "margin": "far inside"
-     },
-     {
-      "label": "Tangible book",
-      "need": "above zero",
-      "value": 23065000000.0,
-      "ok": true,
-      "field": null,
-      "note": "intangibles exceed equity if this fails",
-      "check": "tangible book",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE not eroding",
-      "need": "not 3 straight falling years below 12%",
-      "value": 3,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-trend",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Share count",
-      "need": "flat or shrinking",
-      "value": -1.7341205317116026,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "share count",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Revenue growing",
-      "need": "5y CAGR above 0",
-      "value": 18.51011567947043,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "revenue growing",
-      "state": "pass",
-      "margin": null
-     }
-    ],
-    "checked": 7,
-    "total": 7,
-    "unchecked": 0,
-    "passed": 7,
-    "summary": "7 of 7 checked"
-   },
-   "roe": 18.1,
-   "rotce": 19.1,
-   "ea": 30.5,
-   "ptbv": null,
-   "ptbvp": null,
-   "spread": 8.6,
-   "tbv": null,
-   "sub": "insurer",
-   "comp": [
-    58,
-    75,
-    50,
-    100,
-    0
-   ],
-   "note": "<p>ROE of 18.1% against an assumed 9.5% cost of equity, on 30.5% equity-to-assets. Priced at \u2014 tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
-   "facts": [
-    [
-     "ROE less cost of equity",
-     "8.6pts"
-    ],
-    [
-     "ROTCE",
-     "19.1%"
-    ],
-    [
-     "TBVPS 5y CAGR",
-     "\u2014"
-    ],
-    [
-     "Sub-bucket",
-     "insurer"
-    ]
-   ]
-  },
-  {
-   "ticker": "MTG",
-   "name": "MGIC Investment Corp",
-   "score": 61,
-   "why": [
-    {
-     "k": "case",
-     "t": "Strongest on shareholder return.",
-     "d": "It scores 100 out of 100 there, its highest component.",
-     "vals": [
-      {
-       "field": "components.shareholder_return",
-       "shown": "100"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "counter",
-     "t": "Weakest on returns.",
-     "d": "It scores 39 out of 100 there, its lowest component.",
-     "vals": [
-      {
-       "field": "components.returns",
-       "shown": "39"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "data",
-     "t": "Gross profit unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Derivation warnings.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    }
-   ],
-   "rules": {
-    "rules": [
-     {
-      "label": "Return on equity",
-      "need": "5y ROE over 10%",
-      "value": 14.970407626956675,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "return on equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE beats its cost",
-      "need": "above cost of equity 9.5%",
-      "value": 14.970407626956675,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-versus-cost-of-equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Capital strength",
-      "need": "equity/assets over 12%",
-      "value": 77.52935995346628,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a insurer",
-      "check": "capital strength",
-      "state": "pass",
-      "margin": "far inside"
-     },
-     {
-      "label": "Tangible book",
-      "need": "above zero",
-      "value": 5147551000.0,
-      "ok": true,
-      "field": null,
-      "note": "intangibles exceed equity if this fails",
-      "check": "tangible book",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE not eroding",
-      "need": "not 3 straight falling years below 12%",
-      "value": 2,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-trend",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Share count",
-      "need": "flat or shrinking",
-      "value": -8.13281579166828,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "share count",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Revenue growing",
-      "need": "5y CAGR above 0",
-      "value": 0.24051228086452436,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "revenue growing",
-      "state": "pass",
-      "margin": null
-     }
-    ],
-    "checked": 7,
-    "total": 7,
-    "unchecked": 0,
-    "passed": 7,
-    "summary": "7 of 7 checked"
-   },
-   "roe": 15.0,
-   "rotce": 14.3,
-   "ea": 77.5,
-   "ptbv": 1.22,
-   "ptbvp": 42,
-   "spread": 5.5,
-   "tbv": 10.9,
-   "sub": "insurer",
-   "comp": [
-    39,
-    72,
-    73,
-    46,
-    100
-   ],
-   "note": "<p>ROE of 15.0% against an assumed 9.5% cost of equity, on 77.5% equity-to-assets. Priced at 1.22x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, derivation warnings.</p>",
-   "facts": [
-    [
-     "ROE less cost of equity",
-     "5.5pts"
-    ],
-    [
-     "ROTCE",
-     "14.3%"
-    ],
-    [
-     "TBVPS 5y CAGR",
-     "10.9%"
-    ],
-    [
-     "Sub-bucket",
-     "insurer"
-    ]
-   ]
-  },
-  {
-   "ticker": "CACC",
-   "name": "CREDIT ACCEPTANCE CORP",
-   "score": 60,
-   "why": [
-    {
-     "k": "case",
-     "t": "Strongest on shareholder return.",
-     "d": "It scores 100 out of 100 there, its highest component.",
-     "vals": [
-      {
-       "field": "components.shareholder_return",
-       "shown": "100"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "counter",
-     "t": "Weakest on valuation vs own history.",
-     "d": "It scores 32 out of 100 there, its lowest component.",
-     "vals": [
-      {
-       "field": "components.valuation_vs_own_history",
-       "shown": "32"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "data",
-     "t": "Gross profit unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "Roic 5y is ttm fallback.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    }
-   ],
-   "rules": {
-    "rules": [
-     {
-      "label": "Return on equity",
-      "need": "5y ROE over 12%",
-      "value": 28.766104528909672,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a fee_based",
-      "check": "return on equity",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE beats its cost",
-      "need": "above cost of equity 10.0%",
-      "value": 28.766104528909672,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-versus-cost-of-equity",
-      "state": "pass",
-      "margin": "far inside"
-     },
-     {
-      "label": "Capital strength",
-      "need": "equity/assets over 15%",
-      "value": 17.651215867094546,
-      "ok": true,
-      "field": null,
-      "note": "floor is per sub-bucket; this is a fee_based",
-      "check": "capital strength",
-      "state": "pass",
-      "margin": "close to the limit"
-     },
-     {
-      "label": "Tangible book",
-      "need": "above zero",
-      "value": 1523600000.0,
-      "ok": true,
-      "field": null,
-      "note": "intangibles exceed equity if this fails",
-      "check": "tangible book",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "ROE not eroding",
-      "need": "not 3 straight falling years below 12%",
-      "value": 3,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "ROE-trend",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Share count",
-      "need": "flat or shrinking",
-      "value": -8.266724861157826,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "share count",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Revenue growing",
-      "need": "5y CAGR above 0",
-      "value": 6.778994093174195,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "revenue growing",
-      "state": "pass",
-      "margin": null
-     }
-    ],
-    "checked": 7,
-    "total": 7,
-    "unchecked": 0,
-    "passed": 7,
-    "summary": "7 of 7 checked"
-   },
-   "roe": 28.8,
-   "rotce": 27.8,
-   "ea": 17.7,
-   "ptbv": 3.71,
-   "ptbvp": 35,
-   "spread": 18.8,
-   "tbv": 0.4,
-   "sub": "fee_based",
-   "comp": [
-    79,
-    64,
-    32,
-    35,
-    100
-   ],
-   "note": "<p>ROE of 28.8% against an assumed 10.0% cost of equity, on 17.7% equity-to-assets. Priced at 3.71x tangible book.</p><p><b>Data caveats:</b> gross profit unavailable, roic 5y is ttm fallback.</p>",
-   "facts": [
-    [
-     "ROE less cost of equity",
-     "18.8pts"
-    ],
-    [
-     "ROTCE",
-     "27.8%"
-    ],
-    [
-     "TBVPS 5y CAGR",
-     "0.4%"
-    ],
-    [
-     "Sub-bucket",
-     "fee_based"
+     "broker"
     ]
    ]
   }
  ],
  "stats": {
-  "n": 17,
-  "mean": 66.2,
-  "median": 66,
+  "n": 18,
+  "mean": 66.9,
+  "median": 66.0,
   "min": 60,
   "max": 74,
-  "rows_emitted": 17
+  "rows_emitted": 18
  },
  "changes": {
   "first_run": false,
-  "since": "2026-11-29T22:09:56.835731+00:00",
-  "joined": [],
-  "dropped": [],
+  "since": "2026-12-06T22:16:08.493094+00:00",
+  "joined": [
+   {
+    "ticker": "VIRT",
+    "score": 65
+   },
+   {
+    "ticker": "LPLA",
+    "score": 60
+   }
+  ],
+  "dropped": [
+   {
+    "ticker": "EVR",
+    "prev_score": 67,
+    "reason": "scored 57, under the cut of 60 \u2014 it failed no gate"
+   }
+  ],
   "moved": [
    {
-    "ticker": "PRI",
-    "from": 64,
-    "to": 67,
-    "delta": 3
+    "ticker": "ACGL",
+    "from": 61,
+    "to": 69,
+    "delta": 8
    },
    {
     "ticker": "WTM",
-    "from": 63,
-    "to": 66,
+    "from": 66,
+    "to": 71,
+    "delta": 5
+   },
+   {
+    "ticker": "BAM",
+    "from": 70,
+    "to": 73,
     "delta": 3
    },
    {
-    "ticker": "SLM",
-    "from": 71,
-    "to": 73,
+    "ticker": "PRI",
+    "from": 67,
+    "to": 70,
+    "delta": 3
+   },
+   {
+    "ticker": "CACC",
+    "from": 60,
+    "to": 63,
+    "delta": 3
+   },
+   {
+    "ticker": "HLI",
+    "from": 64,
+    "to": 61,
+    "delta": -3
+   },
+   {
+    "ticker": "PGR",
+    "from": 74,
+    "to": 72,
+    "delta": -2
+   },
+   {
+    "ticker": "CBOE",
+    "from": 61,
+    "to": 63,
     "delta": 2
    },
    {
     "ticker": "MTG",
-    "from": 60,
-    "to": 61,
+    "from": 61,
+    "to": 63,
+    "delta": 2
+   },
+   {
+    "ticker": "SLM",
+    "from": 73,
+    "to": 74,
     "delta": 1
+   },
+   {
+    "ticker": "MKTX",
+    "from": 65,
+    "to": 64,
+    "delta": -1
    }
   ]
  },
@@ -3009,16 +3247,16 @@
   "universe": 150,
   "built": 150,
   "data_gated": 15,
-  "business_gated": 90,
+  "business_gated": 89,
   "near_miss": 28,
-  "passed": 17
+  "passed": 18
  },
  "counts": {
   "universe": 150,
-  "passed": 17,
+  "passed": 18,
   "near_miss": 28,
-  "gated": 105,
+  "gated": 104,
   "min_score": 60
  },
- "generated_at": "2026-12-06T22:16:08.493094+00:00"
+ "generated_at": "2026-12-20T19:15:29.043963+00:00"
 }

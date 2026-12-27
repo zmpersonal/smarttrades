@@ -2,9 +2,9 @@
  "engine": "recovery",
  "rows": [
   {
-   "ticker": "POWI",
-   "name": "POWER INTEGRATIONS, INC.",
-   "score": 60,
+   "ticker": "PINS",
+   "name": "Pinterest, Inc.",
+   "score": 67,
    "why": [
     {
      "k": "case",
@@ -24,11 +24,1477 @@
     {
      "k": "data",
      "t": "Only half the valuation measure is available.",
-     "d": "It sits in the 5th percentile of its own five years. EV/EBIT comes out above 150x, which describes a near-zero denominator rather than a valuation, so it is voided rather than scored.",
+     "d": "It sits in the 6th percentile of its own five years. Total debt is not derivable, so no enterprise value can be formed and EV/EBIT is voided \u2014 the percentile here is on EV/sales, which needs no debt.",
      "vals": [
       {
        "field": "ev_sales_percentile_5y",
+       "shown": "6"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on insider and buyback.",
+     "d": "It scores 4 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.insider_and_buyback",
+       "shown": "4"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Debt unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Some figures are voided as unavailable.",
+     "d": "altman_z, ev_ebit, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda could not be derived, so nothing is shown for them rather than a zero.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The solvency check could not run.",
+     "d": "The input is unavailable for this company.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The net debt / ebitda check could not run.",
+     "d": "The input is unavailable for this company.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 20.05631486612005,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 4.280438549098903,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 2,
+    "total": 5,
+    "unchecked": 3,
+    "passed": 2,
+    "summary": "2 of 2 checked, 3 cannot be"
+   },
+   "dd": -78,
+   "upside": 2.7,
+   "rev": 20.1,
+   "gm": 80,
+   "fcf": 29.7,
+   "runway": 99,
+   "evs": 6,
+   "z": null,
+   "ev": null,
+   "comp": [
+    98,
+    100,
+    63,
+    4,
+    27
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -78% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "\u2014"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "\u2014"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "ALNY",
+   "name": "ALNYLAM PHARMACEUTICALS, INC.",
+   "score": 64,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Only half the valuation measure is available.",
+     "d": "It sits in the 2nd percentile of its own five years. Total debt is not derivable, so no enterprise value can be formed and EV/EBIT is voided \u2014 the percentile here is on EV/sales, which needs no debt.",
+     "vals": [
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "2"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 0 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "0"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Ev history degraded.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Debt unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Some figures are voided as unavailable.",
+     "d": "altman_z, ev_ebit, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda could not be derived, so nothing is shown for them rather than a zero.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The solvency check could not run.",
+     "d": "The input is unavailable for this company.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The net debt / ebitda check could not run.",
+     "d": "The input is unavailable for this company.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The gross margin holding check could not run.",
+     "d": "Gross profit is not tagged.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 49.769515755635105,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 0.0,
+      "ok": null,
+      "field": null,
+      "note": "gross profit is not tagged",
+      "check": "gross margin holding",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 1,
+    "total": 5,
+    "unchecked": 4,
+    "passed": 1,
+    "summary": "1 of 1 checked, 4 cannot be"
+   },
+   "dd": -65,
+   "upside": 2.7,
+   "rev": 49.8,
+   "gm": 0,
+   "fcf": 12.5,
+   "runway": 99,
+   "evs": 2,
+   "z": null,
+   "ev": null,
+   "comp": [
+    100,
+    88,
+    83,
+    6,
+    0
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -65% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable, ev history degraded, voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit, ev_ebit_median_10y, ev_ebit_percentile_10y, net_debt_ebitda.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "\u2014"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "\u2014"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "LULU",
+   "name": "lululemon athletica inc.",
+   "score": 62,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "Cheap on both measures.",
+     "d": "EV/EBIT of 4.1x, in the 0th percentile of its own five years \u2014 inexpensive outright and unusually so for itself.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "4.1"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "0"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 0 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "0"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 5.114454757400469,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": -0.6676419725857762,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 20.32540125801856,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 1.2114800876311378,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 4,
+    "total": 5,
+    "unchecked": 1,
+    "passed": 4,
+    "summary": "4 of 4 checked, 1 cannot be"
+   },
+   "dd": -82,
+   "upside": 2.7,
+   "rev": 20.3,
+   "gm": 57,
+   "fcf": 8.3,
+   "runway": 99,
+   "evs": 0,
+   "z": 5.1,
+   "ev": 4.1,
+   "comp": [
+    100,
+    85,
+    53,
+    32,
+    0
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -82% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "5.1"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "-0.67x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "DLB",
+   "name": "DOLBY LABORATORIES, INC.",
+   "score": 62,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Only half the valuation measure is available.",
+     "d": "It sits in the 0th percentile of its own five years. Total debt is not derivable, so no enterprise value can be formed and EV/EBIT is voided \u2014 the percentile here is on EV/sales, which needs no debt.",
+     "vals": [
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "0"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 12 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "12"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Debt unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Some figures are voided as unavailable.",
+     "d": "altman_z, ev_ebit, ev_ebit_median_10y, net_debt_ebitda could not be derived, so nothing is shown for them rather than a zero.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The solvency check could not run.",
+     "d": "The input is unavailable for this company.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The net debt / ebitda check could not run.",
+     "d": "The input is unavailable for this company.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 2.09007035822375,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": -1.38756064345381,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 2,
+    "total": 5,
+    "unchecked": 3,
+    "passed": 2,
+    "summary": "2 of 2 checked, 3 cannot be"
+   },
+   "dd": -51,
+   "upside": 2.7,
+   "rev": 2.1,
+   "gm": 87,
+   "fcf": 25.3,
+   "runway": 99,
+   "evs": 0,
+   "z": null,
+   "ev": null,
+   "comp": [
+    100,
+    100,
+    29,
+    31,
+    12
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -51% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit, ev_ebit_median_10y, net_debt_ebitda.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "\u2014"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "\u2014"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "FICO",
+   "name": "Fair Isaac Corp",
+   "score": 60,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 78 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "78"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Middling on valuation.",
+     "d": "EV/EBIT of 15.5x, in the 0th percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "15.5"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "0"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 0 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "0"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The gross margin holding check could not run.",
+     "d": "Gross profit is not tagged.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 8.333129906647594,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": 3.9312677984922164,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": "at the limit"
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 13.999958511369481,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 0.0,
+      "ok": null,
+      "field": null,
+      "note": "gross profit is not tagged",
+      "check": "gross margin holding",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 3,
+    "total": 5,
+    "unchecked": 2,
+    "passed": 3,
+    "summary": "3 of 3 checked, 2 cannot be"
+   },
+   "dd": -73,
+   "upside": 2.7,
+   "rev": 14.0,
+   "gm": 0,
+   "fcf": 42.2,
+   "runway": 99,
+   "evs": 0,
+   "z": 8.3,
+   "ev": 15.5,
+   "comp": [
+    78,
+    75,
+    66,
+    56,
+    0
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -73% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "8.3"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "3.93x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "CSGP",
+   "name": "CoStar Group, Inc.",
+   "score": 60,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 99 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "99"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Only half the valuation measure is available.",
+     "d": "It sits in the 6th percentile of its own five years. EBIT is negative, so there is no multiple to be cheap or expensive on \u2014 the absolute half does not apply to a company not yet earning.",
+     "vals": [
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "6"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on insider and buyback.",
+     "d": "It scores 9 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.insider_and_buyback",
+       "shown": "9"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 4.242654673411456,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": -7.816753926701571,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 14.373703938612636,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": -2.1568777229316396,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 4,
+    "total": 5,
+    "unchecked": 1,
+    "passed": 4,
+    "summary": "4 of 4 checked, 1 cannot be"
+   },
+   "dd": -69,
+   "upside": 2.7,
+   "rev": 14.4,
+   "gm": 79,
+   "fcf": 3.8,
+   "runway": 99,
+   "evs": 6,
+   "z": 4.2,
+   "ev": null,
+   "comp": [
+    99,
+    76,
+    58,
+    9,
+    21
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -69% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "4.2"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "-7.82x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "INTU",
+   "name": "INTUIT INC.",
+   "score": 58,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on durability.",
+     "d": "It scores 89 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.durability",
+       "shown": "89"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Middling on valuation.",
+     "d": "EV/EBIT of 13.6x, in the 1st percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "13.6"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "1"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 5 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
        "shown": "5"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The gross margin holding check could not run.",
+     "d": "Gross profit is not tagged.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 4.598016865887507,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": 0.48822269807280516,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 17.36133692403037,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 0.0,
+      "ok": null,
+      "field": null,
+      "note": "gross profit is not tagged",
+      "check": "gross margin holding",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 3,
+    "total": 5,
+    "unchecked": 2,
+    "passed": 3,
+    "summary": "3 of 3 checked, 2 cannot be"
+   },
+   "dd": -66,
+   "upside": 2.7,
+   "rev": 17.4,
+   "gm": 0,
+   "fcf": 40.4,
+   "runway": 99,
+   "evs": 1,
+   "z": 4.6,
+   "ev": 13.6,
+   "comp": [
+    84,
+    89,
+    58,
+    15,
+    5
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -66% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "4.6"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "0.49x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "IT",
+   "name": "Gartner, Inc.",
+   "score": 58,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 77 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "77"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Middling on valuation.",
+     "d": "EV/EBIT of 14.1x, in the 10th percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "14.1"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "10"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 38 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "38"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 3.404101396289959,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": 1.1009218991261893,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 9.648191203252598,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": -0.9009130031565746,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 4,
+    "total": 5,
+    "unchecked": 1,
+    "passed": 4,
+    "summary": "4 of 4 checked, 1 cannot be"
+   },
+   "dd": -68,
+   "upside": 2.7,
+   "rev": 9.6,
+   "gm": 69,
+   "fcf": 18.1,
+   "runway": 99,
+   "evs": 10,
+   "z": 3.4,
+   "ev": 14.1,
+   "comp": [
+    77,
+    76,
+    38,
+    45,
+    38
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -68% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "3.4"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "1.1x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "POWI",
+   "name": "POWER INTEGRATIONS, INC.",
+   "score": 58,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on durability.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.durability",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Only half the valuation measure is available.",
+     "d": "It sits in the 10th percentile of its own five years. EV/EBIT comes out above 150x, which describes a near-zero denominator rather than a valuation, so it is voided rather than scored.",
+     "vals": [
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "10"
       }
      ]
     },
@@ -84,7 +1550,7 @@
      {
       "label": "Solvency",
       "need": "Altman Z over 1.8",
-      "value": 17.053913387509734,
+      "value": 17.82257158875998,
       "ok": true,
       "field": null,
       "note": null,
@@ -143,17 +1609,17 @@
     "passed": 3,
     "summary": "3 of 4 checked, 1 cannot be"
    },
-   "dd": -61,
+   "dd": -59,
    "upside": 2.7,
    "rev": -1.9,
    "gm": 54,
    "fcf": 19.6,
    "runway": 99,
-   "evs": 5,
-   "z": 17.1,
+   "evs": 10,
+   "z": 17.8,
    "ev": null,
    "comp": [
-    99,
+    91,
     100,
     27,
     29,
@@ -173,11 +1639,11 @@
      "48% of the move"
     ]
    ],
-   "note": "<p>Down -61% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> debt assumed zero.</p>",
+   "note": "<p>Down -59% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> debt assumed zero.</p>",
    "facts": [
     [
      "Altman Z",
-     "17.1"
+     "17.8"
     ],
     [
      "FCF runway",
@@ -194,18 +1660,18 @@
    ]
   },
   {
-   "ticker": "AMR",
-   "name": "ALPHA METALLURGICAL RESOURCES, INC.",
-   "score": 54,
+   "ticker": "MKTX",
+   "name": "MARKETAXESS HOLDINGS INC.",
+   "score": 57,
    "why": [
     {
      "k": "case",
-     "t": "Strongest on valuation gap.",
-     "d": "It scores 83 out of 100 there, its highest component.",
+     "t": "Strongest on durability.",
+     "d": "It scores 100 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.valuation_gap",
-       "shown": "83"
+       "field": "components.durability",
+       "shown": "100"
       },
       {
        "field": "component scale",
@@ -216,7 +1682,934 @@
     {
      "k": "counter",
      "t": "Middling on valuation.",
-     "d": "EV/EBIT of 8.2x, in the 23rd percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
+     "d": "EV/EBIT of 17.3x, in the 16th percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "17.3"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "16"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on insider and buyback.",
+     "d": "It scores 21 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.insider_and_buyback",
+       "shown": "21"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The solvency check could not run.",
+     "d": "Altman was fitted on manufacturers and does not apply here.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The gross margin holding check could not run.",
+     "d": "Gross profit is not tagged.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": "Altman was fitted on manufacturers and does not apply here",
+      "check": "solvency",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": -0.7161469595280704,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 4.193825306477961,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 0.0,
+      "ok": null,
+      "field": null,
+      "note": "gross profit is not tagged",
+      "check": "gross margin holding",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 2,
+    "total": 5,
+    "unchecked": 3,
+    "passed": 2,
+    "summary": "2 of 2 checked, 3 cannot be"
+   },
+   "dd": -72,
+   "upside": 2.7,
+   "rev": 4.2,
+   "gm": 0,
+   "fcf": 44.2,
+   "runway": 99,
+   "evs": 16,
+   "z": 6.9,
+   "ev": 17.3,
+   "comp": [
+    63,
+    100,
+    30,
+    21,
+    48
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -72% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "n/a"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "-0.72x"
+    ],
+    [
+     "Sector",
+     "financial"
+    ]
+   ]
+  },
+  {
+   "ticker": "ZTS",
+   "name": "Zoetis Inc.",
+   "score": 56,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 84 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "84"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "Cheap on both measures.",
+     "d": "EV/EBIT of 11.8x, in the 10th percentile of its own five years \u2014 inexpensive outright and unusually so for itself.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "11.8"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "10"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 22 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "22"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 4.734742844489889,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": 1.6554435979356108,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 7.23886810840868,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 2.210306881538486,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 4,
+    "total": 5,
+    "unchecked": 1,
+    "passed": 4,
+    "summary": "4 of 4 checked, 1 cannot be"
+   },
+   "dd": -67,
+   "upside": 2.7,
+   "rev": 7.2,
+   "gm": 72,
+   "fcf": 24.1,
+   "runway": 99,
+   "evs": 10,
+   "z": 4.7,
+   "ev": 11.8,
+   "comp": [
+    84,
+    82,
+    33,
+    29,
+    22
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -67% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "4.7"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "1.66x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "DOX",
+   "name": "AMDOCS LIMITED",
+   "score": 56,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "Cheap on both measures.",
+     "d": "EV/EBIT of 8.0x, in the 3rd percentile of its own five years \u2014 inexpensive outright and unusually so for itself.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "8.0"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "3"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 0 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "0"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Adr ratio unknown.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Derivation warnings.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 3.599190465778981,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": 0.9212500537439576,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 1.833920383227694,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 2.770583390288202,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 4,
+    "total": 5,
+    "unchecked": 1,
+    "passed": 4,
+    "summary": "4 of 4 checked, 1 cannot be"
+   },
+   "dd": -54,
+   "upside": 2.7,
+   "rev": 1.8,
+   "gm": 38,
+   "fcf": 12.0,
+   "runway": 99,
+   "evs": 3,
+   "z": 3.6,
+   "ev": 8.0,
+   "comp": [
+    100,
+    73,
+    27,
+    48,
+    0
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -54% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> adr ratio unknown, derivation warnings.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "3.6"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "0.92x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "TRI",
+   "name": "THOMSON REUTERS CORPORATION",
+   "score": 55,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on durability.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.durability",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "The least expensive it has been, not cheap.",
+     "d": "EV/EBIT of 20.9x, in the 11th percentile of its own five years. The percentile is doing the work here: it is near the bottom of its own range and still a high multiple, so read this as a de-rating rather than a discount.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "20.9"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "11"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on insider and buyback.",
+     "d": "It scores 27 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.insider_and_buyback",
+       "shown": "27"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Debt assumed zero.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "Derivation warnings.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The gross margin holding check could not run.",
+     "d": "Gross profit is not tagged.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 5.924902859311192,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": -0.16341541413495364,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 4.5527695554845815,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 0.0,
+      "ok": null,
+      "field": null,
+      "note": "gross profit is not tagged",
+      "check": "gross margin holding",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 3,
+    "total": 5,
+    "unchecked": 2,
+    "passed": 3,
+    "summary": "3 of 3 checked, 2 cannot be"
+   },
+   "dd": -53,
+   "upside": 2.7,
+   "rev": 4.6,
+   "gm": 0,
+   "fcf": 27.0,
+   "runway": 99,
+   "evs": 11,
+   "z": 5.9,
+   "ev": 20.9,
+   "comp": [
+    57,
+    100,
+    30,
+    27,
+    38
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -53% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable, debt assumed zero, derivation warnings.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "5.9"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "-0.16x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "KEY",
+   "name": "KeyCorp",
+   "score": 54,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 99 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "99"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "Cheap on both measures.",
+     "d": "EV/EBIT of 4.1x, in the 6th percentile of its own five years \u2014 inexpensive outright and unusually so for itself.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "4.1"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "6"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on insider and buyback.",
+     "d": "It scores 6 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.insider_and_buyback",
+       "shown": "6"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The solvency check could not run.",
+     "d": "Altman was fitted on manufacturers and does not apply here.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The gross margin holding check could not run.",
+     "d": "Gross profit is not tagged.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": null,
+      "ok": null,
+      "field": null,
+      "note": "Altman was fitted on manufacturers and does not apply here",
+      "check": "solvency",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": 1.2397644016664273,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 2.271228868621633,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": 0.0,
+      "ok": null,
+      "field": null,
+      "note": "gross profit is not tagged",
+      "check": "gross margin holding",
+      "state": "unchecked",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 2,
+    "total": 5,
+    "unchecked": 3,
+    "passed": 2,
+    "summary": "2 of 2 checked, 3 cannot be"
+   },
+   "dd": -58,
+   "upside": 2.7,
+   "rev": 2.3,
+   "gm": 0,
+   "fcf": 28.0,
+   "runway": 99,
+   "evs": 6,
+   "z": 0.4,
+   "ev": 4.1,
+   "comp": [
+    99,
+    67,
+    53,
+    6,
+    7
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -58% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "n/a"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "1.24x"
+    ],
+    [
+     "Sector",
+     "financial"
+    ]
+   ]
+  },
+  {
+   "ticker": "AMR",
+   "name": "ALPHA METALLURGICAL RESOURCES, INC.",
+   "score": 54,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on valuation gap.",
+     "d": "It scores 82 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.valuation_gap",
+       "shown": "82"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Middling on valuation.",
+     "d": "EV/EBIT of 8.2x, in the 25th percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
      "vals": [
       {
        "field": "ev_ebit",
@@ -224,7 +2617,7 @@
       },
       {
        "field": "ev_sales_percentile_5y",
-       "shown": "23"
+       "shown": "25"
       }
      ]
     },
@@ -273,7 +2666,7 @@
      {
       "label": "Solvency",
       "need": "Altman Z over 1.8",
-      "value": 3.982263682082878,
+      "value": 3.9963712906342717,
       "ok": true,
       "field": null,
       "note": null,
@@ -332,17 +2725,17 @@
     "passed": 3,
     "summary": "3 of 3 checked, 2 cannot be"
    },
-   "dd": -69,
+   "dd": -68,
    "upside": 2.7,
    "rev": 8.5,
    "gm": 0,
    "fcf": 0.8,
    "runway": 99,
-   "evs": 23,
+   "evs": 25,
    "z": 4.0,
    "ev": 8.2,
    "comp": [
-    83,
+    82,
     72,
     28,
     65,
@@ -362,7 +2755,7 @@
      "48% of the move"
     ]
    ],
-   "note": "<p>Down -69% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
+   "note": "<p>Down -68% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
    "facts": [
     [
      "Altman Z",
@@ -383,6 +2776,354 @@
    ]
   },
   {
+   "ticker": "ALGN",
+   "name": "ALIGN TECHNOLOGY,\u00a0INC.",
+   "score": 53,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on durability.",
+     "d": "It scores 85 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.durability",
+       "shown": "85"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Middling on valuation.",
+     "d": "EV/EBIT of 17.2x, in the 6th percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "17.2"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "6"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 12 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "12"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Debt assumed zero.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 4.504162522916033,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": -1.3980089148113295,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 10.296139708637742,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": -3.3349216672393,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 4,
+    "total": 5,
+    "unchecked": 1,
+    "passed": 4,
+    "summary": "4 of 4 checked, 1 cannot be"
+   },
+   "dd": -80,
+   "upside": 2.7,
+   "rev": 10.3,
+   "gm": 67,
+   "fcf": 12.2,
+   "runway": 99,
+   "evs": 6,
+   "z": 4.5,
+   "ev": 17.2,
+   "comp": [
+    72,
+    85,
+    36,
+    31,
+    12
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -80% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> debt assumed zero.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "4.5"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "-1.4x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
+   "ticker": "NOW",
+   "name": "SERVICENOW, INC.",
+   "score": 52,
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on durability.",
+     "d": "It scores 93 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.durability",
+       "shown": "93"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "The least expensive it has been, not cheap.",
+     "d": "EV/EBIT of 43.6x, in the 0th percentile of its own five years. The percentile is doing the work here: it is near the bottom of its own range and still a high multiple, so read this as a de-rating rather than a discount.",
+     "vals": [
+      {
+       "field": "ev_ebit",
+       "shown": "43.6"
+      },
+      {
+       "field": "ev_sales_percentile_5y",
+       "shown": "0"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on technical base.",
+     "d": "It scores 0 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.technical_base",
+       "shown": "0"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "The debt-wall check could not run.",
+     "d": "The maturity schedule is not in companyfacts.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Solvency",
+      "need": "Altman Z over 1.8",
+      "value": 4.844730741678812,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "solvency",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 4.0x",
+      "value": -1.597770154373928,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Revenue growing",
+      "need": "5y CAGR above 0",
+      "value": 24.05342584964043,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "revenue growing",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Gross margin holding",
+      "need": "not down 4pts in 3y",
+      "value": -0.7542076012969403,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "gross margin holding",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Debt wall",
+      "need": "under 30% maturing in 24m",
+      "value": null,
+      "ok": null,
+      "field": "debt_maturing_24m_pct",
+      "note": "the maturity schedule is not in companyfacts",
+      "check": "debt-wall",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 4,
+    "total": 5,
+    "unchecked": 1,
+    "passed": 4,
+    "summary": "4 of 4 checked, 1 cannot be"
+   },
+   "dd": -66,
+   "upside": 2.7,
+   "rev": 24.1,
+   "gm": 78,
+   "fcf": 34.5,
+   "runway": 99,
+   "evs": 0,
+   "z": 4.8,
+   "ev": 43.6,
+   "comp": [
+    50,
+    93,
+    73,
+    11,
+    0
+   ],
+   "legs": [
+    [
+     "Revenue",
+     "34% of the move"
+    ],
+    [
+     "Margin",
+     "18% of the move"
+    ],
+    [
+     "Multiple",
+     "48% of the move"
+    ]
+   ],
+   "note": "<p>Down -66% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p>",
+   "facts": [
+    [
+     "Altman Z",
+     "4.8"
+    ],
+    [
+     "FCF runway",
+     "99.0q"
+    ],
+    [
+     "Net debt/EBITDA",
+     "-1.6x"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
    "ticker": "LRN",
    "name": "STRIDE, INC.",
    "score": 51,
@@ -390,11 +3131,11 @@
     {
      "k": "case",
      "t": "Strongest on durability.",
-     "d": "It scores 98 out of 100 there, its highest component.",
+     "d": "It scores 97 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.durability",
-       "shown": "98"
+       "shown": "97"
       },
       {
        "field": "component scale",
@@ -450,7 +3191,7 @@
      {
       "label": "Solvency",
       "need": "Altman Z over 1.8",
-      "value": 5.983971583279253,
+      "value": 5.970535676176899,
       "ok": true,
       "field": null,
       "note": null,
@@ -519,8 +3260,8 @@
    "z": 6.0,
    "ev": 8.0,
    "comp": [
-    53,
-    98,
+    54,
+    97,
     40,
     6,
     29
@@ -560,18 +3301,18 @@
    ]
   },
   {
-   "ticker": "BPOP",
-   "name": "POPULAR, INC.",
+   "ticker": "PEGA",
+   "name": "PEGASYSTEMS INC.",
    "score": 50,
    "why": [
     {
      "k": "case",
      "t": "Strongest on durability.",
-     "d": "It scores 74 out of 100 there, its highest component.",
+     "d": "It scores 98 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.durability",
-       "shown": "74"
+       "shown": "98"
       },
       {
        "field": "component scale",
@@ -581,27 +3322,27 @@
     },
     {
      "k": "counter",
-     "t": "Cheap outright, expensive against itself.",
-     "d": "EV/EBIT of 4.3x, in the 82nd percentile of its own five years. A low multiple, but the name has usually traded lower still, so its own history argues the other way.",
+     "t": "Middling on valuation.",
+     "d": "EV/EBIT of 18.2x, in the 17th percentile of its own five years. Neither half of the measure is making a strong claim \u2014 this is not where the score comes from.",
      "vals": [
       {
        "field": "ev_ebit",
-       "shown": "4.3"
+       "shown": "18.2"
       },
       {
        "field": "ev_sales_percentile_5y",
-       "shown": "82"
+       "shown": "17"
       }
      ]
     },
     {
      "k": "counter",
      "t": "Weakest on technical base.",
-     "d": "It scores 20 out of 100 there, its lowest component.",
+     "d": "It scores 0 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.technical_base",
-       "shown": "20"
+       "shown": "0"
       },
       {
        "field": "component scale",
@@ -611,20 +3352,8 @@
     },
     {
      "k": "data",
-     "t": "Gross profit unavailable.",
+     "t": "Debt assumed zero.",
      "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "The solvency check could not run.",
-     "d": "Altman was fitted on manufacturers and does not apply here.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "The gross margin holding check could not run.",
-     "d": "Gross profit is not tagged.",
      "vals": []
     },
     {
@@ -639,18 +3368,18 @@
      {
       "label": "Solvency",
       "need": "Altman Z over 1.8",
-      "value": null,
-      "ok": null,
+      "value": 5.722600610361562,
+      "ok": true,
       "field": null,
-      "note": "Altman was fitted on manufacturers and does not apply here",
+      "note": null,
       "check": "solvency",
-      "state": "unchecked",
-      "margin": null
+      "state": "pass",
+      "margin": "far inside"
      },
      {
       "label": "Net debt / EBITDA",
       "need": "under 4.0x",
-      "value": 0.10296324903916289,
+      "value": -0.7675136109595772,
       "ok": true,
       "field": null,
       "note": null,
@@ -661,7 +3390,7 @@
      {
       "label": "Revenue growing",
       "need": "5y CAGR above 0",
-      "value": 6.193665898387768,
+      "value": 11.401531172283285,
       "ok": true,
       "field": null,
       "note": null,
@@ -672,12 +3401,12 @@
      {
       "label": "Gross margin holding",
       "need": "not down 4pts in 3y",
-      "value": 0.0,
-      "ok": null,
+      "value": 3.835827183459216,
+      "ok": true,
       "field": null,
-      "note": "gross profit is not tagged",
+      "note": null,
       "check": "gross margin holding",
-      "state": "unchecked",
+      "state": "pass",
       "margin": null
      },
      {
@@ -692,27 +3421,27 @@
       "margin": null
      }
     ],
-    "checked": 2,
+    "checked": 4,
     "total": 5,
-    "unchecked": 3,
-    "passed": 2,
-    "summary": "2 of 2 checked, 3 cannot be"
+    "unchecked": 1,
+    "passed": 4,
+    "summary": "4 of 4 checked, 1 cannot be"
    },
-   "dd": -51,
+   "dd": -63,
    "upside": 2.7,
-   "rev": 6.2,
-   "gm": 0,
-   "fcf": 21.3,
+   "rev": 11.4,
+   "gm": 76,
+   "fcf": 28.1,
    "runway": 99,
-   "evs": 82,
-   "z": 0.3,
-   "ev": 4.3,
+   "evs": 17,
+   "z": 5.7,
+   "ev": 18.2,
    "comp": [
-    50,
-    74,
-    38,
-    57,
-    20
+    59,
+    98,
+    52,
+    5,
+    0
    ],
    "legs": [
     [
@@ -728,11 +3457,11 @@
      "48% of the move"
     ]
    ],
-   "note": "<p>Down -51% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "note": "<p>Down -63% from the high. Base case 2.7x, of which 48% is multiple re-rating.</p><p><b>Data caveats:</b> debt assumed zero.</p>",
    "facts": [
     [
      "Altman Z",
-     "n/a"
+     "5.7"
     ],
     [
      "FCF runway",
@@ -740,56 +3469,122 @@
     ],
     [
      "Net debt/EBITDA",
-     "0.1x"
+     "-0.77x"
     ],
     [
      "Sector",
-     "financial"
+     "general"
     ]
    ]
   }
  ],
  "stats": {
-  "n": 4,
-  "mean": 53.8,
-  "median": 52.5,
+  "n": 19,
+  "mean": 57.2,
+  "median": 57,
   "min": 50,
-  "max": 60,
-  "rows_emitted": 4
+  "max": 67,
+  "rows_emitted": 19
  },
  "changes": {
   "first_run": false,
-  "since": "2026-11-29T22:09:56.712880+00:00",
+  "since": "2026-12-06T22:16:08.271008+00:00",
   "joined": [
    {
-    "ticker": "BPOP",
+    "ticker": "PINS",
+    "score": 67
+   },
+   {
+    "ticker": "ALNY",
+    "score": 64
+   },
+   {
+    "ticker": "LULU",
+    "score": 62
+   },
+   {
+    "ticker": "DLB",
+    "score": 62
+   },
+   {
+    "ticker": "FICO",
+    "score": 60
+   },
+   {
+    "ticker": "CSGP",
+    "score": 60
+   },
+   {
+    "ticker": "INTU",
+    "score": 58
+   },
+   {
+    "ticker": "IT",
+    "score": 58
+   },
+   {
+    "ticker": "MKTX",
+    "score": 57
+   },
+   {
+    "ticker": "ZTS",
+    "score": 56
+   },
+   {
+    "ticker": "DOX",
+    "score": 56
+   },
+   {
+    "ticker": "TRI",
+    "score": 55
+   },
+   {
+    "ticker": "KEY",
+    "score": 54
+   },
+   {
+    "ticker": "ALGN",
+    "score": 53
+   },
+   {
+    "ticker": "NOW",
+    "score": 52
+   },
+   {
+    "ticker": "PEGA",
     "score": 50
    }
   ],
-  "dropped": [],
+  "dropped": [
+   {
+    "ticker": "BPOP",
+    "prev_score": 50,
+    "reason": "scored 48, under the cut of 50 \u2014 it failed no gate"
+   }
+  ],
   "moved": [
    {
     "ticker": "POWI",
-    "from": 59,
-    "to": 60,
-    "delta": 1
+    "from": 60,
+    "to": 58,
+    "delta": -2
    }
   ]
  },
  "funnel": {
-  "universe": 1430,
-  "built": 1430,
-  "data_gated": 684,
-  "business_gated": 733,
-  "near_miss": 9,
-  "passed": 4
+  "universe": 1426,
+  "built": 1426,
+  "data_gated": 678,
+  "business_gated": 704,
+  "near_miss": 25,
+  "passed": 19
  },
  "counts": {
-  "universe": 1430,
-  "passed": 4,
-  "near_miss": 9,
-  "gated": 1417,
+  "universe": 1426,
+  "passed": 19,
+  "near_miss": 25,
+  "gated": 1382,
   "min_score": 50
  },
- "generated_at": "2026-12-06T22:16:08.271008+00:00"
+ "generated_at": "2026-12-20T19:15:28.925463+00:00"
 }
