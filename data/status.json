@@ -1,46 +1,55 @@
 {
- "updated_at": "2026-12-27T20:12:38.765511+00:00",
+ "updated_at": "2026-12-28T07:16:09.020503+00:00",
  "engines": {
   "darkpool": {
    "state": "ok",
-   "at": "2026-12-27T19:22:42.849306+00:00"
+   "at": "2026-12-27T19:22:42.849306+00:00",
+   "carried": true
   },
   "dividend": {
    "state": "ok",
-   "at": "2026-12-27T19:47:26.160749+00:00"
+   "at": "2026-12-27T19:47:26.160749+00:00",
+   "carried": true
   },
   "recovery": {
    "state": "ok",
-   "at": "2026-12-27T19:47:26.400845+00:00"
+   "at": "2026-12-27T19:47:26.400845+00:00",
+   "carried": true
   },
   "value": {
    "state": "ok",
-   "at": "2026-12-27T19:47:26.587541+00:00"
+   "at": "2026-12-27T19:47:26.587541+00:00",
+   "carried": true
   },
   "financial": {
    "state": "ok",
-   "at": "2026-12-27T19:47:26.616483+00:00"
+   "at": "2026-12-27T19:47:26.616483+00:00",
+   "carried": true
   },
   "reit": {
    "state": "ok",
-   "at": "2026-12-27T19:47:26.630998+00:00"
+   "at": "2026-12-27T19:47:26.630998+00:00",
+   "carried": true
   },
   "politicians": {
    "state": "not_wired",
    "detail": "Stock Watcher is dead (403 + NXDOMAIN, Sept 2026). Parse House Clerk PDFs via capitol_flow.fetch_house_ptrs, or buy Quiver. See docstring.",
-   "at": "2026-12-27T19:47:26.635040+00:00"
+   "at": "2026-12-27T19:47:26.635040+00:00",
+   "carried": true
   },
   "bitcoin": {
    "state": "ok",
-   "at": "2026-12-27T19:47:27.935115+00:00"
+   "at": "2026-12-28T07:16:08.871886+00:00"
   },
   "recession": {
    "state": "ok",
-   "at": "2026-12-27T19:47:47.304620+00:00"
+   "at": "2026-12-27T19:47:47.304620+00:00",
+   "carried": true
   },
   "details": {
    "state": "ok",
-   "at": "2026-12-27T20:12:38.755735+00:00"
+   "at": "2026-12-27T20:12:38.755735+00:00",
+   "carried": true
   }
  }
 }
