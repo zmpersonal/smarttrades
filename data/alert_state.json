@@ -279,6 +279,10 @@
   "btc_cycle_449": {
    "on": "2026-12-28",
    "body": "449 days past peak, beyond the 383-day average."
+  },
+  "btc_cycle_450": {
+   "on": "2026-12-29",
+   "body": "450 days past peak, beyond the 383-day average."
   }
  },
  "last_digest": "2026-12-20",
