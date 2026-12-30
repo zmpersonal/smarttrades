@@ -117,7 +117,7 @@ jobs:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: |
           curl -s -X POST -H 'Content-type: application/json' \
-            --data '{"text":":x: SmartTrades run failed — check the Actions log."}' \
+            --data '{"text":":x: InvestorWatchHQ run failed — check the Actions log."}' \
             "$SLACK_WEBHOOK_URL"
 
   deploy:

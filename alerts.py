@@ -270,7 +270,7 @@ def btc_blocks(a: Alert) -> dict:
         blocks.append({"type": "section", "fields": [
             {"type": "mrkdwn", "text": f"*{k}*\n{v}"} for k, v in a.fields[:10]]})
     blocks.append({"type": "context", "elements": [{"type": "mrkdwn",
-        "text": f"SmartTrades · {datetime.now(timezone.utc):%d %b %H:%M UTC} · not advice"}]})
+        "text": f"InvestorWatchHQ · {datetime.now(timezone.utc):%d %b %H:%M UTC} · not advice"}]})
     return {"attachments": [{"color": COLORS[a.severity], "blocks": blocks}]}
 
 
