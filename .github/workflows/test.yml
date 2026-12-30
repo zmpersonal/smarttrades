@@ -51,5 +51,5 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           curl -s -X POST -H 'Content-type: application/json' \
-            --data "{\"text\":\":x: SmartTrades CI failed on ${SHA:0:8} — pytest or the index.html check. $RUN_URL\"}" \
+            --data "{\"text\":\":x: InvestorWatchHQ CI failed on ${SHA:0:8} — pytest or the index.html check. $RUN_URL\"}" \
             "$SLACK_WEBHOOK_URL"

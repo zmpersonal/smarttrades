@@ -1,4 +1,4 @@
-# SmartTrades.AI
+# InvestorWatchHQ
 
 Six screening engines behind one dashboard, refreshed nightly by GitHub Actions
 and published to GitHub Pages.
