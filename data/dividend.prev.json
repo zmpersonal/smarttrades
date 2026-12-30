@@ -5,12 +5,12 @@
    "ticker": "INTU",
    "name": "INTUIT INC.",
    "score": 91,
-   "yld": 1.73,
-   "yz": 3.75,
+   "yld": 1.69,
+   "yz": 3.55,
    "med": 0.58,
    "cagr": 15.3,
-   "ysd": 0.3058,
-   "chow": 17.0,
+   "ysd": 0.3107,
+   "chow": 16.9,
    "pay": 16,
    "streak": 15,
    "nd": 0.49,
@@ -21,7 +21,7 @@
     100,
     88
    ],
-   "note": "<p>Yield of 1.73% against a five-year median of 0.58%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "note": "<p>Yield of 1.69% against a five-year median of 0.58%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
    "why": [
     {
      "k": "case",
@@ -41,11 +41,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 1.73% against its own five-year median of 0.58% \u2014 3.8 standard deviations above it.",
+     "d": "The yield is 1.69% against its own five-year median of 0.58% \u2014 3.5 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "1.73"
+       "shown": "1.69"
       },
       {
        "field": "yield_median_5y",
@@ -53,7 +53,7 @@
       },
       {
        "field": "yield_z",
-       "shown": "3.8"
+       "shown": "3.5"
       }
      ]
     },
@@ -230,24 +230,24 @@
   {
    "ticker": "DHI",
    "name": "D.R. Horton, Inc.",
-   "score": 85,
-   "yld": 1.38,
-   "yz": 2.45,
+   "score": 84,
+   "yld": 1.37,
+   "yz": 2.37,
    "med": 0.92,
    "cagr": 17.6,
-   "ysd": 0.1873,
+   "ysd": 0.1891,
    "chow": 19.0,
    "pay": 15,
    "streak": 14,
    "nd": -0.51,
    "comp": [
-    84,
+    82,
     100,
     81,
-    53,
+    51,
     100
    ],
-   "note": "<p>Yield of 1.38% against a five-year median of 0.92%, with 14 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> debt assumed zero.</p>",
+   "note": "<p>Yield of 1.37% against a five-year median of 0.92%, with 14 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> debt assumed zero.</p>",
    "why": [
     {
      "k": "case",
@@ -267,11 +267,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 1.38% against its own five-year median of 0.92% \u2014 2.5 standard deviations above it.",
+     "d": "The yield is 1.37% against its own five-year median of 0.92% \u2014 2.4 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "1.38"
+       "shown": "1.37"
       },
       {
        "field": "yield_median_5y",
@@ -279,7 +279,7 @@
       },
       {
        "field": "yield_z",
-       "shown": "2.5"
+       "shown": "2.4"
       }
      ]
     },
@@ -312,11 +312,11 @@
     {
      "k": "counter",
      "t": "Weakest on valuation.",
-     "d": "It scores 53 out of 100 there, its lowest component.",
+     "d": "It scores 51 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.valuation",
-       "shown": "53"
+       "shown": "51"
       },
       {
        "field": "component scale",
@@ -327,11 +327,11 @@
     {
      "k": "counter",
      "t": "Low income today.",
-     "d": "At 1.38%, this is a dividend-growth idea rather than an income stock.",
+     "d": "At 1.37%, this is a dividend-growth idea rather than an income stock.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "1.38"
+       "shown": "1.37"
       }
      ]
     },
@@ -467,24 +467,24 @@
   {
    "ticker": "ACN",
    "name": "Accenture plc",
-   "score": 79,
-   "yld": 2.66,
-   "yz": 1.67,
+   "score": 78,
+   "yld": 2.62,
+   "yz": 1.61,
    "med": 1.41,
    "cagr": 13.1,
-   "ysd": 0.7526,
-   "chow": 15.8,
+   "ysd": 0.753,
+   "chow": 15.7,
    "pay": 0,
    "streak": 14,
    "nd": -0.23,
    "comp": [
-    62,
+    60,
     90,
     77,
-    89,
+    88,
     100
    ],
-   "note": "<p>Yield of 2.66% against a five-year median of 1.41%, with 14 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 2.62% against a five-year median of 1.41%, with 14 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
@@ -504,11 +504,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 2.66% against its own five-year median of 1.41% \u2014 1.7 standard deviations above it.",
+     "d": "The yield is 2.62% against its own five-year median of 1.41% \u2014 1.6 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "2.66"
+       "shown": "2.62"
       },
       {
        "field": "yield_median_5y",
@@ -516,7 +516,7 @@
       },
       {
        "field": "yield_z",
-       "shown": "1.7"
+       "shown": "1.6"
       }
      ]
     },
@@ -549,11 +549,11 @@
     {
      "k": "counter",
      "t": "Weakest on yield vs own history.",
-     "d": "It scores 62 out of 100 there, its lowest component.",
+     "d": "It scores 60 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.yield_vs_own_history",
-       "shown": "62"
+       "shown": "60"
       },
       {
        "field": "component scale",
@@ -687,33 +687,33 @@
   {
    "ticker": "ZTS",
    "name": "Zoetis Inc.",
-   "score": 79,
-   "yld": 2.53,
-   "yz": 2.59,
+   "score": 77,
+   "yld": 2.41,
+   "yz": 2.39,
    "med": 0.86,
    "cagr": 19.0,
-   "ysd": 0.6422,
-   "chow": 21.5,
+   "ysd": 0.6452,
+   "chow": 21.4,
    "pay": 0,
    "streak": 13,
    "nd": 1.66,
    "comp": [
-    88,
+    83,
     80,
     74,
-    74,
+    72,
     55
    ],
-   "note": "<p>Yield of 2.53% against a five-year median of 0.86%, with 13 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 2.41% against a five-year median of 0.86%, with 13 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
      "t": "Strongest on yield vs own history.",
-     "d": "It scores 88 out of 100 there, its highest component.",
+     "d": "It scores 83 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.yield_vs_own_history",
-       "shown": "88"
+       "shown": "83"
       },
       {
        "field": "component scale",
@@ -724,11 +724,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 2.53% against its own five-year median of 0.86% \u2014 2.6 standard deviations above it.",
+     "d": "The yield is 2.41% against its own five-year median of 0.86% \u2014 2.4 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "2.53"
+       "shown": "2.41"
       },
       {
        "field": "yield_median_5y",
@@ -736,7 +736,7 @@
       },
       {
        "field": "yield_z",
-       "shown": "2.6"
+       "shown": "2.4"
       }
      ]
     },
@@ -907,33 +907,33 @@
   {
    "ticker": "XYL",
    "name": "Xylem Inc.",
-   "score": 76,
-   "yld": 1.69,
-   "yz": 3.19,
-   "med": 1.11,
+   "score": 75,
+   "yld": 1.62,
+   "yz": 2.79,
+   "med": 1.12,
    "cagr": 9.0,
-   "ysd": 0.1811,
-   "chow": 10.7,
+   "ysd": 0.1825,
+   "chow": 10.6,
    "pay": 43,
    "streak": 10,
    "nd": 0.26,
    "comp": [
-    100,
+    94,
     86,
     41,
-    57,
+    56,
     96
    ],
-   "note": "<p>Yield of 1.69% against a five-year median of 1.11%, with 10 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 1.62% against a five-year median of 1.12%, with 10 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
-     "t": "Strongest on yield vs own history.",
-     "d": "It scores 100 out of 100 there, its highest component.",
+     "t": "Strongest on balance sheet.",
+     "d": "It scores 96 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.yield_vs_own_history",
-       "shown": "100"
+       "field": "components.balance_sheet",
+       "shown": "96"
       },
       {
        "field": "component scale",
@@ -944,19 +944,19 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 1.69% against its own five-year median of 1.11% \u2014 3.2 standard deviations above it.",
+     "d": "The yield is 1.62% against its own five-year median of 1.12% \u2014 2.8 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "1.69"
+       "shown": "1.62"
       },
       {
        "field": "yield_median_5y",
-       "shown": "1.11"
+       "shown": "1.12"
       },
       {
        "field": "yield_z",
-       "shown": "3.2"
+       "shown": "2.8"
       }
      ]
     },
@@ -1125,235 +1125,15 @@
    ]
   },
   {
-   "ticker": "AOS",
-   "name": "A. O. Smith Corporation",
-   "score": 71,
-   "yld": 2.27,
-   "yz": 1.78,
-   "med": 1.75,
-   "cagr": 7.1,
-   "ysd": 0.2915,
-   "chow": 9.4,
-   "pay": 36,
-   "streak": 16,
-   "nd": -0.02,
-   "comp": [
-    65,
-    94,
-    44,
-    74,
-    100
-   ],
-   "note": "<p>Yield of 2.27% against a five-year median of 1.75%, with 16 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
-   "why": [
-    {
-     "k": "case",
-     "t": "Strongest on balance sheet.",
-     "d": "It scores 100 out of 100 there, its highest component.",
-     "vals": [
-      {
-       "field": "components.balance_sheet",
-       "shown": "100"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "case",
-     "t": "Cheaper than usual.",
-     "d": "The yield is 2.27% against its own five-year median of 1.75% \u2014 1.8 standard deviations above it.",
-     "vals": [
-      {
-       "field": "dividend_yield",
-       "shown": "2.27"
-      },
-      {
-       "field": "yield_median_5y",
-       "shown": "1.75"
-      },
-      {
-       "field": "yield_z",
-       "shown": "1.8"
-      }
-     ]
-    },
-    {
-     "k": "case",
-     "t": "The dividend is growing.",
-     "d": "Raised 7.1% a year over five years, with 16 consecutive years of increases.",
-     "vals": [
-      {
-       "field": "dps_cagr_5y",
-       "shown": "7.1"
-      },
-      {
-       "field": "increase_streak_years",
-       "shown": "16"
-      }
-     ]
-    },
-    {
-     "k": "case",
-     "t": "Room to keep raising.",
-     "d": "The dividend takes 36% of free cash flow.",
-     "vals": [
-      {
-       "field": "fcf_payout",
-       "shown": "36"
-      }
-     ]
-    },
-    {
-     "k": "counter",
-     "t": "Weakest on growth durability.",
-     "d": "It scores 44 out of 100 there, its lowest component.",
-     "vals": [
-      {
-       "field": "components.growth_durability",
-       "shown": "44"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "data",
-     "t": "The yield-trap check could not run.",
-     "d": "Analyst estimates have no free source, so this has never been evaluated for any name.",
-     "vals": []
-    }
-   ],
-   "rules": {
-    "rules": [
-     {
-      "label": "Years of raises",
-      "need": "need 7+",
-      "value": 16,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "years of raises",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "No cut in 10 years",
-      "need": "no cut in 10y",
-      "value": "never",
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "no cut in 10 years",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Dividend growth",
-      "need": "over 5% a year",
-      "value": 7.085483560851769,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "dividend growth",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Earnings payout",
-      "need": "under 65%",
-      "value": 35.84415584415584,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "earnings payout",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Free-cash payout",
-      "need": "under 70%",
-      "value": 35.84249084249084,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "free-cash payout",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Net debt / EBITDA",
-      "need": "under 3.5x",
-      "value": -0.023964606120191717,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "net debt / ebitda",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Interest coverage",
-      "need": "over 4x",
-      "value": 53.97037037037037,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "interest coverage",
-      "state": "pass",
-      "margin": "far inside"
-     },
-     {
-      "label": "Not a yield trap",
-      "need": "estimates not down 20%+",
-      "value": null,
-      "ok": null,
-      "field": "eps_revision_6m",
-      "note": "analyst estimates have no free source, so this has never been evaluated for any name",
-      "check": "yield-trap",
-      "state": "unchecked",
-      "margin": null
-     }
-    ],
-    "checked": 7,
-    "total": 8,
-    "unchecked": 1,
-    "passed": 7,
-    "summary": "7 of 7 checked, 1 cannot be"
-   },
-   "facts": [
-    [
-     "EPS payout",
-     "36.0%"
-    ],
-    [
-     "Interest coverage",
-     "54.0x"
-    ],
-    [
-     "Years since cut",
-     "99"
-    ],
-    [
-     "Sector",
-     "general"
-    ]
-   ]
-  },
-  {
    "ticker": "DLB",
    "name": "DOLBY LABORATORIES, INC.",
    "score": 71,
-   "yld": 2.83,
-   "yz": 3.55,
+   "yld": 2.84,
+   "yz": 3.53,
    "med": 1.41,
    "cagr": 9.6,
-   "ysd": 0.4003,
-   "chow": 12.4,
+   "ysd": 0.4053,
+   "chow": 12.5,
    "pay": 38,
    "streak": 12,
    "nd": null,
@@ -1361,10 +1141,10 @@
     100,
     74,
     26,
-    81,
+    82,
     68
    ],
-   "note": "<p>Yield of 2.83% against a five-year median of 1.41%, with 12 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit, ev_ebit_median_10y, net_debt_ebitda.</p>",
+   "note": "<p>Yield of 2.84% against a five-year median of 1.41%, with 12 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> voided fields, debt unavailable.</p><p><b>Voided as unavailable:</b> altman_z, ev_ebit, ev_ebit_median_10y, net_debt_ebitda.</p>",
    "why": [
     {
      "k": "case",
@@ -1384,11 +1164,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 2.83% against its own five-year median of 1.41% \u2014 3.5 standard deviations above it.",
+     "d": "The yield is 2.84% against its own five-year median of 1.41% \u2014 3.5 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "2.83"
+       "shown": "2.84"
       },
       {
        "field": "yield_median_5y",
@@ -1583,255 +1363,14 @@
    ]
   },
   {
-   "ticker": "CTSH",
-   "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORPORATION",
-   "score": 70,
-   "yld": 2.08,
-   "yz": 1.49,
-   "med": 1.57,
-   "cagr": 7.1,
-   "ysd": 0.3393,
-   "chow": 9.2,
-   "pay": 24,
-   "streak": 8,
-   "nd": -0.33,
-   "comp": [
-    57,
-    100,
-    32,
-    92,
-    100
-   ],
-   "note": "<p>Yield of 2.08% against a five-year median of 1.57%, with 8 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
-   "why": [
-    {
-     "k": "case",
-     "t": "Strongest on dividend safety.",
-     "d": "It scores 100 out of 100 there, its highest component.",
-     "vals": [
-      {
-       "field": "components.dividend_safety",
-       "shown": "100"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "case",
-     "t": "Cheaper than usual.",
-     "d": "The yield is 2.08% against its own five-year median of 1.57% \u2014 1.5 standard deviations above it.",
-     "vals": [
-      {
-       "field": "dividend_yield",
-       "shown": "2.08"
-      },
-      {
-       "field": "yield_median_5y",
-       "shown": "1.57"
-      },
-      {
-       "field": "yield_z",
-       "shown": "1.5"
-      }
-     ]
-    },
-    {
-     "k": "case",
-     "t": "The dividend is growing.",
-     "d": "Raised 7.1% a year over five years, with 8 consecutive years of increases.",
-     "vals": [
-      {
-       "field": "dps_cagr_5y",
-       "shown": "7.1"
-      },
-      {
-       "field": "increase_streak_years",
-       "shown": "8"
-      }
-     ]
-    },
-    {
-     "k": "case",
-     "t": "Room to keep raising.",
-     "d": "The dividend takes 24% of free cash flow.",
-     "vals": [
-      {
-       "field": "fcf_payout",
-       "shown": "24"
-      }
-     ]
-    },
-    {
-     "k": "counter",
-     "t": "Weakest on growth durability.",
-     "d": "It scores 32 out of 100 there, its lowest component.",
-     "vals": [
-      {
-       "field": "components.growth_durability",
-       "shown": "32"
-      },
-      {
-       "field": "component scale",
-       "shown": "100"
-      }
-     ]
-    },
-    {
-     "k": "counter",
-     "t": "Short track record.",
-     "d": "8 years of raises, against a minimum of 7.",
-     "vals": [
-      {
-       "field": "increase_streak_years",
-       "shown": "8"
-      },
-      {
-       "field": "threshold",
-       "shown": "7"
-      }
-     ]
-    },
-    {
-     "k": "data",
-     "t": "Gross profit unavailable.",
-     "d": "This name ranks despite that input being degraded.",
-     "vals": []
-    },
-    {
-     "k": "data",
-     "t": "The yield-trap check could not run.",
-     "d": "Analyst estimates have no free source, so this has never been evaluated for any name.",
-     "vals": []
-    }
-   ],
-   "rules": {
-    "rules": [
-     {
-      "label": "Years of raises",
-      "need": "need 7+",
-      "value": 8,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "years of raises",
-      "state": "pass",
-      "margin": "close to the limit"
-     },
-     {
-      "label": "No cut in 10 years",
-      "need": "no cut in 10y",
-      "value": "never",
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "no cut in 10 years",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Dividend growth",
-      "need": "over 5% a year",
-      "value": 7.099588603959828,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "dividend growth",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Earnings payout",
-      "need": "under 65%",
-      "value": 27.192982456140353,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "earnings payout",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Free-cash payout",
-      "need": "under 70%",
-      "value": 23.50674373795761,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "free-cash payout",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Net debt / EBITDA",
-      "need": "under 3.5x",
-      "value": -0.3333333333333333,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "net debt / ebitda",
-      "state": "pass",
-      "margin": null
-     },
-     {
-      "label": "Interest coverage",
-      "need": "over 4x",
-      "value": 91.5945945945946,
-      "ok": true,
-      "field": null,
-      "note": null,
-      "check": "interest coverage",
-      "state": "pass",
-      "margin": "far inside"
-     },
-     {
-      "label": "Not a yield trap",
-      "need": "estimates not down 20%+",
-      "value": null,
-      "ok": null,
-      "field": "eps_revision_6m",
-      "note": "analyst estimates have no free source, so this has never been evaluated for any name",
-      "check": "yield-trap",
-      "state": "unchecked",
-      "margin": null
-     }
-    ],
-    "checked": 7,
-    "total": 8,
-    "unchecked": 1,
-    "passed": 7,
-    "summary": "7 of 7 checked, 1 cannot be"
-   },
-   "facts": [
-    [
-     "EPS payout",
-     "27.0%"
-    ],
-    [
-     "Interest coverage",
-     "91.6x"
-    ],
-    [
-     "Years since cut",
-     "99"
-    ],
-    [
-     "Sector",
-     "general"
-    ]
-   ]
-  },
-  {
    "ticker": "WMS",
    "name": "ADVANCED DRAINAGE SYSTEMS, INC.",
    "score": 70,
    "yld": 0.63,
-   "yz": 2.3,
+   "yz": 2.29,
    "med": 0.43,
    "cagr": 14.9,
-   "ysd": 0.0858,
+   "ysd": 0.0861,
    "chow": 15.5,
    "pay": 10,
    "streak": 11,
@@ -2055,14 +1594,234 @@
    ]
   },
   {
+   "ticker": "AOS",
+   "name": "A. O. Smith Corporation",
+   "score": 70,
+   "yld": 2.24,
+   "yz": 1.68,
+   "med": 1.75,
+   "cagr": 7.1,
+   "ysd": 0.2909,
+   "chow": 9.3,
+   "pay": 36,
+   "streak": 16,
+   "nd": -0.02,
+   "comp": [
+    62,
+    94,
+    44,
+    73,
+    100
+   ],
+   "note": "<p>Yield of 2.24% against a five-year median of 1.75%, with 16 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on balance sheet.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.balance_sheet",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "Cheaper than usual.",
+     "d": "The yield is 2.24% against its own five-year median of 1.75% \u2014 1.7 standard deviations above it.",
+     "vals": [
+      {
+       "field": "dividend_yield",
+       "shown": "2.24"
+      },
+      {
+       "field": "yield_median_5y",
+       "shown": "1.75"
+      },
+      {
+       "field": "yield_z",
+       "shown": "1.7"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "The dividend is growing.",
+     "d": "Raised 7.1% a year over five years, with 16 consecutive years of increases.",
+     "vals": [
+      {
+       "field": "dps_cagr_5y",
+       "shown": "7.1"
+      },
+      {
+       "field": "increase_streak_years",
+       "shown": "16"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "Room to keep raising.",
+     "d": "The dividend takes 36% of free cash flow.",
+     "vals": [
+      {
+       "field": "fcf_payout",
+       "shown": "36"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on growth durability.",
+     "d": "It scores 44 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.growth_durability",
+       "shown": "44"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "The yield-trap check could not run.",
+     "d": "Analyst estimates have no free source, so this has never been evaluated for any name.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Years of raises",
+      "need": "need 7+",
+      "value": 16,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "years of raises",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "No cut in 10 years",
+      "need": "no cut in 10y",
+      "value": "never",
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "no cut in 10 years",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Dividend growth",
+      "need": "over 5% a year",
+      "value": 7.085483560851769,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "dividend growth",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Earnings payout",
+      "need": "under 65%",
+      "value": 35.84415584415584,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "earnings payout",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Free-cash payout",
+      "need": "under 70%",
+      "value": 35.84249084249084,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "free-cash payout",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 3.5x",
+      "value": -0.023964606120191717,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Interest coverage",
+      "need": "over 4x",
+      "value": 53.97037037037037,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "interest coverage",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Not a yield trap",
+      "need": "estimates not down 20%+",
+      "value": null,
+      "ok": null,
+      "field": "eps_revision_6m",
+      "note": "analyst estimates have no free source, so this has never been evaluated for any name",
+      "check": "yield-trap",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 8,
+    "unchecked": 1,
+    "passed": 7,
+    "summary": "7 of 7 checked, 1 cannot be"
+   },
+   "facts": [
+    [
+     "EPS payout",
+     "36.0%"
+    ],
+    [
+     "Interest coverage",
+     "54.0x"
+    ],
+    [
+     "Years since cut",
+     "99"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
    "ticker": "KNSL",
    "name": "KINSALE CAPITAL GROUP, INC.",
    "score": 70,
    "yld": 0.17,
-   "yz": 0.59,
+   "yz": 0.57,
    "med": 0.15,
    "cagr": 13.6,
-   "ysd": 0.0291,
+   "ysd": 0.0292,
    "chow": 13.7,
    "pay": 2,
    "streak": 7,
@@ -2307,34 +2066,275 @@
    ]
   },
   {
+   "ticker": "CTSH",
+   "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORPORATION",
+   "score": 69,
+   "yld": 2.04,
+   "yz": 1.4,
+   "med": 1.57,
+   "cagr": 7.1,
+   "ysd": 0.3386,
+   "chow": 9.1,
+   "pay": 24,
+   "streak": 8,
+   "nd": -0.33,
+   "comp": [
+    54,
+    100,
+    32,
+    91,
+    100
+   ],
+   "note": "<p>Yield of 2.04% against a five-year median of 1.57%, with 8 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> gross profit unavailable.</p>",
+   "why": [
+    {
+     "k": "case",
+     "t": "Strongest on dividend safety.",
+     "d": "It scores 100 out of 100 there, its highest component.",
+     "vals": [
+      {
+       "field": "components.dividend_safety",
+       "shown": "100"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "Cheaper than usual.",
+     "d": "The yield is 2.04% against its own five-year median of 1.57% \u2014 1.4 standard deviations above it.",
+     "vals": [
+      {
+       "field": "dividend_yield",
+       "shown": "2.04"
+      },
+      {
+       "field": "yield_median_5y",
+       "shown": "1.57"
+      },
+      {
+       "field": "yield_z",
+       "shown": "1.4"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "The dividend is growing.",
+     "d": "Raised 7.1% a year over five years, with 8 consecutive years of increases.",
+     "vals": [
+      {
+       "field": "dps_cagr_5y",
+       "shown": "7.1"
+      },
+      {
+       "field": "increase_streak_years",
+       "shown": "8"
+      }
+     ]
+    },
+    {
+     "k": "case",
+     "t": "Room to keep raising.",
+     "d": "The dividend takes 24% of free cash flow.",
+     "vals": [
+      {
+       "field": "fcf_payout",
+       "shown": "24"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Weakest on growth durability.",
+     "d": "It scores 32 out of 100 there, its lowest component.",
+     "vals": [
+      {
+       "field": "components.growth_durability",
+       "shown": "32"
+      },
+      {
+       "field": "component scale",
+       "shown": "100"
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "t": "Short track record.",
+     "d": "8 years of raises, against a minimum of 7.",
+     "vals": [
+      {
+       "field": "increase_streak_years",
+       "shown": "8"
+      },
+      {
+       "field": "threshold",
+       "shown": "7"
+      }
+     ]
+    },
+    {
+     "k": "data",
+     "t": "Gross profit unavailable.",
+     "d": "This name ranks despite that input being degraded.",
+     "vals": []
+    },
+    {
+     "k": "data",
+     "t": "The yield-trap check could not run.",
+     "d": "Analyst estimates have no free source, so this has never been evaluated for any name.",
+     "vals": []
+    }
+   ],
+   "rules": {
+    "rules": [
+     {
+      "label": "Years of raises",
+      "need": "need 7+",
+      "value": 8,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "years of raises",
+      "state": "pass",
+      "margin": "close to the limit"
+     },
+     {
+      "label": "No cut in 10 years",
+      "need": "no cut in 10y",
+      "value": "never",
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "no cut in 10 years",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Dividend growth",
+      "need": "over 5% a year",
+      "value": 7.099588603959828,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "dividend growth",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Earnings payout",
+      "need": "under 65%",
+      "value": 27.192982456140353,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "earnings payout",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Free-cash payout",
+      "need": "under 70%",
+      "value": 23.50674373795761,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "free-cash payout",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Net debt / EBITDA",
+      "need": "under 3.5x",
+      "value": -0.3333333333333333,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "net debt / ebitda",
+      "state": "pass",
+      "margin": null
+     },
+     {
+      "label": "Interest coverage",
+      "need": "over 4x",
+      "value": 91.5945945945946,
+      "ok": true,
+      "field": null,
+      "note": null,
+      "check": "interest coverage",
+      "state": "pass",
+      "margin": "far inside"
+     },
+     {
+      "label": "Not a yield trap",
+      "need": "estimates not down 20%+",
+      "value": null,
+      "ok": null,
+      "field": "eps_revision_6m",
+      "note": "analyst estimates have no free source, so this has never been evaluated for any name",
+      "check": "yield-trap",
+      "state": "unchecked",
+      "margin": null
+     }
+    ],
+    "checked": 7,
+    "total": 8,
+    "unchecked": 1,
+    "passed": 7,
+    "summary": "7 of 7 checked, 1 cannot be"
+   },
+   "facts": [
+    [
+     "EPS payout",
+     "27.0%"
+    ],
+    [
+     "Interest coverage",
+     "91.6x"
+    ],
+    [
+     "Years since cut",
+     "99"
+    ],
+    [
+     "Sector",
+     "general"
+    ]
+   ]
+  },
+  {
    "ticker": "MZTI",
    "name": "The Marzetti Company",
-   "score": 70,
-   "yld": 3.56,
-   "yz": 2.72,
-   "med": 1.96,
+   "score": 69,
+   "yld": 3.49,
+   "yz": 2.58,
+   "med": 1.97,
    "cagr": 6.0,
-   "ysd": 0.5875,
-   "chow": 9.6,
+   "ysd": 0.5927,
+   "chow": 9.5,
    "pay": 53,
    "streak": 15,
    "nd": 0.56,
    "comp": [
-    92,
+    88,
     70,
     34,
-    77,
+    76,
     92
    ],
-   "note": "<p>Yield of 3.56% against a five-year median of 1.96%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 3.49% against a five-year median of 1.97%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
-     "t": "Strongest on yield vs own history.",
+     "t": "Strongest on balance sheet.",
      "d": "It scores 92 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.yield_vs_own_history",
+       "field": "components.balance_sheet",
        "shown": "92"
       },
       {
@@ -2346,19 +2346,19 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 3.56% against its own five-year median of 1.96% \u2014 2.7 standard deviations above it.",
+     "d": "The yield is 3.49% against its own five-year median of 1.97% \u2014 2.6 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "3.56"
+       "shown": "3.49"
       },
       {
        "field": "yield_median_5y",
-       "shown": "1.96"
+       "shown": "1.97"
       },
       {
        "field": "yield_z",
-       "shown": "2.7"
+       "shown": "2.6"
       }
      ]
     },
@@ -2520,30 +2520,30 @@
    "name": "POOL CORPORATION",
    "score": 68,
    "yld": 2.47,
-   "yz": 2.11,
-   "med": 1.17,
+   "yz": 2.09,
+   "med": 1.18,
    "cagr": 16.7,
-   "ysd": 0.6162,
+   "ysd": 0.617,
    "chow": 19.1,
    "pay": 60,
    "streak": 15,
    "nd": 1.76,
    "comp": [
-    75,
+    74,
     64,
     69,
     58,
     75
    ],
-   "note": "<p>Yield of 2.47% against a five-year median of 1.17%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 2.47% against a five-year median of 1.18%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
-     "t": "Strongest on yield vs own history.",
+     "t": "Strongest on balance sheet.",
      "d": "It scores 75 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.yield_vs_own_history",
+       "field": "components.balance_sheet",
        "shown": "75"
       },
       {
@@ -2555,7 +2555,7 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 2.47% against its own five-year median of 1.17% \u2014 2.1 standard deviations above it.",
+     "d": "The yield is 2.47% against its own five-year median of 1.18% \u2014 2.1 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
@@ -2563,7 +2563,7 @@
       },
       {
        "field": "yield_median_5y",
-       "shown": "1.17"
+       "shown": "1.18"
       },
       {
        "field": "yield_z",
@@ -2727,24 +2727,24 @@
   {
    "ticker": "MORN",
    "name": "MORNINGSTAR,\u00a0INC.",
-   "score": 66,
-   "yld": 0.84,
-   "yz": 1.46,
+   "score": 65,
+   "yld": 0.83,
+   "yz": 1.38,
    "med": 0.57,
    "cagr": 8.9,
-   "ysd": 0.1881,
-   "chow": 9.8,
+   "ysd": 0.1878,
+   "chow": 9.7,
    "pay": 17,
    "streak": 15,
    "nd": 0.31,
    "comp": [
-    56,
+    54,
     95,
     43,
-    62,
+    61,
     80
    ],
-   "note": "<p>Yield of 0.84% against a five-year median of 0.57%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> derivation warnings, rotce unavailable.</p>",
+   "note": "<p>Yield of 0.83% against a five-year median of 0.57%, with 15 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p><p><b>Data caveats:</b> derivation warnings, rotce unavailable.</p>",
    "why": [
     {
      "k": "case",
@@ -2764,11 +2764,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 0.84% against its own five-year median of 0.57% \u2014 1.5 standard deviations above it.",
+     "d": "The yield is 0.83% against its own five-year median of 0.57% \u2014 1.4 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "0.84"
+       "shown": "0.83"
       },
       {
        "field": "yield_median_5y",
@@ -2776,7 +2776,7 @@
       },
       {
        "field": "yield_z",
-       "shown": "1.5"
+       "shown": "1.4"
       }
      ]
     },
@@ -2824,11 +2824,11 @@
     {
      "k": "counter",
      "t": "Low income today.",
-     "d": "At 0.84%, this is a dividend-growth idea rather than an income stock.",
+     "d": "At 0.83%, this is a dividend-growth idea rather than an income stock.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "0.84"
+       "shown": "0.83"
       }
      ]
     },
@@ -2970,24 +2970,24 @@
   {
    "ticker": "MSFT",
    "name": "MICROSOFT CORP",
-   "score": 63,
-   "yld": 0.81,
-   "yz": 0.6,
-   "med": 0.73,
+   "score": 61,
+   "yld": 0.78,
+   "yz": 0.38,
+   "med": 0.74,
    "cagr": 10.2,
-   "ysd": 0.1172,
+   "ysd": 0.1171,
    "chow": 11.0,
    "pay": 39,
    "streak": 16,
    "nd": 0.1,
    "comp": [
-    31,
+    25,
     95,
     61,
     50,
     99
    ],
-   "note": "<p>Yield of 0.81% against a five-year median of 0.73%, with 16 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 0.78% against a five-year median of 0.74%, with 16 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
@@ -3007,19 +3007,19 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 0.81% against its own five-year median of 0.73% \u2014 0.6 standard deviations above it.",
+     "d": "The yield is 0.78% against its own five-year median of 0.74% \u2014 0.4 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "0.81"
+       "shown": "0.78"
       },
       {
        "field": "yield_median_5y",
-       "shown": "0.73"
+       "shown": "0.74"
       },
       {
        "field": "yield_z",
-       "shown": "0.6"
+       "shown": "0.4"
       }
      ]
     },
@@ -3052,11 +3052,11 @@
     {
      "k": "counter",
      "t": "Weakest on yield vs own history.",
-     "d": "It scores 31 out of 100 there, its lowest component.",
+     "d": "It scores 25 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.yield_vs_own_history",
-       "shown": "31"
+       "shown": "25"
       },
       {
        "field": "component scale",
@@ -3067,11 +3067,11 @@
     {
      "k": "counter",
      "t": "Low income today.",
-     "d": "At 0.81%, this is a dividend-growth idea rather than an income stock.",
+     "d": "At 0.78%, this is a dividend-growth idea rather than an income stock.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "0.81"
+       "shown": "0.78"
       }
      ]
     },
@@ -3201,24 +3201,24 @@
   {
    "ticker": "DPZ",
    "name": "Domino\u2019s Pizza, Inc.",
-   "score": 63,
-   "yld": 1.89,
-   "yz": 1.82,
+   "score": 61,
+   "yld": 1.84,
+   "yz": 1.69,
    "med": 1.16,
    "cagr": 17.4,
-   "ysd": 0.4013,
-   "chow": 19.3,
+   "ysd": 0.4007,
+   "chow": 19.2,
    "pay": 35,
    "streak": 12,
    "nd": -0.12,
    "comp": [
-    66,
+    62,
     68,
     52,
-    67,
+    66,
     52
    ],
-   "note": "<p>Yield of 1.89% against a five-year median of 1.16%, with 12 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 1.84% against a five-year median of 1.16%, with 12 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
@@ -3238,11 +3238,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 1.89% against its own five-year median of 1.16% \u2014 1.8 standard deviations above it.",
+     "d": "The yield is 1.84% against its own five-year median of 1.16% \u2014 1.7 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "1.89"
+       "shown": "1.84"
       },
       {
        "field": "yield_median_5y",
@@ -3250,7 +3250,7 @@
       },
       {
        "field": "yield_z",
-       "shown": "1.8"
+       "shown": "1.7"
       }
      ]
     },
@@ -3422,32 +3422,32 @@
    "ticker": "G",
    "name": "GENPACT LIMITED",
    "score": 61,
-   "yld": 1.59,
-   "yz": 0.62,
+   "yld": 1.57,
+   "yz": 0.57,
    "med": 1.37,
    "cagr": 11.8,
-   "ysd": 0.3532,
+   "ysd": 0.3519,
    "chow": 13.3,
    "pay": 16,
    "streak": 8,
    "nd": 0.84,
    "comp": [
-    32,
+    30,
     86,
     50,
-    97,
+    95,
     65
    ],
-   "note": "<p>Yield of 1.59% against a five-year median of 1.37%, with 8 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
+   "note": "<p>Yield of 1.57% against a five-year median of 1.37%, with 8 consecutive years of increases. Note the XBRL horizon caps streaks near 18 years.</p>",
    "why": [
     {
      "k": "case",
      "t": "Strongest on valuation.",
-     "d": "It scores 97 out of 100 there, its highest component.",
+     "d": "It scores 95 out of 100 there, its highest component.",
      "vals": [
       {
        "field": "components.valuation",
-       "shown": "97"
+       "shown": "95"
       },
       {
        "field": "component scale",
@@ -3458,11 +3458,11 @@
     {
      "k": "case",
      "t": "Cheaper than usual.",
-     "d": "The yield is 1.59% against its own five-year median of 1.37% \u2014 0.6 standard deviations above it.",
+     "d": "The yield is 1.57% against its own five-year median of 1.37% \u2014 0.6 standard deviations above it.",
      "vals": [
       {
        "field": "dividend_yield",
-       "shown": "1.59"
+       "shown": "1.57"
       },
       {
        "field": "yield_median_5y",
@@ -3503,11 +3503,11 @@
     {
      "k": "counter",
      "t": "Weakest on yield vs own history.",
-     "d": "It scores 32 out of 100 there, its lowest component.",
+     "d": "It scores 30 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.yield_vs_own_history",
-       "shown": "32"
+       "shown": "30"
       },
       {
        "field": "component scale",
@@ -3656,7 +3656,7 @@
  ],
  "stats": {
   "n": 16,
-  "mean": 72.1,
+  "mean": 71.2,
   "median": 70.0,
   "min": 61,
   "max": 91,
@@ -3664,95 +3664,86 @@
  },
  "changes": {
   "first_run": false,
-  "since": "2026-12-06T22:16:08.034984+00:00",
-  "joined": [
-   {
-    "ticker": "INTU",
-    "score": 91
-   },
-   {
-    "ticker": "DHI",
-    "score": 85
-   },
-   {
-    "ticker": "ACN",
-    "score": 79
-   },
-   {
-    "ticker": "ZTS",
-    "score": 79
-   },
-   {
-    "ticker": "XYL",
-    "score": 76
-   },
-   {
-    "ticker": "CTSH",
-    "score": 70
-   },
-   {
-    "ticker": "WMS",
-    "score": 70
-   },
-   {
-    "ticker": "POOL",
-    "score": 68
-   },
-   {
-    "ticker": "MSFT",
-    "score": 63
-   },
-   {
-    "ticker": "DPZ",
-    "score": 63
-   },
-   {
-    "ticker": "G",
-    "score": 61
-   }
-  ],
+  "since": "2026-12-20T19:15:28.803443+00:00",
+  "joined": [],
   "dropped": [],
   "moved": [
    {
-    "ticker": "DLB",
+    "ticker": "ZTS",
+    "from": 79,
+    "to": 77,
+    "delta": -2
+   },
+   {
+    "ticker": "MSFT",
     "from": 63,
-    "to": 71,
-    "delta": 8
+    "to": 61,
+    "delta": -2
+   },
+   {
+    "ticker": "DPZ",
+    "from": 63,
+    "to": 61,
+    "delta": -2
+   },
+   {
+    "ticker": "DHI",
+    "from": 85,
+    "to": 84,
+    "delta": -1
+   },
+   {
+    "ticker": "ACN",
+    "from": 79,
+    "to": 78,
+    "delta": -1
+   },
+   {
+    "ticker": "XYL",
+    "from": 76,
+    "to": 75,
+    "delta": -1
    },
    {
     "ticker": "AOS",
-    "from": 64,
-    "to": 71,
-    "delta": 7
+    "from": 71,
+    "to": 70,
+    "delta": -1
+   },
+   {
+    "ticker": "CTSH",
+    "from": 70,
+    "to": 69,
+    "delta": -1
    },
    {
     "ticker": "MZTI",
-    "from": 67,
-    "to": 70,
-    "delta": 3
+    "from": 70,
+    "to": 69,
+    "delta": -1
    },
    {
     "ticker": "MORN",
-    "from": 63,
-    "to": 66,
-    "delta": 3
+    "from": 66,
+    "to": 65,
+    "delta": -1
    }
   ]
  },
  "funnel": {
-  "universe": 1426,
-  "built": 1426,
-  "data_gated": 678,
+  "universe": 1425,
+  "built": 1425,
+  "data_gated": 677,
   "business_gated": 667,
   "near_miss": 65,
   "passed": 16
  },
  "counts": {
-  "universe": 1426,
+  "universe": 1425,
   "passed": 16,
   "near_miss": 65,
-  "gated": 1345,
+  "gated": 1344,
   "min_score": 60
  },
- "generated_at": "2026-12-20T19:15:28.803443+00:00"
+ "generated_at": "2026-12-27T19:47:26.155682+00:00"
 }

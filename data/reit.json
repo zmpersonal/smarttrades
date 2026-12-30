@@ -4,7 +4,7 @@
   {
    "ticker": "REG",
    "name": "REGENCY CENTERS CORPORATION",
-   "score": 86,
+   "score": 87,
    "why": [
     {
      "k": "case",
@@ -24,11 +24,11 @@
     {
      "k": "counter",
      "t": "Weakest on shareholder return.",
-     "d": "It scores 47 out of 100 there, its lowest component.",
+     "d": "It scores 48 out of 100 there, its lowest component.",
      "vals": [
       {
        "field": "components.shareholder_return",
-       "shown": "47"
+       "shown": "48"
       },
       {
        "field": "component scale",
@@ -147,21 +147,21 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "yld": 3.9,
-   "pffo": 14.6,
-   "pffop": 15,
+   "yld": 3.94,
+   "pffo": 14.5,
+   "pffop": 14,
    "ffopay": 56,
    "affoy": null,
    "ffog": 23.1,
    "nd": 3.0,
    "comp": [
-    83,
+    85,
     98,
     100,
     80,
-    47
+    48
    ],
-   "note": "<p>FFO payout 56.0% of funds from operations, priced at 14.6x FFO against 15.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag. AFFO is unavailable: this filer tags no recurring capital improvements, only growth spend.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
+   "note": "<p>FFO payout 56.0% of funds from operations, priced at 14.5x FFO against 14.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag. AFFO is unavailable: this filer tags no recurring capital improvements, only growth spend.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
    "facts": [
     [
      "FFO payout",
@@ -315,21 +315,21 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "yld": 13.04,
-   "pffo": 7.2,
+   "yld": 13.23,
+   "pffo": 7.1,
    "pffop": 0,
    "ffopay": 40,
-   "affoy": 5.3,
+   "affoy": 5.4,
    "ffog": 11.4,
    "nd": 0.6,
    "comp": [
     100,
-    73,
+    74,
     50,
     60,
     69
    ],
-   "note": "<p>FFO payout 40.0% of funds from operations, priced at 7.2x FFO against 0.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> dividend record ambiguous, derivation warnings.</p>",
+   "note": "<p>FFO payout 40.0% of funds from operations, priced at 7.1x FFO against 0.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> dividend record ambiguous, derivation warnings.</p>",
    "facts": [
     [
      "FFO payout",
@@ -337,7 +337,7 @@
     ],
     [
      "AFFO yield",
-     "5.3%"
+     "5.4%"
     ],
     [
      "FFO 5y CAGR",
@@ -352,16 +352,16 @@
   {
    "ticker": "NNN",
    "name": "NNN REIT, INC.",
-   "score": 71,
+   "score": 73,
    "why": [
     {
      "k": "case",
-     "t": "Strongest on growth durability.",
-     "d": "It scores 94 out of 100 there, its highest component.",
+     "t": "Strongest on valuation vs own history.",
+     "d": "It scores 96 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.growth_durability",
-       "shown": "94"
+       "field": "components.valuation_vs_own_history",
+       "shown": "96"
       },
       {
        "field": "component scale",
@@ -501,21 +501,21 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "yld": 5.66,
-   "pffo": 12.8,
-   "pffop": 17,
+   "yld": 5.76,
+   "pffo": 12.6,
+   "pffop": 11,
    "ffopay": 73,
    "affoy": null,
    "ffog": 8.3,
    "nd": 0.2,
    "comp": [
-    91,
+    96,
     41,
     94,
     57,
-    63
+    64
    ],
-   "note": "<p>FFO payout 73.0% of funds from operations, priced at 12.8x FFO against 17.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag. AFFO is unavailable: this filer tags no recurring capital improvements, only growth spend.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, roic 5y is ttm fallback, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
+   "note": "<p>FFO payout 73.0% of funds from operations, priced at 12.6x FFO against 11.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag. AFFO is unavailable: this filer tags no recurring capital improvements, only growth spend.</p><p><b>Data caveats:</b> fcf unavailable, gross profit unavailable, voided fields, roic 5y is ttm fallback, derivation warnings.</p><p><b>Voided as unavailable:</b> fcf_payout, fcf_yield.</p>",
    "facts": [
     [
      "FFO payout",
@@ -538,16 +538,16 @@
   {
    "ticker": "STAG",
    "name": "STAG Industrial,\u00a0Inc.",
-   "score": 66,
+   "score": 69,
    "why": [
     {
      "k": "case",
-     "t": "Strongest on growth durability.",
-     "d": "It scores 92 out of 100 there, its highest component.",
+     "t": "Strongest on valuation vs own history.",
+     "d": "It scores 94 out of 100 there, its highest component.",
      "vals": [
       {
-       "field": "components.growth_durability",
-       "shown": "92"
+       "field": "components.valuation_vs_own_history",
+       "shown": "94"
       },
       {
        "field": "component scale",
@@ -693,21 +693,21 @@
     "passed": 6,
     "summary": "6 of 6 checked, 1 cannot be"
    },
-   "yld": 3.93,
-   "pffo": 12.3,
-   "pffop": 27,
+   "yld": 4.03,
+   "pffo": 12.0,
+   "pffop": 18,
    "ffopay": 49,
-   "affoy": 5.2,
+   "affoy": 5.4,
    "ffog": 6.7,
    "nd": null,
    "comp": [
-    86,
-    72,
+    94,
+    74,
     92,
     0,
-    28
+    29
    ],
-   "note": "<p>FFO payout 49.0% of funds from operations, priced at 12.3x FFO against 27.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> ebit unavailable, gross profit unavailable, ev history degraded, voided fields, roic 5y is ttm fallback.</p><p><b>Voided as unavailable:</b> ev_ebit_percentile_10y, net_debt_ebitda.</p>",
+   "note": "<p>FFO payout 49.0% of funds from operations, priced at 12.0x FFO against 18.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> ebit unavailable, gross profit unavailable, ev history degraded, voided fields, roic 5y is ttm fallback.</p><p><b>Voided as unavailable:</b> ev_ebit_percentile_10y, net_debt_ebitda.</p>",
    "facts": [
     [
      "FFO payout",
@@ -715,7 +715,7 @@
     ],
     [
      "AFFO yield",
-     "5.2%"
+     "5.4%"
     ],
     [
      "FFO 5y CAGR",
@@ -861,21 +861,21 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "yld": 3.96,
+   "yld": 3.93,
    "pffo": 11.8,
-   "pffop": 73,
+   "pffop": 74,
    "ffopay": 44,
    "affoy": 6.8,
    "ffog": 0.0,
    "nd": 0.6,
    "comp": [
-    55,
+    54,
     88,
     50,
     64,
     59
    ],
-   "note": "<p>FFO payout 44.0% of funds from operations, priced at 11.8x FFO against 73.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
+   "note": "<p>FFO payout 44.0% of funds from operations, priced at 11.8x FFO against 74.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> gross profit unavailable, dividend record ambiguous.</p>",
    "facts": [
     [
      "FFO payout",
@@ -898,7 +898,7 @@
   {
    "ticker": "UDR",
    "name": "UDR, Inc.",
-   "score": 61,
+   "score": 63,
    "why": [
     {
      "k": "case",
@@ -917,12 +917,12 @@
     },
     {
      "k": "counter",
-     "t": "Weakest on coverage.",
-     "d": "It scores 39 out of 100 there, its lowest component.",
+     "t": "Weakest on balance sheet.",
+     "d": "It scores 40 out of 100 there, its lowest component.",
      "vals": [
       {
-       "field": "components.coverage",
-       "shown": "39"
+       "field": "components.balance_sheet",
+       "shown": "40"
       },
       {
        "field": "component scale",
@@ -1029,21 +1029,21 @@
     "passed": 7,
     "summary": "7 of 7 checked"
    },
-   "yld": 4.44,
-   "pffo": 15.7,
-   "pffop": 19,
+   "yld": 4.55,
+   "pffo": 15.4,
+   "pffop": 14,
    "ffopay": 70,
-   "affoy": 4.4,
+   "affoy": 4.5,
    "ffog": 7.7,
    "nd": 4.7,
    "comp": [
-    75,
-    39,
+    80,
+    40,
     89,
     40,
-    47
+    48
    ],
-   "note": "<p>FFO payout 70.0% of funds from operations, priced at 15.7x FFO against 19.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> gross profit unavailable, derivation warnings.</p>",
+   "note": "<p>FFO payout 70.0% of funds from operations, priced at 15.4x FFO against 14.0th percentile of its own ten-year history. FFO is derived \u2014 no trust files the tag.</p><p><b>Data caveats:</b> gross profit unavailable, derivation warnings.</p>",
    "facts": [
     [
      "FFO payout",
@@ -1051,7 +1051,7 @@
     ],
     [
      "AFFO yield",
-     "4.4%"
+     "4.5%"
     ],
     [
      "FFO 5y CAGR",
@@ -1066,47 +1066,41 @@
  ],
  "stats": {
   "n": 6,
-  "mean": 70.3,
-  "median": 68.5,
-  "min": 61,
-  "max": 86,
+  "mean": 71.7,
+  "median": 71.0,
+  "min": 63,
+  "max": 87,
   "rows_emitted": 6
  },
  "changes": {
   "first_run": false,
-  "since": "2026-12-20T19:15:29.056038+00:00",
+  "since": "2026-12-27T19:47:26.629307+00:00",
   "joined": [],
   "dropped": [],
   "moved": [
    {
     "ticker": "STAG",
-    "from": 70,
-    "to": 66,
-    "delta": -4
+    "from": 66,
+    "to": 69,
+    "delta": 3
    },
    {
     "ticker": "NNN",
-    "from": 74,
-    "to": 71,
-    "delta": -3
+    "from": 71,
+    "to": 73,
+    "delta": 2
    },
    {
     "ticker": "UDR",
-    "from": 64,
-    "to": 61,
-    "delta": -3
+    "from": 61,
+    "to": 63,
+    "delta": 2
    },
    {
     "ticker": "REG",
-    "from": 87,
-    "to": 86,
-    "delta": -1
-   },
-   {
-    "ticker": "RYN",
-    "from": 75,
-    "to": 74,
-    "delta": -1
+    "from": 86,
+    "to": 87,
+    "delta": 1
    }
   ]
  },
@@ -1125,5 +1119,5 @@
   "gated": 47,
   "min_score": 60
  },
- "generated_at": "2026-12-27T19:47:26.629307+00:00"
+ "generated_at": "2026-12-30T18:33:14.438489+00:00"
 }
