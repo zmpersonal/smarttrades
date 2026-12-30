@@ -94,7 +94,7 @@
    "traded": "2026-12-11",
    "filed": "2026-12-18",
    "lag": 7,
-   "since": 1.8,
+   "since": 1.9,
    "cmte": "Direct",
    "comp": [
     28,
@@ -104,7 +104,7 @@
     0,
     85
    ],
-   "note": "<p>Dan Newhouse reported having bought ALB on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +1.8% since the trade date.</p><p><b>Committee link.</b> Currently sits on Agriculture, which this screen maps to Materials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dan Newhouse reported having bought ALB on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +1.9% since the trade date.</p><p><b>Committee link.</b> Currently sits on Agriculture, which this screen maps to Materials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -217,7 +217,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 4.4,
+   "since": 4.3,
    "cmte": "None",
    "comp": [
     null,
@@ -225,9 +225,9 @@
     35,
     null,
     67,
-    65
+    66
    ],
-   "note": "<p>William R. Keating reported having sold AMZN on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold AMZN on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -348,7 +348,7 @@
     100,
     null,
     0,
-    9
+    10
    ],
    "note": "<p>William R. Keating reported having sold NOC on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +11.3% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Aerospace &amp; Defense.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
@@ -463,7 +463,7 @@
    "traded": "2026-11-12",
    "filed": "2026-12-08",
    "lag": 26,
-   "since": -18.5,
+   "since": -18.4,
    "cmte": "None",
    "comp": [
     null,
@@ -473,7 +473,7 @@
     100,
     0
    ],
-   "note": "<p>John J. McGuire III reported having sold part of a position in NVDA on 2026-11-12. The filing is dated 2026-12-08, 26 days later. Held by a spouse. The stock has moved -18.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>John J. McGuire III reported having sold part of a position in NVDA on 2026-11-12. The filing is dated 2026-12-08, 26 days later. Held by a spouse. The stock has moved -18.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -586,7 +586,7 @@
    "traded": "2026-12-11",
    "filed": "2026-12-23",
    "lag": 12,
-   "since": 6.2,
+   "since": 6.3,
    "cmte": "None",
    "comp": [
     34,
@@ -596,7 +596,7 @@
     33,
     50
    ],
-   "note": "<p>Dwight Evans reported having sold NVDA on 2026-12-11. The filing is dated 2026-12-23, 12 days later.  The stock has moved +6.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dwight Evans reported having sold NVDA on 2026-12-11. The filing is dated 2026-12-23, 12 days later.  The stock has moved +6.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -627,7 +627,7 @@
    "traded": "2026-12-01",
    "filed": "2026-12-15",
    "lag": 14,
-   "since": 3.6,
+   "since": 3.5,
    "cmte": "Direct",
    "comp": [
     24,
@@ -635,9 +635,9 @@
     100,
     null,
     0,
-    71
+    72
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought AZTA on 2026-12-01. The filing is dated 2026-12-15, 14 days later.  The stock has moved +3.6% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought AZTA on 2026-12-01. The filing is dated 2026-12-15, 14 days later.  The stock has moved +3.5% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -709,7 +709,7 @@
    "traded": "2026-11-12",
    "filed": "2026-12-15",
    "lag": 33,
-   "since": -2.8,
+   "since": -3.0,
    "cmte": "Direct",
    "comp": [
     24,
@@ -717,9 +717,9 @@
     100,
     null,
     0,
-    78
+    76
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in MOG.A on 2026-11-12. The filing is dated 2026-12-15, 33 days later.  The stock has moved -2.8% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in MOG.A on 2026-11-12. The filing is dated 2026-12-15, 33 days later.  The stock has moved -3.0% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -791,7 +791,7 @@
    "traded": "2026-11-30",
    "filed": "2026-12-22",
    "lag": 22,
-   "since": -11.2,
+   "since": -11.1,
    "cmte": "None",
    "comp": [
     null,
@@ -799,9 +799,9 @@
     35,
     null,
     67,
-    10
+    11
    ],
-   "note": "<p>Lucy McBath reported having sold part of a position in NVDA on 2026-11-30. The filing is dated 2026-12-22, 22 days later.  The stock has moved -11.2% since the trade date.</p><p><b>7 trades in this filing.</b> The latest is scored. 2026-11-30 $1k\u2013$15k; 2026-11-25 $1k\u2013$15k; 2026-09-23 $1k\u2013$15k; 2026-09-09 $1k\u2013$15k; 2026-09-04 $1k\u2013$15k; 2026-08-12 $1k\u2013$15k; 2026-08-11 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having sold part of a position in NVDA on 2026-11-30. The filing is dated 2026-12-22, 22 days later.  The stock has moved -11.1% since the trade date.</p><p><b>7 trades in this filing.</b> The latest is scored. 2026-11-30 $1k\u2013$15k; 2026-11-25 $1k\u2013$15k; 2026-09-23 $1k\u2013$15k; 2026-09-09 $1k\u2013$15k; 2026-09-04 $1k\u2013$15k; 2026-08-12 $1k\u2013$15k; 2026-08-11 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -873,7 +873,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": -4.1,
+   "since": -4.2,
    "cmte": "None",
    "comp": [
     null,
@@ -881,9 +881,9 @@
     35,
     null,
     33,
-    67
+    66
    ],
-   "note": "<p>Lucy McBath reported having bought ACN on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -4.1% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-07-30 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having bought ACN on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -4.2% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-07-30 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -914,7 +914,7 @@
    "traded": "2026-11-17",
    "filed": "2026-12-03",
    "lag": 16,
-   "since": 5.7,
+   "since": 5.8,
    "cmte": "None",
    "comp": [
     null,
@@ -924,7 +924,7 @@
     33,
     54
    ],
-   "note": "<p>Harriet M. Hageman reported having sold MRVL on 2026-11-17. The filing is dated 2026-12-03, 16 days later. Held by a spouse. The stock has moved +5.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Harriet M. Hageman reported having sold MRVL on 2026-11-17. The filing is dated 2026-12-03, 16 days later. Held by a spouse. The stock has moved +5.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -996,7 +996,7 @@
    "traded": "2026-11-17",
    "filed": "2026-12-15",
    "lag": 28,
-   "since": 5.0,
+   "since": 5.1,
    "cmte": "None",
    "comp": [
     null,
@@ -1004,9 +1004,9 @@
     35,
     null,
     33,
-    60
+    59
    ],
-   "note": "<p>William R. Timmons IV reported having sold SPCX on 2026-11-17. The filing is dated 2026-12-15, 28 days later.  The stock has moved +5.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Timmons IV reported having sold SPCX on 2026-11-17. The filing is dated 2026-12-15, 28 days later.  The stock has moved +5.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1078,7 +1078,7 @@
    "traded": "2026-11-24",
    "filed": "2026-12-03",
    "lag": 9,
-   "since": 0.1,
+   "since": 0.0,
    "cmte": "None",
    "comp": [
     null,
@@ -1086,9 +1086,9 @@
     35,
     null,
     0,
-    99
+    100
    ],
-   "note": "<p>Harriet M. Hageman reported having sold part of a position in UNP on 2026-11-24. The filing is dated 2026-12-03, 9 days later. Held by a spouse. The stock has moved +0.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Harriet M. Hageman reported having sold part of a position in UNP on 2026-11-24. The filing is dated 2026-12-03, 9 days later. Held by a spouse. The stock has moved +0.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1127,7 +1127,7 @@
     35,
     null,
     0,
-    90
+    91
    ],
    "note": "<p>William R. Keating reported having sold KLAC on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -1.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
@@ -1168,7 +1168,7 @@
     35,
     null,
     33,
-    50
+    51
    ],
    "note": "<p>William R. Keating reported having sold MRK on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -6.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
@@ -1414,7 +1414,7 @@
     35,
     null,
     0,
-    89
+    90
    ],
    "note": "<p>William R. Keating reported having sold AMH on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +1.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
@@ -1447,7 +1447,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 2.2,
+   "since": 2.1,
    "cmte": "None",
    "comp": [
     null,
@@ -1455,9 +1455,9 @@
     35,
     null,
     0,
-    82
+    83
    ],
-   "note": "<p>William R. Keating reported having sold CSGP on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +2.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold CSGP on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +2.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1734,7 +1734,7 @@
    "traded": "2026-11-16",
    "filed": "2026-12-22",
    "lag": 36,
-   "since": 8.3,
+   "since": 8.5,
    "cmte": "None",
    "comp": [
     null,
@@ -1742,9 +1742,9 @@
     35,
     null,
     33,
-    33
+    32
    ],
-   "note": "<p>Lucy McBath reported having sold part of a position in SPCX on 2026-11-16. The filing is dated 2026-12-22, 36 days later. Held by a spouse. The stock has moved +8.3% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-16 $1k\u2013$15k; 2026-11-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having sold part of a position in SPCX on 2026-11-16. The filing is dated 2026-12-22, 36 days later. Held by a spouse. The stock has moved +8.5% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-16 $1k\u2013$15k; 2026-11-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1775,7 +1775,7 @@
    "traded": "2026-11-10",
    "filed": "2026-12-17",
    "lag": 37,
-   "since": 20.5,
+   "since": 20.3,
    "cmte": "Direct",
    "comp": [
     32,
@@ -1785,7 +1785,7 @@
     0,
     0
    ],
-   "note": "<p>Thomas H. Kean, Jr. reported having bought TLN on 2026-11-10. The filing is dated 2026-12-17, 37 days later.  The stock has moved +20.5% since the trade date.</p><p><b>Committee link.</b> Currently sits on Energy &amp; Commerce, which this screen maps to Utilities.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Thomas H. Kean, Jr. reported having bought TLN on 2026-11-10. The filing is dated 2026-12-17, 37 days later.  The stock has moved +20.3% since the trade date.</p><p><b>Committee link.</b> Currently sits on Energy &amp; Commerce, which this screen maps to Utilities.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1816,7 +1816,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -3.5,
+   "since": -3.6,
    "cmte": "None",
    "comp": [
     null,
@@ -1824,9 +1824,9 @@
     35,
     null,
     0,
-    72
+    71
    ],
-   "note": "<p>William R. Keating reported having sold LOW on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -3.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold LOW on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -3.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1898,7 +1898,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 3.9,
+   "since": 4.0,
    "cmte": "None",
    "comp": [
     null,
@@ -1906,9 +1906,9 @@
     35,
     null,
     0,
-    69
+    68
    ],
-   "note": "<p>William R. Keating reported having sold MCK on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +3.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold MCK on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1980,7 +1980,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 3.2,
+   "since": 3.1,
    "cmte": "None",
    "comp": [
     null,
@@ -1990,7 +1990,7 @@
     0,
     75
    ],
-   "note": "<p>William R. Keating reported having sold TJX on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +3.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold TJX on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +3.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2062,7 +2062,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": 4.3,
+   "since": 4.2,
    "cmte": "None",
    "comp": [
     null,
@@ -2072,7 +2072,7 @@
     0,
     66
    ],
-   "note": "<p>Lucy McBath reported having sold ALNY on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +4.3% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-08-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having sold ALNY on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +4.2% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-08-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2308,7 +2308,7 @@
    "traded": "2026-12-11",
    "filed": "2026-12-18",
    "lag": 7,
-   "since": 6.2,
+   "since": 6.3,
    "cmte": "None",
    "comp": [
     28,
@@ -2318,7 +2318,7 @@
     33,
     50
    ],
-   "note": "<p>Dan Newhouse reported having bought NVDA on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +6.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dan Newhouse reported having bought NVDA on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +6.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2472,7 +2472,7 @@
    "traded": "2026-11-20",
    "filed": "2026-12-15",
    "lag": 25,
-   "since": 45.7,
+   "since": 45.8,
    "cmte": "Direct",
    "comp": [
     24,
@@ -2482,7 +2482,7 @@
     0,
     0
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought BE on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +45.7% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought BE on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +45.8% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2513,7 +2513,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 4.9,
+   "since": 4.8,
    "cmte": "None",
    "comp": [
     null,
@@ -2521,9 +2521,9 @@
     35,
     null,
     0,
-    61
+    62
    ],
-   "note": "<p>William R. Keating reported having sold ICE on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold ICE on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2554,7 +2554,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -5.6,
+   "since": -5.7,
    "cmte": "None",
    "comp": [
     null,
@@ -2564,7 +2564,7 @@
     0,
     55
    ],
-   "note": "<p>William R. Keating reported having sold ISRG on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -5.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold ISRG on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -5.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2636,7 +2636,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -5.3,
+   "since": -5.4,
    "cmte": "None",
    "comp": [
     null,
@@ -2646,7 +2646,7 @@
     0,
     57
    ],
-   "note": "<p>William R. Keating reported having sold MCO on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -5.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold MCO on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -5.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2677,7 +2677,7 @@
    "traded": "2026-11-20",
    "filed": "2026-12-15",
    "lag": 25,
-   "since": 17.9,
+   "since": 18.0,
    "cmte": "Direct",
    "comp": [
     24,
@@ -2687,7 +2687,7 @@
     0,
     0
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in PWR on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +17.9% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in PWR on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +18.0% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -3251,7 +3251,7 @@
    "traded": "2026-12-11",
    "filed": "2026-12-18",
    "lag": 7,
-   "since": 2.6,
+   "since": 2.7,
    "cmte": "None",
    "comp": [
     28,
@@ -3261,7 +3261,7 @@
     0,
     79
    ],
-   "note": "<p>Dan Newhouse reported having bought QCOM on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +2.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dan Newhouse reported having bought QCOM on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +2.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -3423,7 +3423,7 @@
     35,
     null,
     0,
-    47
+    46
    ],
    "note": "<p>Harriet M. Hageman reported having sold CVS on 2026-11-09. The filing is dated 2026-12-03, 24 days later. Held by a spouse. The stock has moved -6.7% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-09 $1k\u2013$15k; 2026-11-09 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
@@ -3456,7 +3456,7 @@
    "traded": "2026-11-20",
    "filed": "2026-12-15",
    "lag": 25,
-   "since": 7.9,
+   "since": 8.0,
    "cmte": "None",
    "comp": [
     24,
@@ -3464,9 +3464,9 @@
     35,
     null,
     67,
-    37
+    36
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in NVDA on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +7.9% since the trade date.</p><p><b>3 trades in this filing.</b> The latest is scored. 2026-11-20 $15k\u2013$50k; 2026-11-20 $1k\u2013$15k; 2026-11-13 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in NVDA on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +8.0% since the trade date.</p><p><b>3 trades in this filing.</b> The latest is scored. 2026-11-20 $15k\u2013$50k; 2026-11-20 $1k\u2013$15k; 2026-11-13 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -3579,7 +3579,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": -6.1,
+   "since": -6.0,
    "cmte": "None",
    "comp": [
     null,
@@ -3587,9 +3587,9 @@
     35,
     null,
     0,
-    51
+    52
    ],
-   "note": "<p>Lucy McBath reported having sold part of a position in VYLR on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -6.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having sold part of a position in VYLR on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -6.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -3620,7 +3620,7 @@
    "traded": "2026-11-20",
    "filed": "2026-12-21",
    "lag": 31,
-   "since": -4.2,
+   "since": -4.3,
    "cmte": "None",
    "comp": [
     28,
@@ -3630,7 +3630,7 @@
     33,
     66
    ],
-   "note": "<p>Jared Moskowitz reported having sold AMAT on 2026-11-20. The filing is dated 2026-12-21, 31 days later. Held by a dependent child. The stock has moved -4.2% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-20 $1k\u2013$15k; 2026-11-06 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Jared Moskowitz reported having sold AMAT on 2026-11-20. The filing is dated 2026-12-21, 31 days later. Held by a dependent child. The stock has moved -4.3% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-20 $1k\u2013$15k; 2026-11-06 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -3785,7 +3785,7 @@
    "traded": "2026-12-11",
    "filed": "2026-12-18",
    "lag": 7,
-   "since": -3.4,
+   "since": -3.6,
    "cmte": "None",
    "comp": [
     28,
@@ -3793,9 +3793,9 @@
     35,
     null,
     0,
-    72
+    71
    ],
-   "note": "<p>Dan Newhouse reported having sold part of a position in ACN on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved -3.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dan Newhouse reported having sold part of a position in ACN on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved -3.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -3990,7 +3990,7 @@
    "traded": "2026-11-20",
    "filed": "2026-12-15",
    "lag": 25,
-   "since": 4.3,
+   "since": 4.2,
    "cmte": "None",
    "comp": [
     24,
@@ -3998,9 +3998,9 @@
     35,
     null,
     33,
-    66
+    67
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought ACN on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +4.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought ACN on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +4.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -4031,7 +4031,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -8.0,
+   "since": -7.9,
    "cmte": "None",
    "comp": [
     null,
@@ -4041,7 +4041,7 @@
     0,
     36
    ],
-   "note": "<p>William R. Keating reported having sold JPM on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -8.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold JPM on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -7.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -4288,8 +4288,8 @@
   "unread_rows": 0,
   "recent_trades": 3318,
   "too_late": 2617,
-  "unpriced_rows": 11,
-  "matched": 488,
+  "unpriced_rows": 10,
+  "matched": 489,
   "shown": 100,
   "finished": 9612,
   "finished_priced": 9322,
@@ -4303,5 +4303,5 @@
   "impossible_dates": 6,
   "exchanges": 79
  },
- "generated_at": "2026-12-30T19:25:20.390850+00:00"
+ "generated_at": "2026-12-30T19:27:34.226419+00:00"
 }
