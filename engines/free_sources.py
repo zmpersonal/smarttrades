@@ -1976,32 +1976,9 @@ def load_sth_mvrv() -> float:
 
 # -------------------------------------------------------- politicians
 
-def load_ptrs() -> list:
-    """
-    DEAD SOURCE as of September 2026.
-
-    Both House and Senate Stock Watcher S3 buckets return 403 at the bucket
-    root and both domains now fail DNS. They were volunteer-maintained and have
-    been shut down. There is no drop-in free replacement.
-
-    What remains, in descending order of effort:
-
-      1. House Clerk annual ZIP -> XML index. Free, works, and gives member +
-         filing date + DocID. The TRANSACTIONS (ticker, amount, side) are only
-         in the per-filing PDFs, so this alone cannot feed the engine.
-      2. Parse those PDFs with pdfplumber. Recent filings are mostly native
-         text; older ones are scans needing OCR. This is the two-weekend job
-         the Stock Watcher dependency was avoiding.
-      3. Paid: Quiver (~$10-75/mo) or Unusual Whales (~$48/mo).
-
-    Until one of those is done, this raises rather than returning [] — an empty
-    list would let the politicians engine report "no trades" when the truth is
-    "no data source".
-    """
-    raise NotImplementedError(
-        "Stock Watcher is dead (403 + NXDOMAIN, Sept 2026). Parse House Clerk "
-        "PDFs via capitol_flow.fetch_house_ptrs, or buy Quiver. See docstring.")
-
+# House filings are read from the Clerk by engines/house_ptr.py and joined up by
+# engines/capitol_board.py. Stock Watcher, the pre-parsed source this file used
+# to call, died in September 2026 (403 at both buckets, NXDOMAIN on both sites).
 
 def _load_ptrs_stockwatcher_ARCHIVED() -> list:
     """Kept for reference if the buckets ever return."""

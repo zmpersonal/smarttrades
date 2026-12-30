@@ -928,8 +928,8 @@ politicians:{
   name:"Capitol Flow", sub:"Congressional disclosures",
   c:"var(--pol)", hex:"#E06C9F",
   title:"Capitol Flow",
-  thesis:"New disclosures from the members of Congress whose past trades have actually beaten the market — ranked by how much of the move is still available to you.",
-  method:"<b>How this works.</b> The STOCK Act gives members 45 days to report a trade, so a filing you see today describes something that happened weeks ago. This tab therefore sorts by <b>filing time, not trade date</b>, and ranks members by <b>replicable alpha</b> — the return you would have earned entering on the disclosure date — rather than the alpha they earned entering on the trade date. Those two numbers differ enormously, and only the first one is available to you. Every row shows the filing lag and how much the stock has already moved since the trade, so a stale signal looks stale.<br><br><b>Coming change:</b> H.R. 7008 passed the House on 22 July 2026 and is with the Senate. If enacted, it bans purchases outright and requires 7 days of <i>advance</i> public notice before a member sells, published by the Clerk of the House. That would invert this tab — sell notices arriving a week early instead of six weeks late. The ingestion layer has a slot for that feed.",
+  thesis:"New stock trades disclosed by House members — ranked by the member's past record, how fresh the filing is, and how much of the move is still available to you.",
+  method:"<b>House only.</b> Trades come from the filings the House Clerk publishes. Senate trades are not included, and filings made on paper are counted but cannot be read.<br><br><b>How this works.</b> The STOCK Act gives members 45 days to report a trade, so a filing you see today describes something that happened weeks ago. This tab therefore scores by <b>filing time, not trade date</b>, and ranks members by <b>replicable alpha</b> — the return you would have earned entering on the disclosure date — rather than the alpha they earned entering on the trade date. Those two numbers differ enormously, and only the first one is available to you. Every row shows the filing lag and how much the stock has already moved since the trade, so a stale signal looks stale.<br><br><b>Coming change:</b> H.R. 7008 passed the House on 22 July 2026 and is with the Senate. If enacted, it bans purchases outright and requires 7 days of <i>advance</i> public notice before a member sells, published by the Clerk of the House. That would invert this tab — sell notices arriving a week early instead of six weeks late. The ingestion layer has a slot for that feed.",
   cols:[
     {k:"score",  h:"Follow",     t:"meter"},
     {k:"ticker", h:"Trade",      t:"tk"},
@@ -1302,7 +1302,7 @@ function buildTape(){
       : `top of ${e.rows.length} · ${D.state==="stale"?`<span style="color:var(--rc)">${ago(D.fileAt)}</span>`:ago(D.fileAt)}`;
     return `<div class="tp" style="--c:${e.hex}">
       <div class="lbl">${e.name}</div>
-      <div class="tk">${top.ticker}<span class="sc">${top.score}</span>${mark}</div>
+      <div class="tk">${top.ticker}${top.action==="Sell"?" sold":""}<span class="sc">${top.score}</span>${mark}</div>
       <div class="why">${w}</div></div>`;
   }).join("");
 }
@@ -1496,7 +1496,9 @@ function renderOverview(){
     const e=ENGINES[k];
     if(!showsRows(e)||e.custom) continue;
     const sorted=[...(e.rows||[])].sort((a,b)=>b.score-a.score);
-    sorted.forEach((r,i)=>{(multi[r.ticker]=multi[r.ticker]||[]).push(
+    sorted.forEach((r,i)=>{
+      if(r.action==="Sell"||(multi[r.ticker]||[]).some(x=>x.k===k)) return;
+      (multi[r.ticker]=multi[r.ticker]||[]).push(
       {k,name:e.name,hex:e.hex,rank:i+1,of:sorted.length,score:r.score,row:r});});
   }
   const agree=Object.entries(multi).filter(([,v])=>v.length>1)
@@ -1542,7 +1544,7 @@ function renderOverview(){
           <span class="st st-${{live:"live",empty:"live",sample:"sample",nodata:"failed",stale:"stale"}[st.kind]||"none"}">${st.label}</span></div>
         <div class="ovs">${esc(e.sub)}</div>
         ${st.kind==="live"&&e.custom?signalReading(k,e):""}
-        ${st.kind==="live"&&t?`<div class="ovp"><span class="pl">Top pick</span>
+        ${st.kind==="live"&&t?`<div class="ovp"><span class="pl">${t.action?`Top filing: ${esc(t.action)}`:"Top pick"}</span>
             <span class="pt" style="color:${e.hex}">${esc(t.ticker)}</span>
             <span class="ps">${t.score}</span></div>
           <div class="ovm">${rows.length} ${rows.length===1?"match":"matches"}${
@@ -1779,6 +1781,12 @@ function renderTab(){
        ${e.funnel.business_gated} on business gates,
        ${e.funnel.near_miss} scored below the cut \u2014 leaving
        ${e.funnel.passed}. A row count means nothing without it.</p>`:""}
+     ${e.funnel&&e.data.state!=="sample"&&e.funnel.paper!==undefined?(F=>`<p class="thesis" style="color:var(--dim);font-size:12.5px;margin-top:5px">
+       <b style="color:var(--mut)">What is missing.</b> ${F.paper} of ${F.filings} House filings in the last two years were
+       made on paper and cannot be read, ${F.paper_recent} of them in the last ${F.recent_days} days${F.paper_members.length?`. Most often: ${F.paper_members.map(m=>`${m[0]} (${m[1]})`).join(", ")}`:""}.
+       ${F.failed?`${F.failed} more could not be downloaded. `:""}${F.unread_rows?`${F.unread_rows} trades were unreadable. `:""}
+       The table covers stock trades filed in the last ${F.recent_days} days, ${F.shown<F.matched?`best ${F.shown} of ${F.matched}`:`${F.matched} in all`}.
+       ${F.too_late?`${F.too_late} trades reported more than ${F.max_lag} days late are not listed. `:""}Options, bonds and private funds are left out.</p>`)(e.funnel):""}
      ${e.method?`<div class="method">${e.method}</div>`:""}</div>`;
 
   document.getElementById("ctrls").innerHTML=
@@ -1843,8 +1851,8 @@ function renderTab(){
           <span class="rk num">${r[0]}</span>
           <span class="mn">${r[1]}</span>
           <span class="cm">${r[2]}</span>
-          <span class="num pos" style="color:${e.hex}">${r[3]}</span>
-          <span class="num pos">${r[4]}</span>
+          <span class="num ${String(r[3])[0]==="-"?"negv":"pos"}"${String(r[3])[0]==="-"?"":` style="color:${e.hex}"`}>${r[3]}</span>
+          <span class="num ${String(r[4])[0]==="-"?"negv":"pos"}">${r[4]}</span>
           <span class="num">${r[5]}</span>
           <span class="num">${r[6]}</span>
           <span class="num">${r[7]}</span></div>`).join("")}
@@ -1915,11 +1923,11 @@ function renderTab(){
         return `<td class="num" style="color:var(--dim)" title="unavailable">&mdash;</td>`;
       return `<td class="num ${colorFor(c.t,v)}">${fmt[c.t](v)}</td>`;
     }).join("");
-    const isOpen=openRow===r.ticker;
+    const isOpen=openRow===(r.id||r.ticker);
     const starred=wlHas(r.ticker);
     const star=`<td class="stc"><button class="star ${starred?"on":""}" data-star="${r.ticker}"
       aria-pressed="${starred}" title="${starred?"Remove from":"Add to"} watchlist">${starred?"&#9733;":"&#9734;"}</button></td>`;
-    let out=`<tr data-t="${r.ticker}" class="${isOpen?"open":""} ${isSample?"samplerow":""}">${star}${cells}</tr>`;
+    let out=`<tr data-t="${r.id||r.ticker}" class="${isOpen?"open":""} ${isSample?"samplerow":""}">${star}${cells}</tr>`;
     if(isOpen) out+=detail(r,e);
     return out;
   }).join("");
@@ -3215,7 +3223,7 @@ async function loadEngine(k,s){
     if(file.funnel) e.funnel=file.funnel;
     if(file.stats) e.stats=file.stats;
     if(file.changes) e.changes=file.changes;
-    if(file.leaderboard) e.leaderboard={...(e.leaderboardShape||{}),rows:file.leaderboard};
+    if(file.leaderboard&&file.leaderboard.length) e.leaderboard={...(e.leaderboardShape||{}),rows:file.leaderboard,note:file.leaderboard_note||""};
   }
   const ageH=(Date.now()-new Date(D.fileAt))/36e5;
   D.state = ageH>(CADENCE_H[k]||36) ? "stale" : "live";

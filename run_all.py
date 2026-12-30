@@ -351,16 +351,11 @@ def run_screener(which: str) -> dict:
 
 
 def run_politicians() -> dict:
-    from engines import capitol_flow as cf
+    from engines import capitol_board
 
-    trades = load_ptrs()
-    prices = load_tape_wide()
-    board = cf.score_member_alpha(trades, prices)
-    return {
-        "engine": "politicians",
-        "leaderboard": board.reset_index().to_dict("records"),
-        "rows": [],  # populate from recent filings via cf.score_disclosure
-    }
+    # Parsed filings, finished-trade prices and SIC codes persist in data/ptr,
+    # so a nightly run fetches only what is new.
+    return capitol_board.run(DATA / "ptr")
 
 
 def run_recession() -> dict:
@@ -553,7 +548,6 @@ from engines import free_sources as free
 load_fred = free.load_fred
 load_ohlcv = free.load_ohlcv
 load_tape = free.load_tape
-load_ptrs = free.load_ptrs
 load_news = free.load_news
 load_btc_daily = free.load_btc_daily
 load_btc_weekly = free.load_btc_weekly
@@ -606,13 +600,6 @@ def load_fundamentals():
 def _build_universe(tickers: tuple[str, ...]) -> tuple:
     from engines import fundamentals_builder as fbuild
     return tuple(fbuild.load_fundamentals(list(tickers), with_prices=True))
-
-
-def load_tape_wide():
-    """Wide price frame for politician alpha scoring, plus SPY as benchmark."""
-    syms = sorted({t.ticker for t in load_ptrs()} | {"SPY"})
-    data = free.load_ohlcv(syms)
-    return pd.DataFrame({k: v["close"] for k, v in data.items()})
 
 
 def load_fair_values(symbols: list[str]) -> dict:

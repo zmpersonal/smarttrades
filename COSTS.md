@@ -12,7 +12,7 @@ Every engine runs on free data. This documents how, and what you give up.
 | EOD OHLCV | Stooq CSV | No | Full history, `.us` suffix for US tickers |
 | BTC candles | Binance klines | No | Better than CoinGecko free |
 | BTC on-chain | Coin Metrics Community | No | Market cap + MVRV; realized cap derived |
-| Congressional PTRs | House / Senate Stock Watcher | No | Pre-parsed JSON |
+| Congressional PTRs | House Clerk PDFs | No | House only; paper filings cannot be read |
 | News | Yahoo Finance RSS | No | Headlines + links |
 | Insider trades | SEC EDGAR Form 4 | No | Same User-Agent rule |
 

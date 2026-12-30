@@ -392,12 +392,6 @@ def test_finra_trailer_row_is_dropped():
     assert pd.to_numeric(df["TotalVolume"]).sum() == 4300
 
 
-def test_load_ptrs_raises_rather_than_returning_empty():
-    """Stock Watcher is dead; silence would read as 'no congressional trades'."""
-    with pytest.raises(NotImplementedError):
-        fs.load_ptrs()
-
-
 def test_load_ohlcv_raises_when_every_symbol_fails(monkeypatch):
     monkeypatch.setattr(fs, "equity_ohlcv",
                         lambda s: (_ for _ in ()).throw(RuntimeError("blocked")))

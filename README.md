@@ -116,13 +116,13 @@ python run_all.py --digest --dry-run          # force a digest preview
 ## Data sources
 
 **Everything runs on free data.** `run_all.py` defaults to `engines/free_sources.py`:
-FINRA, FRED, SEC EDGAR, Stooq, Binance, Coin Metrics Community, Stock Watcher
+FINRA, FRED, SEC EDGAR, Stooq, Binance, Coin Metrics Community, the House Clerk
 and Yahoo RSS — none of which need a paid key, and most of which need no key at
 all. See [COSTS.md](COSTS.md) for what you give up (short answer: STH-MVRV, the
 Conference Board LEI, and about two weekends of wiring).
 
 **Free** — FINRA daily off-exchange short volume (same day, 6pm ET), FINRA ATS
-transparency (weekly, 2-4 week lag), House and Senate PTR portals, SEC EDGAR.
+transparency (weekly, 2-4 week lag), House Clerk trade filings, SEC EDGAR.
 
 **Paid, and you need at least one** — fundamentals with 5-10y history are the
 hard requirement, since the screens rank against each company's *own* multiple

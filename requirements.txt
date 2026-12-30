@@ -7,5 +7,5 @@ requests>=2.32
 # with "no tape data for any symbol".
 yfinance>=0.2.40
 
-# Optional, not yet wired:
-# pdfplumber>=0.11        # House PTR parsing
+# House trade filings are PDFs; Capitol Flow reads them.
+pdfplumber>=0.11

@@ -1834,7 +1834,8 @@ historical build is sound.
 | FINRA | endpoint works, 12,326 symbols same-day |
 | Binance | **HTTP 451 from US IPs, including GitHub runners.** Replaced by Coinbase + Coin Metrics |
 | Stooq | **behind a JS proof-of-work challenge.** Replaced by Polygon grouped-daily / yfinance |
-| Stock Watcher | **dead — 403 + NXDOMAIN.** No free replacement; politicians engine is blocked |
+| Stock Watcher | **dead — 403 + NXDOMAIN.** Replaced for the House by the Clerk's own PDFs (next row). Senate has no loader |
+| House Clerk PTRs | **works, 30 Dec 2026.** `engines/house_ptr.py`: yearly ZIP index plus one PDF per filing. 1,504 filings for 2024-2026 gave 17,795 trades; 196 were paper scans with no text layer, counted and not read |
 | Yahoo Finance RSS | **alive, and refuses this egress.** Verified 3 Oct 2026: a fetch from other infrastructure returns HTTP 200 with current items; this machine gets 429 on every symbol, with the requests default UA, a browser UA and none at all. So it is an IP block, not a retired endpoint and not a header problem — the same class as Binance's 451 from GitHub runners. Whether a runner can reach it is answerable only FROM the runner, so `run_details` records `news_source: {reachable, refused}` per run and the page reports which |
 
 Do not bypass Stooq's bot challenge. It is an explicit anti-bot control.
@@ -1843,9 +1844,19 @@ Do not bypass Stooq's bot challenge. It is an explicit anti-bot control.
 returns OHLCV for every US ticker on a date. Free tier is 5 calls/min, no card.
 One call per trading day, not one per symbol.
 
-**`load_ptrs` raises rather than returning `[]`.** Stock Watcher's death would
-otherwise read as "no congressional trades" instead of "no data source". Any
-loader that can fail totally must raise; per-item failure may warn and continue.
+**The House loader raises rather than returning `[]`.** A dead index or a
+total PDF failure would otherwise read as "no congressional trades" instead of
+"no data source". Any loader that can fail totally must raise; per-item failure
+may warn and continue.
+
+**Capitol Flow: only finished trades reach `score_member_alpha`.** It reads the
+price 90 days after entry with `asof`, which for a younger trade silently
+returns today's price. One member filed ~3,000 trades in a single day in
+December 2026; unfiltered, a one-week move would have been published against a
+named person as a 90-day record. `capitol_board.finished` is that gate.
+Position size is not in a PTR and scores a neutral 50, shown as n/a.
+`data/ptr/` holds parsed filings and finished-trade prices; both are append-mostly
+and safe to delete (the next run rebuilds them, slowly).
 
 **XBRL ticker maps point at the current registrant**, which after a
 restructuring can be a shell with no history — XOM maps to CIK 2115436 with

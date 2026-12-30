@@ -302,7 +302,9 @@ def digest_blocks(engines: dict, deltas: dict) -> dict:
         for i, r in enumerate(rows, 1):
             tag = " :new:" if r.get("symbol", r.get("ticker")) in deltas.get(key, {}).get("new", []) else ""
             sym = r.get("symbol") or r.get("ticker", "?")
-            lines.append(f"`{i:>2}` *{sym}*  {r.get('score', '')}{tag}")
+            # A disclosed sale ranks beside the buys; unlabelled it reads as a pick.
+            side = f" ({r['action'].lower()})" if r.get("action") else ""
+            lines.append(f"`{i:>2}` *{sym}*{side}  {r.get('score', '')}{tag}")
         text = "\n".join(lines)[:2900]
 
         gone = deltas.get(key, {}).get("dropped", [])
