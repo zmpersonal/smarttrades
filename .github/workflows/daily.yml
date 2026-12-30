@@ -28,6 +28,10 @@ on:
         required: false
         type: choice
         options: ["", darkpool, dividend, recovery, value, politicians, bitcoin]
+      force:
+        description: "Refresh every board now, including the weekly ones"
+        type: boolean
+        default: false
       digest:
         description: "Force the digest regardless of week parity"
         type: boolean
@@ -88,6 +92,7 @@ jobs:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: |
           python run_all.py ${{ steps.scope.outputs.args }} --notify \
+            ${{ inputs.force && '--force' || '' }} \
             ${{ inputs.digest && '--digest' || '' }} \
             ${{ inputs.dry_run && '--dry-run' || '' }}
 
