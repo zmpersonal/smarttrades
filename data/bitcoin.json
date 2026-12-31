@@ -8,7 +8,7 @@
   "daily_as_of": "2026-12-30"
  },
  "mvrv": {
-  "value": null,
+  "value": 1.0113413241473221,
   "kind": "aggregate MVRV (Coin Metrics)",
   "not": "STH-MVRV"
  },
@@ -4867,5 +4867,5 @@
    50.0
   ]
  },
- "generated_at": "2026-12-31T04:03:11.105979+00:00"
+ "generated_at": "2026-12-31T07:07:46.417716+00:00"
 }
