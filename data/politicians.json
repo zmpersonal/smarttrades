@@ -3,26 +3,26 @@
  "chamber": "House",
  "rows": [
   {
-   "ticker": "ANT",
-   "id": "20036884:ANT:Buy",
-   "name": "Rep. John James (R-MI)",
-   "score": 46,
+   "ticker": "MPC",
+   "id": "20038113:MPC:Buy",
+   "name": "Rep. David J. Taylor (R-OH)",
+   "score": 47,
    "action": "Buy",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-19",
-   "filed": "2026-12-18",
-   "lag": 29,
-   "since": 56.4,
-   "cmte": "Direct",
+   "traded": "2026-12-21",
+   "filed": "2026-12-28",
+   "lag": 7,
+   "since": 3.8,
+   "cmte": "None",
    "comp": [
     null,
-    0,
-    100,
-    null,
     67,
-    0
+    35,
+    null,
+    0,
+    70
    ],
-   "note": "<p>John James reported having bought ANT on 2026-11-19. The filing is dated 2026-12-18, 29 days later. Held by a spouse. The stock has moved +56.4% since the trade date.</p><p><b>Committee link.</b> Currently sits on Energy &amp; Commerce, which this screen maps to Technology.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>David J. Taylor reported having bought MPC on 2026-12-21. The filing is dated 2026-12-28, 7 days later.  The stock has moved +3.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -31,15 +31,97 @@
     ],
     [
      "Filing lag",
-     "29 days"
+     "7 days"
     ],
     [
      "Members same way",
-     "3 within 14d"
+     "1 within 14d"
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "ETN",
+   "id": "20038026:ETN:Sell",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 46,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-01",
+   "filed": "2026-12-15",
+   "lag": 14,
+   "since": -5.8,
+   "cmte": "Direct",
+   "comp": [
+    null,
+    0,
+    100,
+    null,
+    33,
+    54
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in ETN on 2026-12-01. The filing is dated 2026-12-15, 14 days later.  The stock has moved -5.8% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "14 days"
+    ],
+    [
+     "Members same way",
+     "2 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "AZTA",
+   "id": "20038026:AZTA:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 44,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-01",
+   "filed": "2026-12-15",
+   "lag": 14,
+   "since": 3.1,
+   "cmte": "Direct",
+   "comp": [
+    null,
+    0,
+    100,
+    null,
+    0,
+    75
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought AZTA on 2026-12-01. The filing is dated 2026-12-15, 14 days later.  The stock has moved +3.1% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "14 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -53,7 +135,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -3.5,
+   "since": -3.4,
    "cmte": "Direct",
    "comp": [
     null,
@@ -61,9 +143,9 @@
     100,
     null,
     0,
-    72
+    73
    ],
-   "note": "<p>William R. Keating reported having sold J on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -3.5% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold J on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -3.4% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -81,88 +163,6 @@
     [
      "Filing",
      "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "ALB",
-   "id": "20038037:ALB:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 42,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 1.9,
-   "cmte": "Direct",
-   "comp": [
-    28,
-    13,
-    100,
-    null,
-    0,
-    85
-   ],
-   "note": "<p>Dan Newhouse reported having bought ALB on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +1.9% since the trade date.</p><p><b>Committee link.</b> Currently sits on Agriculture, which this screen maps to Materials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "MPC",
-   "id": "20038113:MPC:Buy",
-   "name": "Rep. David J. Taylor (R-OH)",
-   "score": 41,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-21",
-   "filed": "2026-12-28",
-   "lag": 7,
-   "since": 3.4,
-   "cmte": "None",
-   "comp": [
-    23,
-    73,
-    35,
-    null,
-    0,
-    73
-   ],
-   "note": "<p>David J. Taylor reported having bought MPC on 2026-12-21. The filing is dated 2026-12-28, 7 days later.  The stock has moved +3.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+0.7%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -208,26 +208,26 @@
    ]
   },
   {
-   "ticker": "AMZN",
-   "id": "20035340:AMZN:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
+   "ticker": "NVDA",
+   "id": "20038106:NVDA:Sell",
+   "name": "Rep. Dwight Evans (D-PA)",
    "score": 40,
    "action": "Sell",
-   "size": "$15k\u2013$50k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": 4.3,
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-23",
+   "lag": 12,
+   "since": 7.2,
    "cmte": "None",
    "comp": [
     null,
-    0,
+    27,
     35,
     null,
-    67,
-    66
+    33,
+    43
    ],
-   "note": "<p>William R. Keating reported having sold AMZN on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dwight Evans reported having sold NVDA on 2026-12-11. The filing is dated 2026-12-23, 12 days later.  The stock has moved +7.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -236,48 +236,7 @@
     ],
     [
      "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "3 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "ETN",
-   "id": "20038026:ETN:Sell",
-   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
-   "score": 39,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-01",
-   "filed": "2026-12-15",
-   "lag": 14,
-   "since": -6.6,
-   "cmte": "Direct",
-   "comp": [
-    24,
-    0,
-    100,
-    null,
-    33,
-    47
-   ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in ETN on 2026-12-01. The filing is dated 2026-12-15, 14 days later.  The stock has moved -6.6% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.0%"
-    ],
-    [
-     "Filing lag",
-     "14 days"
+     "12 days"
     ],
     [
      "Members same way",
@@ -285,21 +244,21 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "MSFT",
-   "id": "20037974:MSFT:Buy",
-   "name": "Rep. John J. McGuire III (R-VA)",
+   "ticker": "AMZN",
+   "id": "20035340:AMZN:Sell",
+   "name": "Rep. William R. Keating (D-MA)",
    "score": 39,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-20",
-   "filed": "2026-12-08",
-   "lag": 18,
-   "since": -5.4,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-11-06",
+   "filed": "2026-12-01",
+   "lag": 25,
+   "since": 4.8,
    "cmte": "None",
    "comp": [
     null,
@@ -307,50 +266,9 @@
     35,
     null,
     67,
-    57
+    61
    ],
-   "note": "<p>John J. McGuire III reported having bought MSFT on 2026-11-20. The filing is dated 2026-12-08, 18 days later. Held by a spouse. The stock has moved -5.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "18 days"
-    ],
-    [
-     "Members same way",
-     "3 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "NOC",
-   "id": "20035340:NOC:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
-   "score": 39,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": 11.3,
-   "cmte": "Direct",
-   "comp": [
-    null,
-    0,
-    100,
-    null,
-    0,
-    10
-   ],
-   "note": "<p>William R. Keating reported having sold NOC on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +11.3% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Aerospace &amp; Defense.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold AMZN on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -363,7 +281,7 @@
     ],
     [
      "Members same way",
-     "1 within 14d"
+     "3 within 14d"
     ],
     [
      "Filing",
@@ -381,7 +299,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 5.2,
+   "since": 5.1,
    "cmte": "None",
    "comp": [
     null,
@@ -391,7 +309,7 @@
     67,
     59
    ],
-   "note": "<p>William R. Keating reported having sold PG on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +5.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold PG on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +5.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -413,16 +331,57 @@
    ]
   },
   {
-   "ticker": "PEP",
-   "id": "20035340:PEP:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
+   "ticker": "ELF",
+   "id": "20037936:ELF:Buy",
+   "name": "Rep. Jonathan L. Jackson (D-IL)",
    "score": 38,
-   "action": "Sell",
+   "action": "Buy",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": -1.2,
+   "traded": "2026-11-30",
+   "filed": "2026-12-14",
+   "lag": 14,
+   "since": -16.8,
+   "cmte": "Direct",
+   "comp": [
+    null,
+    0,
+    100,
+    null,
+    0,
+    0
+   ],
+   "note": "<p>Jonathan L. Jackson reported having bought ELF on 2026-11-30. The filing is dated 2026-12-14, 14 days later. Held by a spouse. The stock has moved -16.8% since the trade date.</p><p><b>Committee link.</b> Currently sits on Agriculture, which this screen maps to Consumer Staples.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "14 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "PG",
+   "id": "20037960:PG:Buy",
+   "name": "Rep. Lloyd Doggett (D-TX)",
+   "score": 38,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-16",
+   "filed": "2026-12-04",
+   "lag": 18,
+   "since": 0.5,
    "cmte": "None",
    "comp": [
     null,
@@ -430,9 +389,50 @@
     35,
     null,
     33,
-    91
+    96
    ],
-   "note": "<p>William R. Keating reported having sold PEP on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -1.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lloyd Doggett reported having bought PG on 2026-11-16. The filing is dated 2026-12-04, 18 days later.  The stock has moved +0.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "18 days"
+    ],
+    [
+     "Members same way",
+     "2 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "GOOGL",
+   "id": "20035340:GOOGL:Sell",
+   "name": "Rep. William R. Keating (D-MA)",
+   "score": 38,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-11-06",
+   "filed": "2026-12-01",
+   "lag": 25,
+   "since": -1.0,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    33,
+    92
+   ],
+   "note": "<p>William R. Keating reported having sold GOOGL on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -1.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -454,6 +454,47 @@
    ]
   },
   {
+   "ticker": "PWR",
+   "id": "20038026:PWR:Sell",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 38,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
+   "lag": 25,
+   "since": 19.7,
+   "cmte": "Direct",
+   "comp": [
+    null,
+    0,
+    100,
+    null,
+    0,
+    0
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in PWR on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +19.7% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "25 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
    "ticker": "NVDA",
    "id": "20037974:NVDA:Sell",
    "name": "Rep. John J. McGuire III (R-VA)",
@@ -463,7 +504,7 @@
    "traded": "2026-11-12",
    "filed": "2026-12-08",
    "lag": 26,
-   "since": -18.4,
+   "since": -17.8,
    "cmte": "None",
    "comp": [
     null,
@@ -473,7 +514,7 @@
     100,
     0
    ],
-   "note": "<p>John J. McGuire III reported having sold part of a position in NVDA on 2026-11-12. The filing is dated 2026-12-08, 26 days later. Held by a spouse. The stock has moved -18.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>John J. McGuire III reported having sold part of a position in NVDA on 2026-11-12. The filing is dated 2026-12-08, 26 days later. Held by a spouse. The stock has moved -17.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -536,26 +577,26 @@
    ]
   },
   {
-   "ticker": "PNFP",
-   "id": "20035057:PNFP:Sell",
-   "name": "Rep. W. Gregory Steube (R-FL)",
-   "score": 38,
+   "ticker": "KO",
+   "id": "20038076:KO:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 37,
    "action": "Sell",
-   "size": "$15k\u2013$50k",
-   "traded": "2026-10-29",
-   "filed": "2026-12-04",
-   "lag": 36,
-   "since": -15.8,
-   "cmte": "Direct",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
+   "since": 1.4,
+   "cmte": "Unknown",
    "comp": [
     null,
-    0,
-    100,
+    35,
+    null,
     null,
     0,
-    0
+    89
    ],
-   "note": "<p>W. Gregory Steube reported having sold PNFP on 2026-10-29. The filing is dated 2026-12-04, 36 days later. Held by a spouse. The stock has moved -15.8% since the trade date.</p><p><b>Committee link.</b> Currently sits on Ways &amp; Means, which this screen maps to Financials.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Kevin Hern reported having sold KO on 2026-12-17. The filing is dated 2026-12-22, 5 days later. Held jointly. The stock has moved +1.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
    "actionable": false,
    "facts": [
     [
@@ -564,7 +605,7 @@
     ],
     [
      "Filing lag",
-     "36 days"
+     "5 days"
     ],
     [
      "Members same way",
@@ -572,85 +613,85 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "OGE",
+   "id": "20038076:OGE:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 37,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
+   "since": 0.6,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    35,
+    null,
+    null,
+    0,
+    95
+   ],
+   "note": "<p>Kevin Hern reported having sold OGE on 2026-12-17. The filing is dated 2026-12-22, 5 days later.  The stock has moved +0.6% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-17 $1k\u2013$15k; 2026-11-30 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "5 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
    "ticker": "NVDA",
-   "id": "20038106:NVDA:Sell",
-   "name": "Rep. Dwight Evans (D-PA)",
-   "score": 37,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-23",
-   "lag": 12,
-   "since": 6.3,
-   "cmte": "None",
-   "comp": [
-    34,
-    33,
-    35,
-    null,
-    33,
-    50
-   ],
-   "note": "<p>Dwight Evans reported having sold NVDA on 2026-12-11. The filing is dated 2026-12-23, 12 days later.  The stock has moved +6.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+3.6%"
-    ],
-    [
-     "Filing lag",
-     "12 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "AZTA",
-   "id": "20038026:AZTA:Buy",
+   "id": "20038026:NVDA:Sell",
    "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
    "score": 37,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-01",
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-11-20",
    "filed": "2026-12-15",
-   "lag": 14,
-   "since": 3.5,
-   "cmte": "Direct",
+   "lag": 25,
+   "since": 8.9,
+   "cmte": "None",
    "comp": [
-    24,
-    0,
-    100,
     null,
     0,
-    72
+    35,
+    null,
+    67,
+    29
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought AZTA on 2026-12-01. The filing is dated 2026-12-15, 14 days later.  The stock has moved +3.5% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in NVDA on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +8.9% since the trade date.</p><p><b>3 trades in this filing.</b> The latest is scored. 2026-11-20 $15k\u2013$50k; 2026-11-20 $1k\u2013$15k; 2026-11-13 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
      "Member alpha",
-     "+1.0%"
+     "n/a"
     ],
     [
      "Filing lag",
-     "14 days"
+     "25 days"
     ],
     [
      "Members same way",
-     "1 within 14d"
+     "3 within 14d"
     ],
     [
      "Filing",
@@ -659,16 +700,16 @@
    ]
   },
   {
-   "ticker": "GOOGL",
-   "id": "20035340:GOOGL:Sell",
+   "ticker": "PEP",
+   "id": "20035340:PEP:Sell",
    "name": "Rep. William R. Keating (D-MA)",
    "score": 37,
    "action": "Sell",
-   "size": "$15k\u2013$50k",
+   "size": "$1k\u2013$15k",
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -1.6,
+   "since": -1.8,
    "cmte": "None",
    "comp": [
     null,
@@ -676,9 +717,9 @@
     35,
     null,
     33,
-    87
+    86
    ],
-   "note": "<p>William R. Keating reported having sold GOOGL on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -1.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold PEP on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -1.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -700,67 +741,26 @@
    ]
   },
   {
-   "ticker": "MOG.A",
-   "id": "20038026:MOG.A:Sell",
-   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
-   "score": 37,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-12",
-   "filed": "2026-12-15",
-   "lag": 33,
-   "since": -3.0,
-   "cmte": "Direct",
-   "comp": [
-    24,
-    0,
-    100,
-    null,
-    0,
-    76
-   ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in MOG.A on 2026-11-12. The filing is dated 2026-12-15, 33 days later.  The stock has moved -3.0% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.0%"
-    ],
-    [
-     "Filing lag",
-     "33 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "ANT",
-   "id": "20035402:ANT:Buy",
-   "name": "Rep. Lucy McBath (D-GA)",
+   "ticker": "CMI",
+   "id": "20038076:CMI:Sell",
+   "name": "Rep. Kevin Hern",
    "score": 36,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-30",
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-17",
    "filed": "2026-12-22",
-   "lag": 22,
-   "since": 42.8,
-   "cmte": "None",
+   "lag": 5,
+   "since": 2.5,
+   "cmte": "Unknown",
    "comp": [
     null,
-    6,
     35,
     null,
-    67,
-    0
+    null,
+    0,
+    80
    ],
-   "note": "<p>Lucy McBath reported having bought ANT on 2026-11-30. The filing is dated 2026-12-22, 22 days later.  The stock has moved +42.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Kevin Hern reported having sold part of a position in CMI on 2026-12-17. The filing is dated 2026-12-22, 5 days later. Held jointly. The stock has moved +2.5% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-17 $15k\u2013$50k; 2026-12-14 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
    "actionable": false,
    "facts": [
     [
@@ -769,15 +769,179 @@
     ],
     [
      "Filing lag",
-     "22 days"
+     "5 days"
     ],
     [
      "Members same way",
-     "3 within 14d"
+     "1 within 14d"
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "ORLY",
+   "id": "20038076:ORLY:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 36,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
+   "since": 3.1,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    35,
+    null,
+    null,
+    0,
+    75
+   ],
+   "note": "<p>Kevin Hern reported having sold ORLY on 2026-12-17. The filing is dated 2026-12-22, 5 days later. Held jointly. The stock has moved +3.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "5 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "WELL",
+   "id": "20038076:WELL:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 36,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
+   "since": 2.9,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    35,
+    null,
+    null,
+    0,
+    77
+   ],
+   "note": "<p>Kevin Hern reported having sold WELL on 2026-12-17. The filing is dated 2026-12-22, 5 days later.  The stock has moved +2.9% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-17 $15k\u2013$50k; 2026-11-30 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "5 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "WMT",
+   "id": "20038076:WMT:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 36,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
+   "since": 2.6,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    35,
+    null,
+    null,
+    0,
+    79
+   ],
+   "note": "<p>Kevin Hern reported having sold WMT on 2026-12-17. The filing is dated 2026-12-22, 5 days later.  The stock has moved +2.6% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-17 $15k\u2013$50k; 2026-11-30 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "5 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "LOW",
+   "id": "20038076:LOW:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 36,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-15",
+   "filed": "2026-12-22",
+   "lag": 7,
+   "since": -0.5,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    31,
+    null,
+    null,
+    0,
+    96
+   ],
+   "note": "<p>Kevin Hern reported having sold LOW on 2026-12-15. The filing is dated 2026-12-22, 7 days later. Held jointly. The stock has moved -0.5% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-15 $15k\u2013$50k; 2026-12-14 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -791,17 +955,17 @@
    "traded": "2026-11-30",
    "filed": "2026-12-22",
    "lag": 22,
-   "since": -11.1,
+   "since": -10.4,
    "cmte": "None",
    "comp": [
     null,
-    6,
+    0,
     35,
     null,
     67,
-    11
+    17
    ],
-   "note": "<p>Lucy McBath reported having sold part of a position in NVDA on 2026-11-30. The filing is dated 2026-12-22, 22 days later.  The stock has moved -11.1% since the trade date.</p><p><b>7 trades in this filing.</b> The latest is scored. 2026-11-30 $1k\u2013$15k; 2026-11-25 $1k\u2013$15k; 2026-09-23 $1k\u2013$15k; 2026-09-09 $1k\u2013$15k; 2026-09-04 $1k\u2013$15k; 2026-08-12 $1k\u2013$15k; 2026-08-11 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having sold part of a position in NVDA on 2026-11-30. The filing is dated 2026-12-22, 22 days later.  The stock has moved -10.4% since the trade date.</p><p><b>7 trades in this filing.</b> The latest is scored. 2026-11-30 $1k\u2013$15k; 2026-11-25 $1k\u2013$15k; 2026-09-23 $1k\u2013$15k; 2026-09-09 $1k\u2013$15k; 2026-09-04 $1k\u2013$15k; 2026-08-12 $1k\u2013$15k; 2026-08-11 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -823,35 +987,76 @@
    ]
   },
   {
-   "ticker": "TDY",
-   "id": "20038026:TDY:Sell",
-   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "ticker": "AMAT",
+   "id": "20037985:AMAT:Sell",
+   "name": "Rep. Jared Moskowitz (D-FL)",
    "score": 36,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-20",
+   "filed": "2026-12-21",
+   "lag": 31,
+   "since": -3.8,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    33,
+    70
+   ],
+   "note": "<p>Jared Moskowitz reported having sold AMAT on 2026-11-20. The filing is dated 2026-12-21, 31 days later. Held by a dependent child. The stock has moved -3.8% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-20 $1k\u2013$15k; 2026-11-06 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "31 days"
+    ],
+    [
+     "Members same way",
+     "2 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "V",
+   "id": "20038076:V:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 35,
    "action": "Sell",
    "size": "$15k\u2013$50k",
-   "traded": "2026-11-23",
-   "filed": "2026-12-15",
-   "lag": 22,
-   "since": 4.7,
-   "cmte": "Direct",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
+   "since": 4.6,
+   "cmte": "Unknown",
    "comp": [
-    24,
-    0,
-    100,
+    null,
+    35,
+    null,
     null,
     0,
-    62
+    63
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in TDY on 2026-11-23. The filing is dated 2026-12-15, 22 days later.  The stock has moved +4.7% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Aerospace &amp; Defense.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Kevin Hern reported having sold V on 2026-12-17. The filing is dated 2026-12-22, 5 days later.  The stock has moved +4.6% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-17 $15k\u2013$50k; 2026-11-30 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
    "actionable": false,
    "facts": [
     [
      "Member alpha",
-     "+1.0%"
+     "n/a"
     ],
     [
      "Filing lag",
-     "22 days"
+     "5 days"
     ],
     [
      "Members same way",
@@ -859,31 +1064,72 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "ACN",
-   "id": "20035402:ACN:Buy",
-   "name": "Rep. Lucy McBath (D-GA)",
-   "score": 36,
+   "ticker": "ETN",
+   "id": "20038076:ETN:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 35,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-15",
+   "filed": "2026-12-22",
+   "lag": 7,
+   "since": 8.1,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    31,
+    null,
+    null,
+    33,
+    35
+   ],
+   "note": "<p>Kevin Hern reported having sold ETN on 2026-12-15. The filing is dated 2026-12-22, 7 days later.  The stock has moved +8.1% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-15 $1k\u2013$15k; 2026-11-30 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "2 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "id": "20038037:NVDA:Buy",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 35,
    "action": "Buy",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-25",
-   "filed": "2026-12-22",
-   "lag": 27,
-   "since": -4.2,
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": 7.2,
    "cmte": "None",
    "comp": [
     null,
-    0,
+    7,
     35,
     null,
     33,
-    66
+    43
    ],
-   "note": "<p>Lucy McBath reported having bought ACN on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -4.2% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-07-30 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dan Newhouse reported having bought NVDA on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +7.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -892,7 +1138,7 @@
     ],
     [
      "Filing lag",
-     "27 days"
+     "7 days"
     ],
     [
      "Members same way",
@@ -900,31 +1146,31 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "MRVL",
-   "id": "20037952:MRVL:Sell",
-   "name": "Rep. Harriet M. Hageman (R-WY)",
+   "ticker": "VMRK",
+   "id": "20038037:VMRK:Sell",
+   "name": "Rep. Dan Newhouse (R-WA)",
    "score": 35,
    "action": "Sell",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-17",
-   "filed": "2026-12-03",
-   "lag": 16,
-   "since": 5.8,
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": 1.3,
    "cmte": "None",
    "comp": [
     null,
-    0,
+    7,
     35,
     null,
-    33,
-    54
+    0,
+    90
    ],
-   "note": "<p>Harriet M. Hageman reported having sold MRVL on 2026-11-17. The filing is dated 2026-12-03, 16 days later. Held by a spouse. The stock has moved +5.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dan Newhouse reported having sold VMRK on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +1.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -933,48 +1179,7 @@
     ],
     [
      "Filing lag",
-     "16 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "SYK",
-   "id": "20038047:SYK:Sell",
-   "name": "Rep. Thomas H. Kean, Jr. (R-NJ)",
-   "score": 35,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-30",
-   "filed": "2026-12-17",
-   "lag": 17,
-   "since": -10.5,
-   "cmte": "Direct",
-   "comp": [
-    32,
-    0,
-    100,
-    null,
-    0,
-    16
-   ],
-   "note": "<p>Thomas H. Kean, Jr. reported having sold part of a position in SYK on 2026-11-30. The filing is dated 2026-12-17, 17 days later.  The stock has moved -10.5% since the trade date.</p><p><b>Committee link.</b> Currently sits on Energy &amp; Commerce, which this screen maps to Health Care.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+3.0%"
-    ],
-    [
-     "Filing lag",
-     "17 days"
+     "7 days"
     ],
     [
      "Members same way",
@@ -982,31 +1187,31 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "SPCX",
-   "id": "20038054:SPCX:Sell",
-   "name": "Rep. William R. Timmons IV (R-SC)",
-   "score": 35,
+   "ticker": "CSX",
+   "id": "20038076:CSX:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 34,
    "action": "Sell",
-   "size": "$50k\u2013$100k",
-   "traded": "2026-11-17",
-   "filed": "2026-12-15",
-   "lag": 28,
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
    "since": 5.1,
-   "cmte": "None",
+   "cmte": "Unknown",
    "comp": [
     null,
-    0,
     35,
     null,
-    33,
+    null,
+    0,
     59
    ],
-   "note": "<p>William R. Timmons IV reported having sold SPCX on 2026-11-17. The filing is dated 2026-12-15, 28 days later.  The stock has moved +5.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Kevin Hern reported having sold CSX on 2026-12-17. The filing is dated 2026-12-22, 5 days later.  The stock has moved +5.1% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-17 $1k\u2013$15k; 2026-11-30 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
    "actionable": false,
    "facts": [
     [
@@ -1015,48 +1220,7 @@
     ],
     [
      "Filing lag",
-     "28 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "BE",
-   "id": "20038026:BE:Sell",
-   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
-   "score": 35,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-09",
-   "filed": "2026-12-15",
-   "lag": 36,
-   "since": 7.0,
-   "cmte": "Direct",
-   "comp": [
-    24,
-    0,
-    100,
-    null,
-    0,
-    44
-   ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in BE on 2026-11-09. The filing is dated 2026-12-15, 36 days later.  The stock has moved +7.0% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.0%"
-    ],
-    [
-     "Filing lag",
-     "36 days"
+     "5 days"
     ],
     [
      "Members same way",
@@ -1064,7 +1228,212 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "WMB",
+   "id": "20038076:WMB:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 34,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
+   "since": 5.2,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    35,
+    null,
+    null,
+    0,
+    58
+   ],
+   "note": "<p>Kevin Hern reported having sold part of a position in WMB on 2026-12-17. The filing is dated 2026-12-22, 5 days later. Held jointly. The stock has moved +5.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "5 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "DECK",
+   "id": "20038037:DECK:Buy",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 34,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": -2.9,
+   "cmte": "None",
+   "comp": [
+    null,
+    7,
+    35,
+    null,
+    0,
+    77
+   ],
+   "note": "<p>Dan Newhouse reported having bought DECK on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved -2.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "ETN",
+   "id": "20038037:ETN:Buy",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 34,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": 3.4,
+   "cmte": "None",
+   "comp": [
+    null,
+    7,
+    35,
+    null,
+    0,
+    73
+   ],
+   "note": "<p>Dan Newhouse reported having bought ETN on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +3.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "EVRG",
+   "id": "20038037:EVRG:Sell",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 34,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": 2.2,
+   "cmte": "None",
+   "comp": [
+    null,
+    7,
+    35,
+    null,
+    0,
+    82
+   ],
+   "note": "<p>Dan Newhouse reported having sold EVRG on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +2.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "QCOM",
+   "id": "20038037:QCOM:Buy",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 34,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": 3.0,
+   "cmte": "None",
+   "comp": [
+    null,
+    7,
+    35,
+    null,
+    0,
+    76
+   ],
+   "note": "<p>Dan Newhouse reported having bought QCOM on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +3.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -1078,7 +1447,7 @@
    "traded": "2026-11-24",
    "filed": "2026-12-03",
    "lag": 9,
-   "since": 0.0,
+   "since": 0.1,
    "cmte": "None",
    "comp": [
     null,
@@ -1086,9 +1455,9 @@
     35,
     null,
     0,
-    100
+    99
    ],
-   "note": "<p>Harriet M. Hageman reported having sold part of a position in UNP on 2026-11-24. The filing is dated 2026-12-03, 9 days later. Held by a spouse. The stock has moved +0.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Harriet M. Hageman reported having sold part of a position in UNP on 2026-11-24. The filing is dated 2026-12-03, 9 days later. Held by a spouse. The stock has moved +0.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1110,6 +1479,170 @@
    ]
   },
   {
+   "ticker": "MRVL",
+   "id": "20037952:MRVL:Sell",
+   "name": "Rep. Harriet M. Hageman (R-WY)",
+   "score": 34,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-17",
+   "filed": "2026-12-03",
+   "lag": 16,
+   "since": 6.2,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    33,
+    50
+   ],
+   "note": "<p>Harriet M. Hageman reported having sold MRVL on 2026-11-17. The filing is dated 2026-12-03, 16 days later. Held by a spouse. The stock has moved +6.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "16 days"
+    ],
+    [
+     "Members same way",
+     "2 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "NVS",
+   "id": "20038026:NVS:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 34,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-23",
+   "filed": "2026-12-15",
+   "lag": 22,
+   "since": -1.1,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    92
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought NVS on 2026-11-23. The filing is dated 2026-12-15, 22 days later.  The stock has moved -1.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "22 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "FDS",
+   "id": "20038026:FDS:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 34,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
+   "lag": 25,
+   "since": -0.3,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    97
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought FDS on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved -0.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "25 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "FIS",
+   "id": "20038026:FIS:Sell",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 34,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
+   "lag": 25,
+   "since": -7.2,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    33,
+    42
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold FIS on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved -7.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "25 days"
+    ],
+    [
+     "Members same way",
+     "2 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
    "ticker": "KLAC",
    "id": "20035340:KLAC:Sell",
    "name": "Rep. William R. Keating (D-MA)",
@@ -1119,7 +1652,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -1.2,
+   "since": -0.9,
    "cmte": "None",
    "comp": [
     null,
@@ -1127,9 +1660,9 @@
     35,
     null,
     0,
-    91
+    93
    ],
-   "note": "<p>William R. Keating reported having sold KLAC on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -1.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold KLAC on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -0.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1160,7 +1693,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -6.2,
+   "since": -6.5,
    "cmte": "None",
    "comp": [
     null,
@@ -1168,9 +1701,9 @@
     35,
     null,
     33,
-    51
+    48
    ],
-   "note": "<p>William R. Keating reported having sold MRK on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -6.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold MRK on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -6.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1192,26 +1725,26 @@
    ]
   },
   {
-   "ticker": "MSFT",
-   "id": "20035340:MSFT:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
+   "ticker": "WFC",
+   "id": "20038026:WFC:Sell",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
    "score": 34,
    "action": "Sell",
-   "size": "$15k\u2013$50k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
    "lag": 25,
-   "since": -13.6,
+   "since": -0.2,
    "cmte": "None",
    "comp": [
     null,
     0,
     35,
     null,
-    67,
-    0
+    0,
+    99
    ],
-   "note": "<p>William R. Keating reported having sold MSFT on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -13.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in WFC on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved -0.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1224,35 +1757,35 @@
     ],
     [
      "Members same way",
-     "3 within 14d"
+     "1 within 14d"
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "AVGO",
-   "id": "20037974:AVGO:Buy",
-   "name": "Rep. John J. McGuire III (R-VA)",
+   "ticker": "CTAS",
+   "id": "20037985:CTAS:Buy",
+   "name": "Rep. Jared Moskowitz (D-FL)",
    "score": 34,
    "action": "Buy",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-12",
-   "filed": "2026-12-08",
+   "traded": "2026-11-25",
+   "filed": "2026-12-21",
    "lag": 26,
-   "since": 7.4,
+   "since": 0.6,
    "cmte": "None",
    "comp": [
     null,
     0,
     35,
     null,
-    33,
-    41
+    0,
+    95
    ],
-   "note": "<p>John J. McGuire III reported having bought AVGO on 2026-11-12. The filing is dated 2026-12-08, 26 days later. Held by a spouse. The stock has moved +7.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Jared Moskowitz reported having bought CTAS on 2026-11-25. The filing is dated 2026-12-21, 26 days later.  The stock has moved +0.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1265,11 +1798,11 @@
     ],
     [
      "Members same way",
-     "2 within 14d"
+     "1 within 14d"
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -1315,6 +1848,375 @@
    ]
   },
   {
+   "ticker": "VLTO",
+   "id": "20038026:VLTO:Sell",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 34,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-11-17",
+   "filed": "2026-12-15",
+   "lag": 28,
+   "since": -1.0,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    92
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in VLTO on 2026-11-17. The filing is dated 2026-12-15, 28 days later.  The stock has moved -1.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "28 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "MMM",
+   "id": "20037940:MMM:Buy",
+   "name": "Rep. Maria Elvira Salazar (R-FL)",
+   "score": 34,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-05",
+   "filed": "2026-12-08",
+   "lag": 33,
+   "since": 0.4,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    97
+   ],
+   "note": "<p>Maria Elvira Salazar reported having bought MMM on 2026-11-05. The filing is dated 2026-12-08, 33 days later.  The stock has moved +0.4% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-05 $1k\u2013$15k; 2026-11-05 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "33 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "NHI",
+   "id": "20038026:NHI:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 34,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-12",
+   "filed": "2026-12-15",
+   "lag": 33,
+   "since": -0.3,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    98
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought NHI on 2026-11-12. The filing is dated 2026-12-15, 33 days later.  The stock has moved -0.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "33 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "SPGI",
+   "id": "20037987:SPGI:Buy",
+   "name": "Rep. Carol D. Miller (R-WV)",
+   "score": 34,
+   "action": "Buy",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-11-02",
+   "filed": "2026-12-07",
+   "lag": 35,
+   "since": -1.1,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    91
+   ],
+   "note": "<p>Carol D. Miller reported having bought SPGI on 2026-11-02. The filing is dated 2026-12-07, 35 days later. Held by a spouse. The stock has moved -1.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "35 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "JPM",
+   "id": "20038015:JPM:Buy",
+   "name": "Rep. David J. Taylor (R-OH)",
+   "score": 33,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-09",
+   "filed": "2026-12-10",
+   "lag": 1,
+   "since": -1.4,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    89
+   ],
+   "note": "<p>David J. Taylor reported having bought JPM on 2026-12-09. The filing is dated 2026-12-10, 1 day later.  The stock has moved -1.4% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-09 $1k\u2013$15k; 2026-12-09 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "1 day"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "XOM",
+   "id": "20038076:XOM:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 33,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-17",
+   "filed": "2026-12-22",
+   "lag": 5,
+   "since": 7.8,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    35,
+    null,
+    null,
+    0,
+    38
+   ],
+   "note": "<p>Kevin Hern reported having sold part of a position in XOM on 2026-12-17. The filing is dated 2026-12-22, 5 days later. Held jointly. The stock has moved +7.8% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-17 $15k\u2013$50k; 2026-12-15 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "5 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "JPM",
+   "id": "20038076:JPM:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 33,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-15",
+   "filed": "2026-12-22",
+   "lag": 7,
+   "since": 6.1,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    31,
+    null,
+    null,
+    0,
+    51
+   ],
+   "note": "<p>Kevin Hern reported having sold part of a position in JPM on 2026-12-15. The filing is dated 2026-12-22, 7 days later. Held jointly. The stock has moved +6.1% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-15 $15k\u2013$50k; 2026-12-14 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "NKE",
+   "id": "20038037:NKE:Sell",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 33,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": -4.9,
+   "cmte": "None",
+   "comp": [
+    null,
+    7,
+    35,
+    null,
+    0,
+    60
+   ],
+   "note": "<p>Dan Newhouse reported having sold NKE on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved -4.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "VRT",
+   "id": "20038037:VRT:Buy",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 33,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": 4.8,
+   "cmte": "None",
+   "comp": [
+    null,
+    7,
+    35,
+    null,
+    0,
+    62
+   ],
+   "note": "<p>Dan Newhouse reported having bought VRT on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +4.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
    "ticker": "KO",
    "id": "20035601:KO:Sell",
    "name": "Rep. Debbie Dingell (D-MI)",
@@ -1332,7 +2234,7 @@
     35,
     null,
     0,
-    86
+    85
    ],
    "note": "<p>Debbie Dingell reported having sold KO on 2026-11-23. The filing is dated 2026-12-02, 9 days later.  The stock has moved -1.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
@@ -1356,6 +2258,47 @@
    ]
   },
   {
+   "ticker": "INTC",
+   "id": "20038076:INTC:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 33,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-22",
+   "lag": 11,
+   "since": 3.5,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    23,
+    null,
+    null,
+    0,
+    72
+   ],
+   "note": "<p>Kevin Hern reported having sold INTC on 2026-12-11. The filing is dated 2026-12-22, 11 days later. Held jointly. The stock has moved +3.5% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-11 $15k\u2013$50k; 2026-11-27 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "11 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
    "ticker": "PEP",
    "id": "20037952:PEP:Buy",
    "name": "Rep. Harriet M. Hageman (R-WY)",
@@ -1365,7 +2308,7 @@
    "traded": "2026-11-09",
    "filed": "2026-12-03",
    "lag": 24,
-   "since": -1.5,
+   "since": -2.2,
    "cmte": "None",
    "comp": [
     null,
@@ -1373,9 +2316,9 @@
     35,
     null,
     0,
-    88
+    83
    ],
-   "note": "<p>Harriet M. Hageman reported having bought PEP on 2026-11-09. The filing is dated 2026-12-03, 24 days later. Held by a spouse. The stock has moved -1.5% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-09 $15k\u2013$50k; 2026-11-09 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Harriet M. Hageman reported having bought PEP on 2026-11-09. The filing is dated 2026-12-03, 24 days later. Held by a spouse. The stock has moved -2.2% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-09 $15k\u2013$50k; 2026-11-09 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1397,16 +2340,16 @@
    ]
   },
   {
-   "ticker": "AMH",
-   "id": "20035340:AMH:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
+   "ticker": "IP",
+   "id": "20038026:IP:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
    "score": 33,
-   "action": "Sell",
+   "action": "Buy",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
    "lag": 25,
-   "since": 1.3,
+   "since": -1.4,
    "cmte": "None",
    "comp": [
     null,
@@ -1414,9 +2357,9 @@
     35,
     null,
     0,
-    90
+    89
    ],
-   "note": "<p>William R. Keating reported having sold AMH on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +1.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought IP on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved -1.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1433,48 +2376,7 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "CSGP",
-   "id": "20035340:CSGP:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
-   "score": 33,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": 2.1,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    83
-   ],
-   "note": "<p>William R. Keating reported having sold CSGP on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +2.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -1488,7 +2390,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -1.6,
+   "since": -1.7,
    "cmte": "None",
    "comp": [
     null,
@@ -1496,9 +2398,9 @@
     35,
     null,
     0,
-    87
+    86
    ],
-   "note": "<p>William R. Keating reported having sold LIN on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -1.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold LIN on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -1.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1520,16 +2422,16 @@
    ]
   },
   {
-   "ticker": "DAL",
-   "id": "20035402:DAL:Buy",
-   "name": "Rep. Lucy McBath (D-GA)",
+   "ticker": "TTWO",
+   "id": "20038026:TTWO:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
    "score": 33,
    "action": "Buy",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-25",
-   "filed": "2026-12-22",
-   "lag": 27,
-   "since": 2.2,
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
+   "lag": 25,
+   "since": -2.0,
    "cmte": "None",
    "comp": [
     null,
@@ -1537,9 +2439,9 @@
     35,
     null,
     0,
-    83
+    84
    ],
-   "note": "<p>Lucy McBath reported having bought DAL on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +2.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought TTWO on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved -2.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1548,7 +2450,7 @@
     ],
     [
      "Filing lag",
-     "27 days"
+     "25 days"
     ],
     [
      "Members same way",
@@ -1556,7 +2458,48 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "id": "20037974:AVGO:Buy",
+   "name": "Rep. John J. McGuire III (R-VA)",
+   "score": 33,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-12",
+   "filed": "2026-12-08",
+   "lag": 26,
+   "since": 8.0,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    33,
+    36
+   ],
+   "note": "<p>John J. McGuire III reported having bought AVGO on 2026-11-12. The filing is dated 2026-12-08, 26 days later. Held by a spouse. The stock has moved +8.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "26 days"
+    ],
+    [
+     "Members same way",
+     "2 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -1570,7 +2513,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": 1.9,
+   "since": 2.1,
    "cmte": "None",
    "comp": [
     null,
@@ -1578,9 +2521,9 @@
     35,
     null,
     0,
-    85
+    83
    ],
-   "note": "<p>Lucy McBath reported having bought F on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +1.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having bought F on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +2.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1611,7 +2554,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": -2.7,
+   "since": -2.8,
    "cmte": "None",
    "comp": [
     null,
@@ -1621,7 +2564,7 @@
     0,
     78
    ],
-   "note": "<p>Lucy McBath reported having bought XEL on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -2.7% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-11-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having bought XEL on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -2.8% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-11-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1652,7 +2595,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": 2.3,
+   "since": 2.4,
    "cmte": "None",
    "comp": [
     null,
@@ -1662,7 +2605,7 @@
     0,
     81
    ],
-   "note": "<p>Lucy McBath reported having sold part of a position in XOM on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +2.3% since the trade date.</p><p><b>4 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-10-20 $1k\u2013$15k; 2026-07-31 $1k\u2013$15k; 2026-07-07 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having sold part of a position in XOM on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +2.4% since the trade date.</p><p><b>4 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-10-20 $1k\u2013$15k; 2026-07-31 $1k\u2013$15k; 2026-07-07 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1684,26 +2627,26 @@
    ]
   },
   {
-   "ticker": "SPGI",
-   "id": "20037987:SPGI:Buy",
-   "name": "Rep. Carol D. Miller (R-WV)",
+   "ticker": "WUXIF",
+   "id": "20038026:WUXIF:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
    "score": 33,
    "action": "Buy",
-   "size": "$15k\u2013$50k",
-   "traded": "2026-11-02",
-   "filed": "2026-12-07",
-   "lag": 35,
-   "since": -1.5,
-   "cmte": "None",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-13",
+   "filed": "2026-12-15",
+   "lag": 32,
+   "since": 2.7,
+   "cmte": "Unknown",
    "comp": [
     null,
     0,
-    35,
+    null,
     null,
     0,
-    88
+    79
    ],
-   "note": "<p>Carol D. Miller reported having bought SPGI on 2026-11-02. The filing is dated 2026-12-07, 35 days later. Held by a spouse. The stock has moved -1.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought WUXIF on 2026-11-13. The filing is dated 2026-12-15, 32 days later.  The stock has moved +2.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
    "actionable": false,
    "facts": [
     [
@@ -1712,7 +2655,7 @@
     ],
     [
      "Filing lag",
-     "35 days"
+     "32 days"
     ],
     [
      "Members same way",
@@ -1720,21 +2663,226 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "SPCX",
-   "id": "20035402:SPCX:Sell",
-   "name": "Rep. Lucy McBath (D-GA)",
+   "ticker": "GWW",
+   "id": "20037940:GWW:Buy",
+   "name": "Rep. Maria Elvira Salazar (R-FL)",
    "score": 33,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-05",
+   "filed": "2026-12-08",
+   "lag": 33,
+   "since": -2.2,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    82
+   ],
+   "note": "<p>Maria Elvira Salazar reported having bought GWW on 2026-11-05. The filing is dated 2026-12-08, 33 days later.  The stock has moved -2.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "33 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "AMAT",
+   "id": "20038037:AMAT:Buy",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 32,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": -6.0,
+   "cmte": "None",
+   "comp": [
+    null,
+    7,
+    35,
+    null,
+    0,
+    52
+   ],
+   "note": "<p>Dan Newhouse reported having bought AMAT on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved -6.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "DHR",
+   "id": "20038037:DHR:Sell",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 32,
    "action": "Sell",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-16",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": 6.7,
+   "cmte": "None",
+   "comp": [
+    null,
+    7,
+    35,
+    null,
+    0,
+    47
+   ],
+   "note": "<p>Dan Newhouse reported having sold DHR on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +6.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "ROK",
+   "id": "20038076:ROK:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 32,
+   "action": "Sell",
+   "size": "$100k\u2013$250k",
+   "traded": "2026-12-15",
    "filed": "2026-12-22",
-   "lag": 36,
-   "since": 8.5,
+   "lag": 7,
+   "since": 7.4,
+   "cmte": "Unknown",
+   "comp": [
+    null,
+    31,
+    null,
+    null,
+    0,
+    41
+   ],
+   "note": "<p>Kevin Hern reported having sold ROK on 2026-12-15. The filing is dated 2026-12-22, 7 days later. Held jointly. The stock has moved +7.4% since the trade date.</p><p><b>4 trades in this filing.</b> The latest is scored. 2026-12-15 $100k\u2013$250k; 2026-12-14 $100k\u2013$250k; 2026-11-27 $15k\u2013$50k; 2026-11-27 $100k\u2013$250k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "7 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "GLW",
+   "id": "20037940:GLW:Sell",
+   "name": "Rep. Maria Elvira Salazar (R-FL)",
+   "score": 32,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-30",
+   "filed": "2026-12-08",
+   "lag": 8,
+   "since": -3.8,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    69
+   ],
+   "note": "<p>Maria Elvira Salazar reported having sold part of a position in GLW on 2026-11-30. The filing is dated 2026-12-08, 8 days later.  The stock has moved -3.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "8 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "NVDA",
+   "id": "20037940:NVDA:Buy",
+   "name": "Rep. Maria Elvira Salazar (R-FL)",
+   "score": 32,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-30",
+   "filed": "2026-12-08",
+   "lag": 8,
+   "since": -10.4,
    "cmte": "None",
    "comp": [
     null,
@@ -1742,9 +2890,9 @@
     35,
     null,
     33,
-    32
+    17
    ],
-   "note": "<p>Lucy McBath reported having sold part of a position in SPCX on 2026-11-16. The filing is dated 2026-12-22, 36 days later. Held by a spouse. The stock has moved +8.5% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-16 $1k\u2013$15k; 2026-11-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Maria Elvira Salazar reported having bought NVDA on 2026-11-30. The filing is dated 2026-12-08, 8 days later.  The stock has moved -10.4% since the trade date.</p><p><b>3 trades in this filing.</b> The latest is scored. 2026-11-30 $1k\u2013$15k; 2026-11-10 $1k\u2013$15k; 2026-11-10 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1753,7 +2901,7 @@
     ],
     [
      "Filing lag",
-     "36 days"
+     "8 days"
     ],
     [
      "Members same way",
@@ -1761,40 +2909,40 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "TLN",
-   "id": "20038047:TLN:Buy",
-   "name": "Rep. Thomas H. Kean, Jr. (R-NJ)",
-   "score": 33,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-10",
-   "filed": "2026-12-17",
-   "lag": 37,
-   "since": 20.3,
-   "cmte": "Direct",
+   "ticker": "TXN",
+   "id": "20038076:TXN:Sell",
+   "name": "Rep. Kevin Hern",
+   "score": 32,
+   "action": "Sell",
+   "size": "$15k\u2013$50k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-22",
+   "lag": 11,
+   "since": 4.1,
+   "cmte": "Unknown",
    "comp": [
-    32,
-    0,
-    100,
+    null,
+    23,
+    null,
     null,
     0,
-    0
+    67
    ],
-   "note": "<p>Thomas H. Kean, Jr. reported having bought TLN on 2026-11-10. The filing is dated 2026-12-17, 37 days later.  The stock has moved +20.3% since the trade date.</p><p><b>Committee link.</b> Currently sits on Energy &amp; Commerce, which this screen maps to Utilities.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Kevin Hern reported having sold part of a position in TXN on 2026-12-11. The filing is dated 2026-12-22, 11 days later. Held jointly. The stock has moved +4.1% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-11 $15k\u2013$50k; 2026-11-27 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p><p>Committee relevance could not be established for this row and earns minimal credit.</p>",
    "actionable": false,
    "facts": [
     [
      "Member alpha",
-     "+3.0%"
+     "n/a"
     ],
     [
      "Filing lag",
-     "37 days"
+     "11 days"
     ],
     [
      "Members same way",
@@ -1802,7 +2950,171 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "BNS",
+   "id": "20038026:BNS:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 32,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-01",
+   "filed": "2026-12-15",
+   "lag": 14,
+   "since": -4.4,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    65
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought BNS on 2026-12-01. The filing is dated 2026-12-15, 14 days later.  The stock has moved -4.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "14 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "DSGX",
+   "id": "20038026:DSGX:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 32,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-01",
+   "filed": "2026-12-15",
+   "lag": 14,
+   "since": -3.7,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    71
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought DSGX on 2026-12-01. The filing is dated 2026-12-15, 14 days later.  The stock has moved -3.7% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-12-01 $1k\u2013$15k; 2026-11-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "14 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "KO",
+   "id": "20037985:KO:Buy",
+   "name": "Rep. Jared Moskowitz (D-FL)",
+   "score": 32,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-27",
+   "filed": "2026-12-21",
+   "lag": 24,
+   "since": -3.4,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    73
+   ],
+   "note": "<p>Jared Moskowitz reported having bought KO on 2026-11-27. The filing is dated 2026-12-21, 24 days later. Held by a dependent child. The stock has moved -3.4% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-27 $1k\u2013$15k; 2026-11-20 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "24 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "EIX",
+   "id": "20038026:EIX:Buy",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 32,
+   "action": "Buy",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
+   "lag": 25,
+   "since": 3.3,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    74
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought EIX on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +3.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "25 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -1816,7 +3128,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -3.6,
+   "since": -4.0,
    "cmte": "None",
    "comp": [
     null,
@@ -1824,9 +3136,9 @@
     35,
     null,
     0,
-    71
+    68
    ],
-   "note": "<p>William R. Keating reported having sold LOW on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -3.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold LOW on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -4.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1857,7 +3169,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 3.7,
+   "since": 3.6,
    "cmte": "None",
    "comp": [
     null,
@@ -1867,7 +3179,7 @@
     0,
     71
    ],
-   "note": "<p>William R. Keating reported having sold MA on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +3.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold MA on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +3.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1898,7 +3210,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 4.0,
+   "since": 4.2,
    "cmte": "None",
    "comp": [
     null,
@@ -1906,9 +3218,9 @@
     35,
     null,
     0,
-    68
+    67
    ],
-   "note": "<p>William R. Keating reported having sold MCK on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold MCK on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -1926,6 +3238,47 @@
     [
      "Filing",
      "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "PODD",
+   "id": "20038026:PODD:Sell",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 32,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
+   "lag": 25,
+   "since": 4.3,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    66
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold PODD on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +4.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "25 days"
+    ],
+    [
+     "Members same way",
+     "1 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -1939,7 +3292,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -3.4,
+   "since": -3.0,
    "cmte": "None",
    "comp": [
     null,
@@ -1947,50 +3300,9 @@
     35,
     null,
     0,
-    73
+    76
    ],
-   "note": "<p>William R. Keating reported having sold QCOM on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -3.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "TJX",
-   "id": "20035340:TJX:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
-   "score": 32,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": 3.1,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    75
-   ],
-   "note": "<p>William R. Keating reported having sold TJX on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +3.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold QCOM on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -3.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2021,7 +3333,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 4.2,
+   "since": 4.3,
    "cmte": "None",
    "comp": [
     null,
@@ -2029,9 +3341,9 @@
     35,
     null,
     0,
-    66
+    65
    ],
-   "note": "<p>William R. Keating reported having sold TMO on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold TMO on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2053,26 +3365,26 @@
    ]
   },
   {
-   "ticker": "ALNY",
-   "id": "20035402:ALNY:Sell",
-   "name": "Rep. Lucy McBath (D-GA)",
+   "ticker": "VZ",
+   "id": "20038026:VZ:Sell",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
    "score": 32,
    "action": "Sell",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-25",
-   "filed": "2026-12-22",
-   "lag": 27,
-   "since": 4.2,
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
+   "lag": 25,
+   "since": 10.2,
    "cmte": "None",
    "comp": [
     null,
     0,
     35,
     null,
-    0,
-    66
+    33,
+    18
    ],
-   "note": "<p>Lucy McBath reported having sold ALNY on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +4.2% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-08-12 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in VZ on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +10.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2081,7 +3393,48 @@
     ],
     [
      "Filing lag",
-     "27 days"
+     "25 days"
+    ],
+    [
+     "Members same way",
+     "2 within 14d"
+    ],
+    [
+     "Filing",
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+    ]
+   ]
+  },
+  {
+   "ticker": "WDAY",
+   "id": "20038026:WDAY:Sell",
+   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
+   "score": 32,
+   "action": "Sell",
+   "size": "$1k\u2013$15k",
+   "traded": "2026-11-20",
+   "filed": "2026-12-15",
+   "lag": 25,
+   "since": -3.4,
+   "cmte": "None",
+   "comp": [
+    null,
+    0,
+    35,
+    null,
+    0,
+    73
+   ],
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold WDAY on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved -3.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "actionable": false,
+   "facts": [
+    [
+     "Member alpha",
+     "n/a"
+    ],
+    [
+     "Filing lag",
+     "25 days"
     ],
     [
      "Members same way",
@@ -2089,7 +3442,7 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
@@ -2103,7 +3456,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": -2.8,
+   "since": -3.1,
    "cmte": "None",
    "comp": [
     null,
@@ -2111,9 +3464,9 @@
     35,
     null,
     0,
-    77
+    75
    ],
-   "note": "<p>Lucy McBath reported having bought LAMR on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -2.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having bought LAMR on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -3.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2144,7 +3497,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": -3.1,
+   "since": -3.3,
    "cmte": "None",
    "comp": [
     null,
@@ -2152,9 +3505,9 @@
     35,
     null,
     0,
-    75
+    73
    ],
-   "note": "<p>Lucy McBath reported having sold UL on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -3.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having sold UL on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -3.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2176,49 +3529,49 @@
    ]
   },
   {
-   "ticker": "MSFT",
-   "id": "20037978:MSFT:Buy",
-   "name": "Rep. Josh Gottheimer (D-NJ)",
-   "score": 32,
+   "ticker": "CAT",
+   "id": "20038037:CAT:Buy",
+   "name": "Rep. Dan Newhouse (R-WA)",
+   "score": 31,
    "action": "Buy",
-   "size": "$50k\u2013$100k",
-   "traded": "2026-11-11",
-   "filed": "2026-12-15",
-   "lag": 34,
-   "since": -12.0,
+   "size": "$1k\u2013$15k",
+   "traded": "2026-12-11",
+   "filed": "2026-12-18",
+   "lag": 7,
+   "since": 8.3,
    "cmte": "None",
    "comp": [
-    25,
-    0,
+    null,
+    7,
     35,
     null,
-    100,
-    4
+    0,
+    33
    ],
-   "note": "<p>Josh Gottheimer reported having bought MSFT on 2026-11-11. The filing is dated 2026-12-15, 34 days later. Held jointly. The stock has moved -12.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dan Newhouse reported having bought CAT on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +8.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
      "Member alpha",
-     "+1.3%"
+     "n/a"
     ],
     [
      "Filing lag",
-     "34 days"
+     "7 days"
     ],
     [
      "Members same way",
-     "5 within 14d"
+     "1 within 14d"
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "AAPL",
-   "id": "20038037:AAPL:Sell",
+   "ticker": "MPC",
+   "id": "20038037:MPC:Sell",
    "name": "Rep. Dan Newhouse (R-WA)",
    "score": 31,
    "action": "Sell",
@@ -2226,22 +3579,22 @@
    "traded": "2026-12-11",
    "filed": "2026-12-18",
    "lag": 7,
-   "since": -0.1,
+   "since": 8.2,
    "cmte": "None",
    "comp": [
-    28,
-    13,
+    null,
+    7,
     35,
     null,
     0,
-    99
+    35
    ],
-   "note": "<p>Dan Newhouse reported having sold part of a position in AAPL on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved -0.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Dan Newhouse reported having sold part of a position in MPC on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +8.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
      "Member alpha",
-     "+1.9%"
+     "n/a"
     ],
     [
      "Filing lag",
@@ -2250,88 +3603,6 @@
     [
      "Members same way",
      "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "AXP",
-   "id": "20038037:AXP:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 31,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 0.5,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    96
-   ],
-   "note": "<p>Dan Newhouse reported having bought AXP on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +0.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "NVDA",
-   "id": "20038037:NVDA:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 31,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 6.3,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    33,
-    50
-   ],
-   "note": "<p>Dan Newhouse reported having bought NVDA on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +6.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
     ],
     [
      "Filing",
@@ -2349,7 +3620,7 @@
    "traded": "2026-11-17",
    "filed": "2026-12-03",
    "lag": 16,
-   "since": -5.2,
+   "since": -5.4,
    "cmte": "None",
    "comp": [
     null,
@@ -2357,9 +3628,9 @@
     35,
     null,
     0,
-    58
+    57
    ],
-   "note": "<p>Harriet M. Hageman reported having bought LLY on 2026-11-17. The filing is dated 2026-12-03, 16 days later. Held by a spouse. The stock has moved -5.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Harriet M. Hageman reported having bought LLY on 2026-11-17. The filing is dated 2026-12-03, 16 days later. Held by a spouse. The stock has moved -5.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2390,7 +3661,7 @@
    "traded": "2026-11-12",
    "filed": "2026-12-04",
    "lag": 22,
-   "since": 5.6,
+   "since": 5.5,
    "cmte": "None",
    "comp": [
     null,
@@ -2398,9 +3669,9 @@
     35,
     null,
     0,
-    55
+    56
    ],
-   "note": "<p>Mike Kelly reported having sold MCD on 2026-11-12. The filing is dated 2026-12-04, 22 days later. Held by a spouse. The stock has moved +5.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Mike Kelly reported having sold MCD on 2026-11-12. The filing is dated 2026-12-04, 22 days later. Held by a spouse. The stock has moved +5.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2422,16 +3693,16 @@
    ]
   },
   {
-   "ticker": "AZO",
-   "id": "20035340:AZO:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
+   "ticker": "TRV",
+   "id": "20037985:TRV:Buy",
+   "name": "Rep. Jared Moskowitz (D-FL)",
    "score": 31,
-   "action": "Sell",
+   "action": "Buy",
    "size": "$1k\u2013$15k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": -5.1,
+   "traded": "2026-11-27",
+   "filed": "2026-12-21",
+   "lag": 24,
+   "since": -5.4,
    "cmte": "None",
    "comp": [
     null,
@@ -2439,9 +3710,9 @@
     35,
     null,
     0,
-    59
+    57
    ],
-   "note": "<p>William R. Keating reported having sold AZO on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -5.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Jared Moskowitz reported having bought TRV on 2026-11-27. The filing is dated 2026-12-21, 24 days later. Held by a dependent child. The stock has moved -5.4% since the trade date.</p><p><b>4 trades in this filing.</b> The latest is scored. 2026-11-27 $1k\u2013$15k; 2026-11-25 $1k\u2013$15k; 2026-11-20 $1k\u2013$15k; 2026-11-20 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2450,7 +3721,7 @@
     ],
     [
      "Filing lag",
-     "25 days"
+     "24 days"
     ],
     [
      "Members same way",
@@ -2458,36 +3729,36 @@
     ],
     [
      "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
+     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
   },
   {
-   "ticker": "BE",
-   "id": "20038026:BE:Buy",
+   "ticker": "CF",
+   "id": "20038026:CF:Sell",
    "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
    "score": 31,
-   "action": "Buy",
+   "action": "Sell",
    "size": "$1k\u2013$15k",
    "traded": "2026-11-20",
    "filed": "2026-12-15",
    "lag": 25,
-   "since": 45.8,
-   "cmte": "Direct",
+   "since": -4.7,
+   "cmte": "None",
    "comp": [
-    24,
-    0,
-    100,
     null,
     0,
-    0
+    35,
+    null,
+    0,
+    62
    ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought BE on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +45.8% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in CF on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved -4.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
      "Member alpha",
-     "+1.0%"
+     "n/a"
     ],
     [
      "Filing lag",
@@ -2513,7 +3784,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": 4.8,
+   "since": 5.0,
    "cmte": "None",
    "comp": [
     null,
@@ -2521,9 +3792,9 @@
     35,
     null,
     0,
-    62
+    60
    ],
-   "note": "<p>William R. Keating reported having sold ICE on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +4.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold ICE on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +5.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2554,7 +3825,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -5.7,
+   "since": -5.1,
    "cmte": "None",
    "comp": [
     null,
@@ -2562,9 +3833,9 @@
     35,
     null,
     0,
-    55
+    59
    ],
-   "note": "<p>William R. Keating reported having sold ISRG on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -5.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold ISRG on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -5.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2636,7 +3907,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -5.4,
+   "since": -4.9,
    "cmte": "None",
    "comp": [
     null,
@@ -2644,9 +3915,9 @@
     35,
     null,
     0,
-    57
+    60
    ],
-   "note": "<p>William R. Keating reported having sold MCO on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -5.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold MCO on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -4.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2668,47 +3939,6 @@
    ]
   },
   {
-   "ticker": "PWR",
-   "id": "20038026:PWR:Sell",
-   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
-   "score": 31,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-20",
-   "filed": "2026-12-15",
-   "lag": 25,
-   "since": 18.0,
-   "cmte": "Direct",
-   "comp": [
-    24,
-    0,
-    100,
-    null,
-    0,
-    0
-   ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in PWR on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +18.0% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.0%"
-    ],
-    [
-     "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
    "ticker": "UNH",
    "id": "20035340:UNH:Sell",
    "name": "Rep. William R. Keating (D-MA)",
@@ -2718,7 +3948,7 @@
    "traded": "2026-11-06",
    "filed": "2026-12-01",
    "lag": 25,
-   "since": -11.4,
+   "since": -11.3,
    "cmte": "None",
    "comp": [
     null,
@@ -2728,7 +3958,7 @@
     33,
     9
    ],
-   "note": "<p>William R. Keating reported having sold UNH on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -11.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>William R. Keating reported having sold UNH on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -11.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2750,88 +3980,6 @@
    ]
   },
   {
-   "ticker": "URI",
-   "id": "20035340:URI:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
-   "score": 31,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": 5.5,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    56
-   ],
-   "note": "<p>William R. Keating reported having sold URI on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved +5.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "GOOGL",
-   "id": "20021826:GOOGL:Buy",
-   "name": "Rep. Grace Meng (D-NY)",
-   "score": 31,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-20",
-   "filed": "2026-12-16",
-   "lag": 26,
-   "since": 5.6,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    55
-   ],
-   "note": "<p>Grace Meng reported having bought GOOGL on 2026-11-20. The filing is dated 2026-12-16, 26 days later. Held by a dependent child. The stock has moved +5.6% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-20 $1k\u2013$15k; 2026-11-20 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "26 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
    "ticker": "FSNUY",
    "id": "20035402:FSNUY:Buy",
    "name": "Rep. Lucy McBath (D-GA)",
@@ -2841,7 +3989,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": -4.7,
+   "since": -4.4,
    "cmte": "None",
    "comp": [
     null,
@@ -2849,9 +3997,9 @@
     35,
     null,
     0,
-    62
+    65
    ],
-   "note": "<p>Lucy McBath reported having bought FSNUY on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -4.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having bought FSNUY on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -4.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2882,7 +4030,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": 4.5,
+   "since": 5.0,
    "cmte": "None",
    "comp": [
     null,
@@ -2890,9 +4038,9 @@
     35,
     null,
     0,
-    64
+    60
    ],
-   "note": "<p>Lucy McBath reported having sold part of a position in GFS on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +4.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having sold part of a position in GFS on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +5.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -2923,48 +4071,7 @@
    "traded": "2026-11-25",
    "filed": "2026-12-22",
    "lag": 27,
-   "since": -5.1,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    59
-   ],
-   "note": "<p>Lucy McBath reported having bought XYZ on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -5.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "27 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "LHX",
-   "id": "20021826:LHX:Sell",
-   "name": "Rep. Grace Meng (D-NY)",
-   "score": 31,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-16",
-   "filed": "2026-12-16",
-   "lag": 30,
-   "since": 4.7,
+   "since": -4.7,
    "cmte": "None",
    "comp": [
     null,
@@ -2974,622 +4081,7 @@
     0,
     62
    ],
-   "note": "<p>Grace Meng reported having sold LHX on 2026-11-16. The filing is dated 2026-12-16, 30 days later. Held by a spouse. The stock has moved +4.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "30 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "CECO",
-   "id": "20038026:CECO:Sell",
-   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
-   "score": 31,
-   "action": "Sell",
-   "size": "$15k\u2013$50k",
-   "traded": "2026-11-12",
-   "filed": "2026-12-15",
-   "lag": 33,
-   "since": 13.0,
-   "cmte": "Direct",
-   "comp": [
-    24,
-    0,
-    100,
-    null,
-    0,
-    0
-   ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold CECO on 2026-11-12. The filing is dated 2026-12-15, 33 days later.  The stock has moved +13.0% since the trade date.</p><p><b>Committee link.</b> Currently sits on Armed Services, which this screen maps to Industrials.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.0%"
-    ],
-    [
-     "Filing lag",
-     "33 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "EOG",
-   "id": "20037987:EOG:Sell",
-   "name": "Rep. Carol D. Miller (R-WV)",
-   "score": 31,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-02",
-   "filed": "2026-12-07",
-   "lag": 35,
-   "since": -5.4,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    57
-   ],
-   "note": "<p>Carol D. Miller reported having sold part of a position in EOG on 2026-11-02. The filing is dated 2026-12-07, 35 days later. Held by a spouse. The stock has moved -5.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "35 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "AEE",
-   "id": "20038037:AEE:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 30,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 2.6,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    79
-   ],
-   "note": "<p>Dan Newhouse reported having bought AEE on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +2.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "AEIS",
-   "id": "20038037:AEIS:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 30,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 1.6,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    87
-   ],
-   "note": "<p>Dan Newhouse reported having bought AEIS on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +1.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "ETN",
-   "id": "20038037:ETN:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 30,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 2.5,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    80
-   ],
-   "note": "<p>Dan Newhouse reported having bought ETN on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +2.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "EVRG",
-   "id": "20038037:EVRG:Sell",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 2.4,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    81
-   ],
-   "note": "<p>Dan Newhouse reported having sold EVRG on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +2.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "QCOM",
-   "id": "20038037:QCOM:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 30,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 2.7,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    79
-   ],
-   "note": "<p>Dan Newhouse reported having bought QCOM on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +2.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "VMRK",
-   "id": "20038037:VMRK:Sell",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 1.6,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    87
-   ],
-   "note": "<p>Dan Newhouse reported having sold VMRK on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +1.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "CSCO",
-   "id": "20037952:CSCO:Sell",
-   "name": "Rep. Harriet M. Hageman (R-WY)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-24",
-   "filed": "2026-12-03",
-   "lag": 9,
-   "since": 45.7,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    33,
-    0
-   ],
-   "note": "<p>Harriet M. Hageman reported having sold part of a position in CSCO on 2026-11-24. The filing is dated 2026-12-03, 9 days later. Held by a spouse. The stock has moved +45.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "9 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "STT",
-   "id": "20036867:STT:Sell",
-   "name": "Rep. Jake Auchincloss (D-MA)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$50k\u2013$100k",
-   "traded": "2026-11-17",
-   "filed": "2026-12-10",
-   "lag": 23,
-   "since": -7.1,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    43
-   ],
-   "note": "<p>Jake Auchincloss reported having sold part of a position in STT on 2026-11-17. The filing is dated 2026-12-10, 23 days later. Held by a spouse. The stock has moved -7.1% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "23 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "CVS",
-   "id": "20037952:CVS:Sell",
-   "name": "Rep. Harriet M. Hageman (R-WY)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-09",
-   "filed": "2026-12-03",
-   "lag": 24,
-   "since": -6.7,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    46
-   ],
-   "note": "<p>Harriet M. Hageman reported having sold CVS on 2026-11-09. The filing is dated 2026-12-03, 24 days later. Held by a spouse. The stock has moved -6.7% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-09 $1k\u2013$15k; 2026-11-09 $15k\u2013$50k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "24 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "NVDA",
-   "id": "20038026:NVDA:Sell",
-   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$15k\u2013$50k",
-   "traded": "2026-11-20",
-   "filed": "2026-12-15",
-   "lag": 25,
-   "since": 8.0,
-   "cmte": "None",
-   "comp": [
-    24,
-    0,
-    35,
-    null,
-    67,
-    36
-   ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having sold part of a position in NVDA on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +8.0% since the trade date.</p><p><b>3 trades in this filing.</b> The latest is scored. 2026-11-20 $15k\u2013$50k; 2026-11-20 $1k\u2013$15k; 2026-11-13 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.0%"
-    ],
-    [
-     "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "3 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "VRTX",
-   "id": "20035340:VRTX:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": -6.0,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    52
-   ],
-   "note": "<p>William R. Keating reported having sold VRTX on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -6.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "AMD",
-   "id": "20035402:AMD:Buy",
-   "name": "Rep. Lucy McBath (D-GA)",
-   "score": 30,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-25",
-   "filed": "2026-12-22",
-   "lag": 27,
-   "since": 16.0,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    33,
-    0
-   ],
-   "note": "<p>Lucy McBath reported having bought AMD on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved +16.0% since the trade date.</p><p><b>7 trades in this filing.</b> The latest is scored. 2026-11-25 $1k\u2013$15k; 2026-11-12 $1k\u2013$15k; 2026-10-20 $1k\u2013$15k; 2026-09-16 $1k\u2013$15k; 2026-08-12 $1k\u2013$15k; 2026-07-22 $1k\u2013$15k; 2026-06-30 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "27 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "VYLR",
-   "id": "20035402:VYLR:Sell",
-   "name": "Rep. Lucy McBath (D-GA)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-25",
-   "filed": "2026-12-22",
-   "lag": 27,
-   "since": -6.0,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    52
-   ],
-   "note": "<p>Lucy McBath reported having sold part of a position in VYLR on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -6.0% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
+   "note": "<p>Lucy McBath reported having bought XYZ on 2026-11-25. The filing is dated 2026-12-22, 27 days later. Held by a spouse. The stock has moved -4.7% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
    "actionable": false,
    "facts": [
     [
@@ -3609,659 +4101,14 @@
      "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
     ]
    ]
-  },
-  {
-   "ticker": "AMAT",
-   "id": "20037985:AMAT:Sell",
-   "name": "Rep. Jared Moskowitz (D-FL)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-20",
-   "filed": "2026-12-21",
-   "lag": 31,
-   "since": -4.3,
-   "cmte": "None",
-   "comp": [
-    28,
-    0,
-    35,
-    null,
-    33,
-    66
-   ],
-   "note": "<p>Jared Moskowitz reported having sold AMAT on 2026-11-20. The filing is dated 2026-12-21, 31 days later. Held by a dependent child. The stock has moved -4.3% since the trade date.</p><p><b>2 trades in this filing.</b> The latest is scored. 2026-11-20 $1k\u2013$15k; 2026-11-06 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "31 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "MSFT",
-   "id": "20037940:MSFT:Buy",
-   "name": "Rep. Maria Elvira Salazar (R-FL)",
-   "score": 30,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-05",
-   "filed": "2026-12-08",
-   "lag": 33,
-   "since": -14.4,
-   "cmte": "None",
-   "comp": [
-    16,
-    0,
-    35,
-    null,
-    100,
-    0
-   ],
-   "note": "<p>Maria Elvira Salazar reported having bought MSFT on 2026-11-05. The filing is dated 2026-12-08, 33 days later.  The stock has moved -14.4% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "-0.9%"
-    ],
-    [
-     "Filing lag",
-     "33 days"
-    ],
-    [
-     "Members same way",
-     "4 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "CVX",
-   "id": "20037987:CVX:Sell",
-   "name": "Rep. Carol D. Miller (R-WV)",
-   "score": 30,
-   "action": "Sell",
-   "size": "$15k\u2013$50k",
-   "traded": "2026-11-02",
-   "filed": "2026-12-07",
-   "lag": 35,
-   "since": -6.3,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    49
-   ],
-   "note": "<p>Carol D. Miller reported having sold part of a position in CVX on 2026-11-02. The filing is dated 2026-12-07, 35 days later. Held by a spouse. The stock has moved -6.3% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "35 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "AVGO",
-   "id": "20035402:AVGO:Buy",
-   "name": "Rep. Lucy McBath (D-GA)",
-   "score": 30,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-06-30",
-   "filed": "2026-12-22",
-   "lag": 175,
-   "since": 3.6,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    67,
-    71
-   ],
-   "note": "<p>Lucy McBath reported having bought AVGO on 2026-06-30. The filing is dated 2026-12-22, 175 days later. Held by a spouse. The stock has moved +3.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "175 days"
-    ],
-    [
-     "Members same way",
-     "3 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ],
-   "flag": "Stale"
-  },
-  {
-   "ticker": "ACN",
-   "id": "20038037:ACN:Sell",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 29,
-   "action": "Sell",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": -3.6,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    71
-   ],
-   "note": "<p>Dan Newhouse reported having sold part of a position in ACN on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved -3.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "BKR",
-   "id": "20038037:BKR:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 29,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 3.8,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    70
-   ],
-   "note": "<p>Dan Newhouse reported having bought BKR on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +3.8% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "DECK",
-   "id": "20038037:DECK:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 29,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": -3.6,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    71
-   ],
-   "note": "<p>Dan Newhouse reported having bought DECK on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved -3.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "VRT",
-   "id": "20038037:VRT:Buy",
-   "name": "Rep. Dan Newhouse (R-WA)",
-   "score": 29,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-12-11",
-   "filed": "2026-12-18",
-   "lag": 7,
-   "since": 3.6,
-   "cmte": "None",
-   "comp": [
-    28,
-    13,
-    35,
-    null,
-    0,
-    71
-   ],
-   "note": "<p>Dan Newhouse reported having bought VRT on 2026-12-11. The filing is dated 2026-12-18, 7 days later. Held by a spouse. The stock has moved +3.6% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.9%"
-    ],
-    [
-     "Filing lag",
-     "7 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "PG",
-   "id": "20037960:PG:Buy",
-   "name": "Rep. Lloyd Doggett (D-TX)",
-   "score": 29,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-16",
-   "filed": "2026-12-04",
-   "lag": 18,
-   "since": 0.5,
-   "cmte": "None",
-   "comp": [
-    14,
-    0,
-    35,
-    null,
-    33,
-    96
-   ],
-   "note": "<p>Lloyd Doggett reported having bought PG on 2026-11-16. The filing is dated 2026-12-04, 18 days later.  The stock has moved +0.5% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "-1.4%"
-    ],
-    [
-     "Filing lag",
-     "18 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "ACN",
-   "id": "20038026:ACN:Buy",
-   "name": "Rep. Gilbert Ray Cisneros, Jr. (D-CA)",
-   "score": 29,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-20",
-   "filed": "2026-12-15",
-   "lag": 25,
-   "since": 4.2,
-   "cmte": "None",
-   "comp": [
-    24,
-    0,
-    35,
-    null,
-    33,
-    67
-   ],
-   "note": "<p>Gilbert Ray Cisneros, Jr. reported having bought ACN on 2026-11-20. The filing is dated 2026-12-15, 25 days later.  The stock has moved +4.2% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "+1.0%"
-    ],
-    [
-     "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "2 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "JPM",
-   "id": "20035340:JPM:Sell",
-   "name": "Rep. William R. Keating (D-MA)",
-   "score": 29,
-   "action": "Sell",
-   "size": "$15k\u2013$50k",
-   "traded": "2026-11-06",
-   "filed": "2026-12-01",
-   "lag": 25,
-   "since": -7.9,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    0,
-    36
-   ],
-   "note": "<p>William R. Keating reported having sold JPM on 2026-11-06. The filing is dated 2026-12-01, 25 days later.  The stock has moved -7.9% since the trade date.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "25 days"
-    ],
-    [
-     "Members same way",
-     "1 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ]
-  },
-  {
-   "ticker": "MSFT",
-   "id": "20035402:MSFT:Buy",
-   "name": "Rep. Lucy McBath (D-GA)",
-   "score": 29,
-   "action": "Buy",
-   "size": "$1k\u2013$15k",
-   "traded": "2026-11-12",
-   "filed": "2026-12-22",
-   "lag": 40,
-   "since": -12.3,
-   "cmte": "None",
-   "comp": [
-    null,
-    0,
-    35,
-    null,
-    100,
-    1
-   ],
-   "note": "<p>Lucy McBath reported having bought MSFT on 2026-11-12. The filing is dated 2026-12-22, 40 days later. Held by a spouse. The stock has moved -12.3% since the trade date.</p><p><b>8 trades in this filing.</b> The latest is scored. 2026-11-12 $1k\u2013$15k; 2026-10-20 $1k\u2013$15k; 2026-07-31 $1k\u2013$15k; 2026-07-22 $1k\u2013$15k; 2026-07-07 $1k\u2013$15k; 2026-07-07 $1k\u2013$15k; 2026-06-30 $1k\u2013$15k; 2026-06-30 $1k\u2013$15k.</p><p><b>Scored at a neutral 50, not measured:</b> the member's track record (fewer than 25 finished trades); position size (filings do not disclose the portfolio).</p>",
-   "actionable": false,
-   "facts": [
-    [
-     "Member alpha",
-     "n/a"
-    ],
-    [
-     "Filing lag",
-     "40 days"
-    ],
-    [
-     "Members same way",
-     "5 within 14d"
-    ],
-    [
-     "Filing",
-     "<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Official PDF</a>"
-    ]
-   ],
-   "flag": "Stale"
   }
  ],
- "leaderboard": [
-  [
-   "1",
-   "Rep. Cleo Fields",
-   "Financial Services",
-   "+5.3%",
-   "+3.5%",
-   "232",
-   "62%",
-   "20d"
-  ],
-  [
-   "2",
-   "Rep. Tim Moore",
-   "Budget",
-   "+5.0%",
-   "+3.2%",
-   "169",
-   "62%",
-   "26d"
-  ],
-  [
-   "3",
-   "Rep. Virginia Foxx",
-   "Education &amp; Workforce",
-   "+3.8%",
-   "+0.8%",
-   "38",
-   "66%",
-   "25d"
-  ],
-  [
-   "4",
-   "Rep. Byron Donalds",
-   "Financial Services",
-   "+3.7%",
-   "+5.4%",
-   "159",
-   "53%",
-   "33d"
-  ],
-  [
-   "5",
-   "Rep. Dwight Evans",
-   "Ways &amp; Means",
-   "+3.6%",
-   "-3.6%",
-   "30",
-   "73%",
-   "14d"
-  ],
-  [
-   "6",
-   "Rep. Thomas H. Kean, Jr.",
-   "Energy &amp; Commerce",
-   "+3.0%",
-   "+2.2%",
-   "115",
-   "60%",
-   "29d"
-  ],
-  [
-   "7",
-   "Rep. Rick Larsen",
-   "Transportation &amp; Infrastructure",
-   "+2.3%",
-   "+1.4%",
-   "35",
-   "54%",
-   "7d"
-  ],
-  [
-   "8",
-   "Rep. Dan Newhouse",
-   "Agriculture",
-   "+1.9%",
-   "-0.2%",
-   "110",
-   "51%",
-   "35d"
-  ],
-  [
-   "9",
-   "Rep. Jared Moskowitz",
-   "Foreign Affairs",
-   "+1.9%",
-   "+3.0%",
-   "188",
-   "47%",
-   "38d"
-  ],
-  [
-   "10",
-   "Rep. Greg Landsman",
-   "Energy &amp; Commerce",
-   "+1.7%",
-   "+1.0%",
-   "55",
-   "49%",
-   "12d"
-  ],
-  [
-   "11",
-   "Rep. Kelly Morrison",
-   "Small Business",
-   "+1.6%",
-   "+2.6%",
-   "65",
-   "58%",
-   "18d"
-  ],
-  [
-   "12",
-   "Rep. Josh Gottheimer",
-   "Financial Services",
-   "+1.3%",
-   "+1.3%",
-   "509",
-   "56%",
-   "27d"
-  ],
-  [
-   "13",
-   "Rep. Marjorie Taylor Greene",
-   "Unknown",
-   "+1.0%",
-   "+1.4%",
-   "268",
-   "47%",
-   "3d"
-  ],
-  [
-   "14",
-   "Rep. Gilbert Ray Cisneros, Jr.",
-   "Armed Services",
-   "+1.0%",
-   "+0.1%",
-   "1454",
-   "51%",
-   "25d"
-  ],
-  [
-   "15",
-   "Rep. Scott Franklin",
-   "Appropriations",
-   "+0.9%",
-   "+1.8%",
-   "88",
-   "47%",
-   "28d"
-  ]
- ],
- "leaderboard_note": "35 House members have at least 25 stock trades filed in the last 2 years whose 90 days are up; the top 15 are shown. <b>Alpha (disc.)</b> is the average return against SPY over 90 days for someone acting on the filing date. <b>Alpha (trade)</b> is the same from the trade date. A sale counts as right when the stock then lagged SPY. Every trade counts equally whatever its size, dividends are ignored, and 290 of 9612 trades are left out for want of a price, mostly companies since delisted or renamed. Past results, not a forecast.",
+ "leaderboard": [],
+ "leaderboard_note": "0 House members have at least 25 stock trades filed in the last 2 years whose 90 days are up; the top 0 are shown. <b>Alpha (disc.)</b> is the average return against SPY over 90 days for someone acting on the filing date. <b>Alpha (trade)</b> is the same from the trade date. A sale counts as right when the stock then lagged SPY. Every trade counts equally whatever its size, dividends are ignored, and 9622 of 9622 trades are left out for want of a price, mostly companies since delisted or renamed. Past results, not a forecast.",
  "funnel": {
   "filings": 1062,
   "paper": 148,
-  "paper_recent": 11,
+  "paper_recent": 10,
   "paper_members": [
    [
     "Harold Rogers",
@@ -4288,12 +4135,12 @@
   "unread_rows": 0,
   "recent_trades": 3318,
   "too_late": 2617,
-  "unpriced_rows": 10,
-  "matched": 489,
+  "unpriced_rows": 173,
+  "matched": 326,
   "shown": 100,
-  "finished": 9612,
-  "finished_priced": 9322,
-  "members_ranked": 35,
+  "finished": 9622,
+  "finished_priced": 0,
+  "members_ranked": 0,
   "recent_days": 30,
   "max_lag": 180,
   "amended_unmatched": 18,
@@ -4303,5 +4150,5 @@
   "impossible_dates": 6,
   "exchanges": 79
  },
- "generated_at": "2026-12-30T19:27:34.226419+00:00"
+ "generated_at": "2026-12-31T04:03:10.304465+00:00"
 }

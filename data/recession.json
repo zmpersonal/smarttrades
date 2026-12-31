@@ -34,13 +34,13 @@
  "uninversion": {
   "months_since": 27.8,
   "in_historical_window": false,
-  "score": 26.0,
+  "score": 25.8,
   "window": "6-12 months post un-inversion"
  },
  "composite": {
   "lead_score": 36.0,
   "stress_score": 10.4,
-  "divergence": 25.6,
+  "divergence": 25.5,
   "read": "Late cycle, unpriced. Conditions for a recession are in place and credit has not repriced. Historically the most dangerous configuration to be complacent in, and the least dramatic to look at.",
   "posture": "Reduce risk gradually. Nothing is broken yet. Credit early warning is active \u2014 see the flag.",
   "credit_early_warning": {
@@ -52,7 +52,7 @@
   },
   "lead_components": {
    "curve_probit": 17.6,
-   "uninversion_clock": 26.0,
+   "uninversion_clock": 25.8,
    "quality_dispersion": 95.9,
    "claims_trend": 0.0,
    "lei_trend": 50.0
@@ -3217,22 +3217,22 @@
  "curve": {
   "t10y3m": {
    "value": 0.6,
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   "t10y2y": {
-   "value": 0.22,
-   "date": "2026-12-29"
+   "value": 0.23,
+   "date": "2026-12-30"
   }
  },
  "as_of": {
   "hy": "2026-12-29",
   "bb": "2026-12-29",
   "ccc": "2026-12-29",
-  "t10y3m": "2026-12-29",
-  "t10y2y": "2026-12-29",
+  "t10y3m": "2026-12-30",
+  "t10y2y": "2026-12-30",
   "sahm": "2026-11-01",
   "nfci": "2026-12-25",
   "claims": "2026-12-19"
  },
- "generated_at": "2026-12-30T18:33:35.890238+00:00"
+ "generated_at": "2026-12-31T04:03:33.839503+00:00"
 }
