@@ -3,6 +3,15 @@
 Six screening engines behind one dashboard. Nightly GitHub Action runs the
 engines, writes `data/*.json`, posts Slack alerts, and publishes to Pages.
 
+**What is public is an allow-list.** The deploy job publishes only the files
+named in `scripts/build_site.py`. Boards and indicator code go to a private
+Supabase bucket (`scripts/private_store.py`), which members' pages read through
+`IWAuth.file()`. Never add a board or a `pine/` file to the public list. The
+store needs `supabaseUrl` and `supabaseKey` in `config.js` (both public) and the
+`SUPABASE_SECRET_KEY` Actions secret; without them the deploy fails on purpose.
+
+
+
 ```
 screeners.html              dashboard (fetches data/*.json, falls back to embedded sample)
 run_all.py                  orchestrator — cadence, per-engine isolation, Slack dispatch

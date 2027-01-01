@@ -3166,7 +3166,7 @@ async function loadEngine(k,s){
   // carried bare NaN tokens, the parse threw inside a shared Promise.all, and
   // every tab on the live site fell back to sample.
   let file=null, fileErr="";
-  try{ const r=await fetch(`data/${k}.json`,{cache:"no-store"});
+  try{ const r=await getFile(`data/${k}.json`);
        if(r.ok){ const txt=await r.text();
          try{ file=JSON.parse(txt); }catch(pe){ fileErr=`${k}.json is not valid JSON (${pe.message.slice(0,90)}).`; } }
        else fileErr=`${k}.json returned HTTP ${r.status}.`;
@@ -3236,9 +3236,13 @@ async function loadEngine(k,s){
     D.reason=`${k}.json is ${ago(D.fileAt)} — older than this engine's ${CADENCE_H[k]>36?"weekly":"daily"} cadence allows. The rows are real but not current.`;
 }
 
+// Members' files come through the login; the page opened on its own reads disk.
+const MEMBERS=typeof IWAuth!=="undefined"&&IWAuth.live;
+const getFile=p=>typeof IWAuth!=="undefined"?IWAuth.file(p):fetch(p,{cache:"no-store"});
+
 async function boot(){
   try{
-    const st=await fetch("data/status.json",{cache:"no-store"});
+    const st=await getFile("data/status.json");
     if(!st.ok) throw new Error(`status.json HTTP ${st.status}`);
     const s=await st.json();
     SRC.reachable=true; SRC.statusAt=s.updated_at;
@@ -3248,7 +3252,7 @@ async function boot(){
     try{
       const st2=s.engines?.details;
       if(st2&&st2.state==="ok"){
-        const d=await fetch("data/details.json",{cache:"no-store"});
+        const d=await getFile("data/details.json");
         if(d.ok){ const j=await d.json();
           DETAILS.state="live"; DETAILS.at=j.generated_at||st2.at;
           DETAILS.rows=j.details||{}; DETAILS.unavailable=j.unavailable||{};
@@ -3258,13 +3262,15 @@ async function boot(){
   }catch(err){
     // Cold-start demo only. Every tab is marked, every row is marked.
     SRC.reachable=false;
-    ORDER.forEach(k=>{const D=ENGINES[k].data; D.state="sample";
+    ORDER.forEach(k=>{const D=ENGINES[k].data; if(MEMBERS){D.state="failed";D.reason="Your data did not load. Refresh the page, or log in again.";D.detail=String(err);return;}
+      D.state="sample";
       D.reason="data/status.json could not be loaded, so this page is showing the embedded demo. None of these figures are real.";
       D.detail=String(err);});
   }
   const n=ORDER.filter(k=>["live","stale"].includes(ENGINES[k].data.state)).length;
   document.getElementById("railsrc").innerHTML = SRC.reachable
     ? `<b style="color:var(--txt)">${n} of ${ORDER.length} tabs</b> show data from a successful run. status.json updated ${utc(SRC.statusAt)} (${ago(SRC.statusAt)}).`
+    : MEMBERS ? `<b style="color:#FF8A95">Data did not load.</b> Refresh the page, or log in again.`
     : `<b style="color:#FF8A95">Demo mode.</b> No data files loaded — every figure is invented.`;
   buildNav(); buildTape(); render();
 }

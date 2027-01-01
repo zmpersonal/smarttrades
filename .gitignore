@@ -16,3 +16,4 @@ data/.universe_prices.pkl
 # same record and this is reproducible by re-warming. data/backtest/obs IS
 # committed, because those ARE the measurement.
 data/backtest_cache/
+_site/

@@ -3,7 +3,7 @@ data/home.json: the only data the public homepage reads.
 
 It holds what the page shows and nothing more. Names beyond the top three go
 out as a score and a move with no ticker, so "members only" is true of this
-file. (It is NOT yet true of data/darkpool.json, which is still public.)
+file. The full boards go to the private store (private_store.py) instead.
 """
 import json
 import re

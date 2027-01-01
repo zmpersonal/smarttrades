@@ -44,9 +44,9 @@
 <p class="sm">Education, not investment advice. Indicators describe current and past conditions. They don't predict what a market will do.</p></div></footer></div>
 <script>
 const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
-fetch("indicators.json").then(r=>r.json()).then(async list=>{
+IWAuth.file("indicators.json").then(r=>r.json()).then(async list=>{
   for(const i of list){
-    const code=(await (await fetch(i.file)).text()).trim(),a=el("article","","item two"),l=el("div"),r=el("div","","code");
+    const code=(await (await IWAuth.file(i.file)).text()).trim(),a=el("article","","item two"),l=el("div"),r=el("div","","code");
     const ol=el("ol");[`Open this chart in TradingView: ${i.chart}.`,"Open the Pine Editor and clear anything in it.","Paste the code and choose Add to chart."].forEach(s=>ol.append(el("li",s)));
     l.append(el("h2",i.name),el("p",i.about),el("p",i.note,"sm q"),ol);
     const h=el("header"),b=el("button","Copy code"),s=el("span","Pine Script, version 6","sm");s.setAttribute("role","status");

@@ -142,9 +142,19 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with: { ref: main, fetch-depth: 0 }
+      # Members' files go to the private store. Only the allow-list in
+      # build_site.py is published. If a private file turns out to be readable
+      # without a login this step fails and nothing new goes out.
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: python scripts/private_store.py
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      - run: python scripts/build_site.py
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
-        with: { path: . }
+        with: { path: _site }
       # GitHub's artifact listing can lag the upload: twice on 30 Dec 2026 this
       # step found "0 artifacts" seconds after one was accepted, and the site
       # stayed on old data. The artifact is fine, so wait and look again. Only
