@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 import pytest
+import requests
 
 from engines import capitol_board as cb
 from engines import capitol_flow as cf
@@ -69,6 +70,58 @@ def test_every_pdf_failing_raises_and_one_failing_is_retried(tmp_path, monkeypat
     monkeypatch.setattr(hp, "_safe_parse", lambda f: seen.append(f["doc"]) or ok)
     hp.load_filings(tmp_path, [2026], fetch=lambda u: _index(5))
     assert seen == ["2"], "parsed filings are kept; only the failure is fetched again"
+
+
+def test_new_year_without_an_index_is_not_an_outage(tmp_path, monkeypatch):
+    """1 Jan 2027: the 2027 index did not exist yet and the tab went down."""
+    monkeypatch.setattr(hp, "_safe_parse", lambda f: {"scanned": False, "trades": [], "unread": 0})
+
+    def fetch(url):
+        if "2027" in url:
+            r = requests.Response()
+            r.status_code = 404
+            raise requests.HTTPError("404", response=r)
+        return _index(2)
+    got = hp.load_filings(tmp_path, [2026, 2027], fetch=fetch, today=date(2027, 1, 1))
+    assert len(got) == 2
+    with pytest.raises(hp.NoFilingsYet):       # by February it is a real fault
+        hp.load_filings(tmp_path, [2026, 2027], fetch=fetch, today=date(2027, 2, 1))
+
+
+def test_failed_download_keeps_stored_prices(tmp_path):
+    """31 Dec 2026: one refused SPY download emptied the whole leaderboard."""
+    day, t = date(2026, 6, 1), date(2026, 12, 31)
+    store = cb.PriceStore(tmp_path / "p.json")
+    store.data = {"SPY": {"px": {day.isoformat(): 600.0}}}
+    store.put("SPY", None, {day: False}, t)
+    store.put("GONE", None, {day: False}, t)
+    assert store.get("SPY", day) == 600.0 and "dead" not in store.data["SPY"]
+    assert store.data["GONE"]["dead"] == "2026-12-31"
+    assert store.missing({"SPY": {day, t}, "GONE": {day}}, t) == ["SPY"]
+
+
+def test_news_is_left_alone_after_three_refusals(tmp_path, monkeypatch):
+    import numpy as np
+
+    import run_all
+    syms = [f"S{i}" for i in range(8)]
+    (tmp_path / "value.json").write_text(json.dumps({"rows": [{"ticker": s} for s in syms]}))
+    idx = pd.bdate_range("2023-01-02", periods=700)
+    c = 100 + np.sin(np.arange(700) / 9) * 5
+    px = pd.DataFrame({"open": c, "high": c + 1, "low": c - 1, "close": c, "volume": 1e6}, index=idx)
+    asked = []
+
+    def refuse(sym):
+        asked.append(sym)
+        raise run_all.free.NewsUnavailable("429")
+    monkeypatch.setattr(run_all, "DATA", tmp_path)
+    monkeypatch.setattr(run_all, "load_ohlcv", lambda s: {k: px for k in s})
+    monkeypatch.setattr(run_all, "load_fair_values", lambda s: {})
+    monkeypatch.setattr(run_all, "load_news", refuse)
+    out = run_all.run_details()
+    assert asked == syms[:3] and len(out["details"]) == 8
+    assert (out["news_source"]["refused"], out["news_source"]["not_asked"]) == (3, 5)
+    assert all(d["news_unavailable"] for d in out["details"].values()), "never reads as 'no news'"
 
 
 # ------------------------------------------------------------ the board

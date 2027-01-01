@@ -2910,7 +2910,7 @@ function tkDetail(sym,name,eng){
         <span class="why">This is "we could not ask", not "there is no news" — the two look identical on a page
         and mean opposite things, so nothing is listed rather than an empty panel that reads as quiet.
         ${DETAILS.news&&DETAILS.news.refused?`The feed refused ${DETAILS.news.refused} of
-        ${DETAILS.news.refused+DETAILS.news.reachable} symbols this run.`:""}</span></div>`
+        ${DETAILS.news.refused+DETAILS.news.reachable} symbols asked this run${DETAILS.news.not_asked?`, so the other ${DETAILS.news.not_asked} were not tried`:""}.`:""}</span></div>`
       :`<div class="news">
         ${[["Latest quarterly results and guidance","Filing / transcript","2d"],
            ["Sell-side estimate revisions since the print","Broker research","5d"],

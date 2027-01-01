@@ -2038,7 +2038,7 @@ def load_news(symbol: str, limit: int = 6) -> list[dict]:
 
     url = f"https://feeds.finance.yahoo.com/rss/2.0/headline?s={symbol}&region=US&lang=en-US"
     try:
-        root = ET.fromstring(_get(url).text)
+        root = ET.fromstring(_get(url, tries=2).text)
     except Exception as e:
         # RAISE rather than return []. The old version swallowed this and the
         # docstring warned it would "quietly return [] for every symbol" — and

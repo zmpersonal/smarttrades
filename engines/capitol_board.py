@@ -276,7 +276,7 @@ class PriceStore:
         out = []
         for sym, days in need.items():
             e = self.data.get(sym, {})
-            if e.get("dead") and (today - date.fromisoformat(e["dead"])).days < DEAD_RETRY_DAYS:
+            if sym != "SPY" and e.get("dead") and (today - date.fromisoformat(e["dead"])).days < DEAD_RETRY_DAYS:
                 continue
             if any(d.isoformat() not in e.get("px", {}) for d in days):
                 out.append(sym)
@@ -284,7 +284,11 @@ class PriceStore:
 
     def put(self, sym: str, series: pd.Series | None, days: dict[date, bool], today: date):
         if series is None or series.dropna().empty:
-            self.data[sym] = {"dead": today.isoformat(), "px": {}}
+            # A failed download says nothing about prices already stored. On
+            # 31 Dec 2026 one wiped SPY, and every ranking with it, for weeks.
+            # Only a symbol that has never had a price is left alone as dead.
+            if not any(p is not None for p in self.data.get(sym, {}).get("px", {}).values()):
+                self.data[sym] = {"dead": today.isoformat(), "px": {}}
             return
         self.data[sym] = {"px": {d.isoformat(): close_on(series, d, ended)
                                  for d, ended in sorted(days.items())}}
@@ -436,7 +440,7 @@ def run(cache_dir: Path, today: date | None = None, *, filings=None, roster=None
     cfg = cf.Config()
     if filings is None:
         years = range((today - timedelta(days=365 * cfg.alpha_window_years)).year, today.year + 1)
-        filings = house_ptr.load_filings(cache_dir, list(years))
+        filings = house_ptr.load_filings(cache_dir, list(years), today=today)
     roster = roster if roster is not None else load_roster(lambda u: free._get(u).json())
     listed = listed if listed is not None else set(free.ticker_titles())
     norm = norm or free.norm_symbol
@@ -463,6 +467,10 @@ def run(cache_dir: Path, today: date | None = None, *, filings=None, roster=None
     px = closes(sorted(set(want) | set(live) | {"SPY"}), start - timedelta(days=15))
     for sym in want:
         store.put(sym, px[sym] if sym in px else None, need[sym], today)
+    if done and not store.data.get("SPY", {}).get("px"):
+        # Nothing can be measured without the benchmark. Fail, and keep the
+        # last good board, rather than publish "0 members ranked".
+        raise RuntimeError("no SPY prices, so no member can be ranked")
     store.save()
 
     have = lambda r: all(store.get(s, d) is not None                # noqa: E731

@@ -33,9 +33,11 @@ import json
 import re
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from xml.etree import ElementTree as ET
+
+import requests
 
 INDEX_URL = "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{year}FD.zip"
 PDF_URL = "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{year}/{doc}.pdf"
@@ -74,7 +76,7 @@ def parse_index(content: bytes, year: int) -> list[dict]:
                     "district": g("StateDst"),
                     "filed": datetime.strptime(g("FilingDate"), "%m/%d/%Y").date().isoformat()})
     if not out:
-        raise RuntimeError(f"House index {year} parsed but holds no PTRs; "
+        raise NoFilingsYet(f"House index {year} parsed but holds no PTRs; "
                            "the file layout has changed")
     return out
 
@@ -198,7 +200,22 @@ def _safe_parse(filing: dict) -> dict:
         return {"error": f"{type(e).__name__}: {e}"[:160]}
 
 
-def load_filings(cache_dir: Path, years: list[int], fetch=None, workers: int = 4) -> list[dict]:
+class NoFilingsYet(RuntimeError):
+    """An index that is missing or holds no PTRs. Normal only in early January."""
+
+
+def _index(year: int, fetch) -> list[dict]:
+    try:
+        content = fetch(INDEX_URL.format(year=year))
+    except requests.HTTPError as e:
+        if e.response is not None and e.response.status_code == 404:
+            raise NoFilingsYet(f"the House has no {year} index (404)") from e
+        raise
+    return parse_index(content, year)
+
+
+def load_filings(cache_dir: Path, years: list[int], fetch=None, workers: int = 4,
+                 today: date | None = None) -> list[dict]:
     """
     Every PTR indexed for `years`, each with its parsed trades.
 
@@ -207,12 +224,24 @@ def load_filings(cache_dir: Path, years: list[int], fetch=None, workers: int = 4
     that failed is NOT cached and is retried next run; if every new one fails,
     or any year's index does, this raises. Fewer trades than there were must
     never look like a quiet week.
+
+    One exception: the Clerk does not post a year's index until there is
+    something in it, and on 1 January 2027 that 404 took the tab down. Until
+    the end of January the new year may be absent; late filings for the old
+    year keep arriving in the old year's index.
     """
     fetch = fetch or _fetch
+    today = today or date.today()
     cache_dir.mkdir(parents=True, exist_ok=True)
     out = []
     for year in years:
-        index = parse_index(fetch(INDEX_URL.format(year=year)), year)
+        try:
+            index = _index(year, fetch)
+        except NoFilingsYet as e:
+            if year == today.year and today.month == 1 and len(years) > 1:
+                print(f"  house {year}: {e}; expected this early in the year")
+                continue
+            raise
         path = cache_dir / f"filings-{year}.json"
         blob = json.loads(path.read_text()) if path.exists() else {}
         cache = blob.get("filings", {}) if blob.get("parser") == PARSER_VERSION else {}

@@ -410,6 +410,9 @@ def _aligned_series(cols: dict, digits: int = 2) -> dict:
     return out
 
 
+NEWS_GIVE_UP = 3       # refusals in a row before the news feed is left alone
+
+
 def run_details() -> dict:
     """
     Per-ticker detail pages: indicator panel and entry ladder for every symbol
@@ -432,7 +435,8 @@ def run_details() -> dict:
     ohlcv = load_ohlcv(sorted(symbols))
     fv = load_fair_values(sorted(symbols))
 
-    out, news_state = {}, {"reachable": 0, "refused": 0, "reason": None}
+    out, news_state = {}, {"reachable": 0, "refused": 0, "not_asked": 0, "reason": None}
+    refused_in_a_row = 0
     for sym in sorted(symbols):
         df = ohlcv.get(sym)
         if df is None or len(df) < 60:
@@ -457,13 +461,23 @@ def run_details() -> dict:
 
         # A refusal is not "no news". load_news raises so the two cannot be
         # confused, and the page shows which of them it is.
-        try:
-            news, news_err = load_news(sym), None
-            news_state["reachable"] += 1
-        except free.NewsUnavailable as e:
-            news, news_err = [], str(e)
-            news_state["refused"] += 1
-            news_state["reason"] = news_state["reason"] or str(e)
+        #
+        # The refusal is an IP block, so it is the same answer for every
+        # symbol. Waiting it out 69 times cost 35 of a 90-minute job.
+        if refused_in_a_row >= NEWS_GIVE_UP:
+            news, news_err = [], (f"not asked: the feed had just refused "
+                                  f"{NEWS_GIVE_UP} symbols in a row")
+            news_state["not_asked"] += 1
+        else:
+            try:
+                news, news_err = load_news(sym), None
+                news_state["reachable"] += 1
+                refused_in_a_row = 0
+            except free.NewsUnavailable as e:
+                news, news_err = [], str(e)
+                news_state["refused"] += 1
+                news_state["reason"] = news_state["reason"] or str(e)
+                refused_in_a_row += 1
 
         out[sym] = {
             "spot": spot,
