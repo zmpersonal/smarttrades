@@ -464,6 +464,7 @@
 "20038077":{"scanned":false,"trades":[{"type":"S","tx":"2026-12-14","status":"New","owner":"JT","code":"GS","ticker":"","asset":"Black Belt Energy Gas Dist Ala Gas 5.00% Due Oct 1, 2033 [GS]","amount":"$250,001 - $500,000"},{"type":"P","tx":"2026-12-14","status":"New","owner":"JT","code":"GS","ticker":"","asset":"Texas Mun Gas Acquisition & Supply 5.00% 01/01/2055 Gas Supply REV BDS Ser. 2024 [GS]","amount":"$250,001 - $500,000"}],"unread":0},
 "20038106":{"scanned":false,"trades":[{"type":"S","tx":"2026-12-11","status":"New","owner":"","code":"ST","ticker":"NVDA","asset":"NVIDIA Corporation - Common Stock (NVDA) [ST]","amount":"$1,001 - $15,000"}],"unread":0},
 "20038113":{"scanned":false,"trades":[{"type":"P","tx":"2026-12-21","status":"New","owner":"","code":"ST","ticker":"MPC","asset":"Marathon Petroleum Corporation Common Stock (MPC) [ST]","amount":"$1,001 - $15,000"}],"unread":0},
+"20038123":{"scanned":false,"trades":[{"type":"E","tx":"2026-12-15","status":"New","owner":"","code":"CS","ticker":"","asset":"2026 Promissory Note [CS]","amount":"$500,001 - $1,000,000"}],"unread":0},
 "8221321":{"scanned":true,"trades":[],"unread":0},
 "8221322":{"scanned":true,"trades":[],"unread":0},
 "8221326":{"scanned":true,"trades":[],"unread":0},

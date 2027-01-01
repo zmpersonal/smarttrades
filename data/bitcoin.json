@@ -1,25 +1,25 @@
 {
  "price": {
-  "close": 49853.6489930684,
+  "close": 49262.8546198422,
   "ath": 123523.768313852,
   "ath_date": "2025-10-05",
   "as_of": "2027-01-03",
-  "daily_close": 49853.6489930684,
-  "daily_as_of": "2026-12-30"
+  "daily_close": 49262.8546198422,
+  "daily_as_of": "2026-12-31"
  },
  "mvrv": {
-  "value": 1.0113413241473221,
+  "value": 0.9999745828576848,
   "kind": "aggregate MVRV (Coin Metrics)",
   "not": "STH-MVRV"
  },
  "engine": "bitcoin",
  "cycle": {
-  "days_since_halving": 985,
-  "cycle_pct": 67.4,
+  "days_since_halving": 986,
+  "cycle_pct": 67.5,
   "peak_day_post_halving": 533,
   "peak_timing_matched": true,
-  "days_since_peak": 452,
-  "drawdown": -0.5964,
+  "days_since_peak": 453,
+  "drawdown": -0.6012,
   "prior_drawdowns": [
    -0.86,
    -0.84,
@@ -33,7 +33,7 @@
   "next_halving": "2028-04-20",
   "alerts": [
    "Drawdown passed -50%, a prior-cycle trough zone.",
-   "452 days past peak, beyond the 383-day average."
+   "453 days past peak, beyond the 383-day average."
   ],
   "caveat": "n=3 completed cycles. Context for sizing, not a forecast."
  },
@@ -47,7 +47,7 @@
   "reason": "bull regime not confirmed \u2014 failing: price_above_band, band_rising, weeks_above_band, drawdown_shallow",
   "conditions_met": {
    "band_touch": true,
-   "sth_mvrv_at_or_below_1": false,
+   "sth_mvrv_at_or_below_1": true,
    "rsi_reset": false
   },
   "regime": {
@@ -59,18 +59,18 @@
     "drawdown_shallow": false
    },
    "band": [
-    63455,
-    69424
+    63401,
+    69395
    ],
-   "band_slope": -0.0437,
-   "drawdown": -0.5964
+   "band_slope": -0.0441,
+   "drawdown": -0.6012
   },
   "note": "Designed for dips within an established uptrend. Firing it in a markdown phase is how this rule fails."
  },
  "entry": {
   "status": "GATED",
   "regime_label": "bear",
-  "weekly_rsi": 32.4,
+  "weekly_rsi": 31.6,
   "daily": {
    "regime": "bear",
    "bands": {
@@ -78,11 +78,11 @@
     "overbought": 65,
     "mid": 45
    },
-   "rsi": 50.0,
+   "rsi": 48.3,
    "state": "neutral",
    "days_oversold": 0,
    "bullish_divergence": null,
-   "distance_to_oversold": 20.0
+   "distance_to_oversold": 18.3
   },
   "permission": {
    "weekly_regime_ok": false,
@@ -93,7 +93,7 @@
    "daily_oversold": false,
    "sustained": false,
    "bullish_divergence": false,
-   "sth_mvrv_at_or_below_1": false
+   "sth_mvrv_at_or_below_1": true
   },
   "note": "Weekly grants permission, daily pulls the trigger. Without the weekly gate the daily signal fires in downtrends."
  },
@@ -1562,7 +1562,7 @@
    47662,
    46324,
    49161,
-   49853
+   49262
   ],
   "rsi": [
    null,
@@ -2295,7 +2295,7 @@
    28.1,
    27.4,
    31.4,
-   32.4
+   31.6
   ],
   "sma20": [
    null,
@@ -3028,7 +3028,7 @@
    71714,
    70858,
    70073,
-   69424
+   69395
   ],
   "ema21": [
    14,
@@ -3761,12 +3761,11 @@
    68386,
    66381,
    64815,
-   63455
+   63401
   ]
  },
  "daily": {
   "t": [
-   "2025-12-31",
    "2026-01-01",
    "2026-01-02",
    "2026-01-03",
@@ -4130,10 +4129,10 @@
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "p": [
-   87517,
    88684,
    89940,
    90598,
@@ -4497,10 +4496,10 @@
    49161,
    48939,
    48052,
-   49854
+   49854,
+   49263
   ],
   "rsi": [
-   44.7,
    49.4,
    53.9,
    56.2,
@@ -4864,8 +4863,9 @@
    47.4,
    46.8,
    44.3,
-   50.0
+   50.0,
+   48.3
   ]
  },
- "generated_at": "2026-12-31T07:07:46.417716+00:00"
+ "generated_at": "2027-01-01T04:01:29.924912+00:00"
 }
