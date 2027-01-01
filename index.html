@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 <style>
-.hero{padding:52px 0 72px}
+.hero{padding-top:52px;padding-bottom:72px}
 .intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:72px;align-items:end;margin-bottom:48px}
 h1{font-size:50px;line-height:1.08;letter-spacing:-.028em}
 .intro>div>p{font-size:19px;margin-top:20px;max-width:52ch}
@@ -32,11 +32,12 @@ h1{font-size:50px;line-height:1.08;letter-spacing:-.028em}
 .list{padding:8px 24px 20px;display:flex;flex-direction:column}
 .list td,.list th{padding:11px 0;border-bottom:1px solid var(--rule);white-space:nowrap}
 .list td{color:var(--pale);font-size:16px}
-.list td:first-child{font-weight:600;color:#fff;width:72px}
+.list td:first-child{font-weight:600;color:#fff;padding-right:14px}
 .list td.n{max-width:0;width:100%;overflow:hidden;text-overflow:ellipsis;padding-right:14px;color:var(--soft)}
 .list td.r,.list th.r{padding-left:16px}
 .list .up{color:var(--up)}.list .dn{color:var(--dn)}
-.list tr.lock td:first-child{font-weight:400;color:var(--soft)}
+.list tr.lock td:first-child{font-weight:400;color:var(--soft);width:auto}
+.list tr.lock svg{width:13px;height:15px;margin-right:12px;vertical-align:-2px}
 .list button{margin-top:18px;width:100%}
 .days{padding:16px 24px 20px;border-top:1px solid var(--rule)}
 .days .cap{display:flex;justify-content:space-between;gap:16px;margin-bottom:10px}
@@ -54,6 +55,7 @@ h1{font-size:50px;line-height:1.08;letter-spacing:-.028em}
 .screens td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
 .screens td:last-child,.screens th:last-child{padding-right:0}
 .screens .r{white-space:nowrap}
+.screens .sc{width:220px;padding-right:28px}.screens .sc svg{display:block;width:190px;height:18px}
 
 .ind{border-top:1px solid var(--line)}
 .ind h2{margin-bottom:18px}.ind .btn{margin-top:28px}
@@ -62,7 +64,8 @@ h1{font-size:50px;line-height:1.08;letter-spacing:-.028em}
 .ind td:last-child,.ind th:last-child{padding-right:0}
 .ind tr:first-child th{border-bottom-color:var(--ink)}
 .ind td:first-child{font-weight:600;color:var(--ink)}
-.signs{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:40px}
+.ind .odd,.ind th:last-child{width:46%;padding-left:24px}.odd{color:var(--ink);font-weight:600}.odd{white-space:nowrap!important}.odd i{display:inline-block;width:calc(var(--p)*3%);height:12px;margin-right:10px;border-radius:0 2px 2px 0}
+.ind h3+.signs{margin-top:8px}.ind .signs{margin-top:40px}.signs{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:40px}
 .signs li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line)}
 
 .close .two{align-items:center}
@@ -80,10 +83,10 @@ dialog .msg{color:#A32632;margin-top:14px}dialog .msg:empty{display:none}
 .linkish{background:none;border:0;color:var(--link);font-weight:400;font-size:15px;min-height:44px;padding:0;text-decoration:underline;text-underline-offset:3px}
 .linkish:hover{background:none;color:var(--ink)}
 @media(max-width:900px){.intro{grid-template-columns:minmax(0,1fr);gap:32px}.bbody{grid-template-columns:minmax(0,1fr)}.plot{border-right:0;border-bottom:1px solid var(--rule)}}
-@media(max-width:600px){h1{font-size:36px}.hero{padding:28px 0 52px}.join .row{flex-direction:column}.plot,.list,.days,.bhead{padding-left:16px;padding-right:16px}
+@media(max-width:600px){h1{font-size:36px}.hero{padding-top:28px;padding-bottom:52px}.join .row{flex-direction:column}.plot,.list,.days,.bhead{padding-left:16px;padding-right:16px}
   #bars{gap:2px}.screens tr{display:grid;grid-template-columns:1fr auto;padding:14px 0;border-bottom:1px solid var(--line)}
-  .screens tr:first-child{display:none}.screens td{padding:0;border:0}.screens td:nth-child(2){grid-row:2;grid-column:1/-1;margin-top:4px}.screens td:nth-child(4){display:none}
-  .signs{grid-template-columns:1fr}.ind td,.ind th{white-space:normal}dialog{padding:28px 20px}}
+  .screens tr:first-child{display:none}.screens td{padding:0;border:0}.screens td:nth-child(2){grid-row:2;grid-column:1/-1;margin-top:4px}.screens td:nth-child(n+3){grid-row:auto}.screens .sc{width:auto;grid-column:1;margin-top:10px}.screens td:nth-child(4){grid-row:1;grid-column:2}.screens td:nth-child(5){grid-column:2;align-self:end;color:var(--quiet);font-size:14.5px}.screens td.sc:empty{display:block}
+  .odd i{width:calc(var(--p)*2.2%)}.list td,.list th{font-size:15px}.signs{grid-template-columns:1fr}.ind td,.ind th{white-space:normal}dialog{padding:28px 20px}}
 </style>
 </head>
 <body>
@@ -127,7 +130,7 @@ dialog .msg{color:#A32632;margin-top:14px}dialog .msg:empty{display:none}
 <section class="sec screens" id="screens"><div class="w">
   <h2>Nine screens, one login</h2>
   <p>Each screen applies fixed rules, then ranks what passes. You can open any stock to see why it's there.</p>
-  <table><tbody id="screenrows"><tr><th>Screen</th><th>What it looks for</th><th class="r">On the list now</th><th class="r">Updated</th></tr></tbody></table>
+  <table><tbody id="screenrows"><tr><th>Screen</th><th>What it looks for</th><th class="sc">Scores now, 0 to 100</th><th class="r">On the list</th><th class="r">Updated</th></tr></tbody></table>
 </div></section>
 
 <section class="sec ind" id="indicator"><div class="w two">
@@ -138,12 +141,12 @@ dialog .msg{color:#A32632;margin-top:14px}dialog .msg:empty{display:none}
   </div>
   <div>
     <h3>How often a drop of 10% or more followed within 60 sessions</h3>
-    <table><tbody><tr><th>State</th><th class="r">Signs on</th><th class="r">Drop followed</th></tr>
-      <tr><td>Calm</td><td class="r">0 to 2</td><td class="r">11%</td></tr>
-      <tr><td>Watch</td><td class="r">3 or 4</td><td class="r">18%</td></tr>
-      <tr><td>Pullback Possible</td><td class="r">5 or more</td><td class="r">23%</td></tr></tbody></table>
+    <table><tbody><tr><th>State</th><th class="r">Signs on</th><th>Drop followed</th></tr>
+      <tr><td>Calm</td><td class="r">0 to 2</td><td class="odd"><i style="--p:11;background:#1F7A4D"></i>11%</td></tr>
+      <tr><td>Watch</td><td class="r">3 or 4</td><td class="odd"><i style="--p:18;background:#C2620B"></i>18%</td></tr>
+      <tr><td>Pullback Possible</td><td class="r">5 or more</td><td class="odd"><i style="--p:23;background:#B23A32"></i>23%</td></tr></tbody></table>
     <p class="sm q" style="margin-top:14px">Tested on 2013 to 2026. Even at the highest level, most periods didn't lead to a 10% drop. It isn't a sell signal.</p>
-    <ul class="signs"><li>Below the 50-day average</li><li>Credit spreads rising</li><li>VIX above 20</li><li>Financial conditions tightening</li><li>Volatility rising</li><li>Yield curve inverted in the past year</li><li>More than 5% off the high</li><li>Jobless claims rising</li><li>Sharp jump in the VIX</li></ul>
+    <h3 style="margin-top:40px">The nine signs it counts</h3><ul class="signs"><li>Below the 50-day average</li><li>Credit spreads rising</li><li>VIX above 20</li><li>Financial conditions tightening</li><li>Volatility rising</li><li>Yield curve inverted in the past year</li><li>More than 5% off the high</li><li>Jobless claims rising</li><li>Sharp jump in the VIX</li></ul>
   </div>
 </div></section>
 
@@ -197,8 +200,8 @@ function plot(s){
   for(let q=lo;q<=top;q+=4){v.append(el("line",{x1:L,x2:R,y1:y(q),y2:y(q),stroke:"#2F3860"}));txt(L-10,y(q)+5,q,{"text-anchor":"end"})}
   v.append(el("line",{x1:x(0),x2:x(0),y1:T,y2:B,stroke:"#5A6698","stroke-dasharray":"2 4"}));
   for(const d of small?[-10,0,10]:[-15,-10,-5,0,5,10,15])
-    txt(x(d),B+20,(d>0?"+":d<0?"\u2212":"")+Math.abs(d)+"%"+(Math.abs(d)===15?(d>0?" or more":""):""),{"text-anchor":d===15?"end":"middle",...(d===15?{x:R}:{})});
-  txt(L,H-6,"Signal score against 20-day price move");
+    txt(x(d),B+20,(d>0?"+":d<0?"\u2212":"")+Math.abs(d)+"%",{"text-anchor":"middle"});
+  txt(L,H-6,small?"Score against 20-day price move":"Signal score against 20-day price move. Moves past 15% sit at the edge.");
   const boxes=[];
   s.rows.filter(r=>!r.t).forEach(r=>v.append(el("circle",{cx:x(r.d),cy:y(r.s),r:5,fill:"#8C9BD6","fill-opacity":.55,stroke:"#B5C0EC"})));
   s.rows.filter(r=>r.t).forEach(r=>{const a=x(r.d),b=y(r.s),left=a>R-80;let t=b+6;
@@ -210,7 +213,8 @@ function show(i){cur=i;const s=S[i],n=s.rows.length,named=s.rows.filter(r=>r.t),
   $("sum").innerHTML=`<b>${s.checked.toLocaleString("en-US")}</b> stocks checked, <b>${s.rising.toLocaleString("en-US")}</b> above their normal level, <b>${n}</b> passed every rule`;
   $("dayname").textContent=day(s.date,{weekday:"long",month:"long",day:"numeric",year:"numeric"});
   const row=(r,lock)=>{const t=document.createElement("tr");if(lock)t.className="lock";
-    t.append(cell(lock?"Hidden":r.t),cell(lock?"Members only":r.n,"n"),cell(r.s,"r"),cell(pct(r.d),"r "+(r.d>0?"up":r.d<0?"dn":"")));return t};
+    if(lock){const c=cell("Members only");c.colSpan=2;const g=el("svg",{viewBox:"0 0 13 15",fill:"none",stroke:"currentColor","stroke-width":1.5,"aria-hidden":"true"});g.append(el("rect",{x:1,y:6.5,width:11,height:7.5,rx:1.5}),el("path",{d:"M3.5 6.5V4a3 3 0 0 1 6 0v2.5"}));c.prepend(g);t.append(c)}else t.append(cell(r.t),cell(r.n,"n"));
+    t.append(cell(r.s,"r"),cell(pct(r.d),"r "+(r.d>0?"up":r.d<0?"dn":"")));return t};
   $("rows").replaceChildren(...named.map(r=>row(r)),...hid.slice(0,3).map(r=>row(r,1)));
   $("more").textContent=hid.length?`See all ${n} stocks free`:"Open the full radar free";
   [...$("bars").children].forEach((b,j)=>b.setAttribute("aria-pressed",j===i));plot(s)}
@@ -225,11 +229,14 @@ const SCREENS=[["darkpool","Dark Pool Radar","Unusual off-exchange activity that
  ["politicians","Capitol Flow","Stock trades disclosed by members of the U.S. House"],
  ["bitcoin","Bitcoin Cycle","Where Bitcoin sits in its four-year cycle"],
  ["recession","Recession Radar","Early warnings and current stress in the U.S. economy"]];
+const strip=q=>{const c=cell("","sc");if(!q)return c;const v=el("svg",{viewBox:"0 0 190 18",role:"img","aria-label":`Scores from ${Math.min(...q)} to ${Math.max(...q)}`});
+  v.append(el("line",{x1:0,x2:190,y1:9,y2:9,stroke:"#C5CBDB"}));const m=Math.max(...q);
+  q.forEach(s=>v.append(el("circle",{cx:5+s*1.8,cy:9,r:4.5,fill:"#2450B8","fill-opacity":.28})));v.append(el("circle",{cx:5+m*1.8,cy:9,r:4.5,fill:"#12162A"}));c.append(v);return c};
 const UNIT={politicians:"filings"};
 
 fetch("data/home.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   for(const[k,n,w]of SCREENS){const s=d.screens[k]||{},t=document.createElement("tr");
-    t.append(cell(n),cell(w),cell(s.n==null?(s.at?"Market reading":"Not available"):`${k==="politicians"&&s.n>=100?"Top ":""}${s.n} ${UNIT[k]||"stocks"}`,"r"),
+    t.append(cell(n),cell(w),strip(s.scores),cell(s.n==null?(s.at?"Market reading":"Not available"):`${k==="politicians"&&s.n>=100?"Top ":""}${s.n} ${UNIT[k]||"stocks"}`,"r"),
       cell(s.at?new Date(s.at).toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"America/New_York"}):"","r"));$("screenrows").append(t)}
   S=d.sessions;const m=Math.max(...S.map(s=>s.rows.length));
   $("bars").replaceChildren(...S.map((s,i)=>{const b=document.createElement("button");b.style.setProperty("--h",Math.max(4,s.rows.length/m*100)+"%");

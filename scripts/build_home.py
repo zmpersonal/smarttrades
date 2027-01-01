@@ -54,7 +54,8 @@ def build(data: Path = DATA) -> dict:
     for k in LISTS:
         if (data / f"{k}.json").exists():
             b = read(k)
-            screens[k] = {"n": len(b["rows"]), "at": b.get("generated_at")}
+            screens[k] = {"n": len(b["rows"]), "at": b.get("generated_at"),
+                          "scores": sorted((r["score"] for r in b["rows"]), reverse=True)}
     for k in ("bitcoin", "recession"):
         if (data / f"{k}.json").exists():
             screens[k] = {"at": read(k).get("generated_at")}
