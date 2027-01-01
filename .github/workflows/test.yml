@@ -18,12 +18,12 @@ jobs:
       - run: pip install -r requirements.txt pytest
       - run: python -m pytest tests -q
 
-      # index.html is edited by string replacement; a missing comma between row
+      # screeners.html is edited by string replacement; a missing comma between row
       # objects breaks the page silently. This parses it and renders every
       # engine view plus every ticker detail page.
       - uses: actions/setup-node@v4
         with: { node-version: "20" }
-      - run: node scripts/check_html.js index.html
+      - run: node scripts/check_html.js screeners.html
 
       # A test nobody reads is a test that does not run. check_html failed on
       # EVERY push for weeks — it demanded sample rows from two tabs that ship
@@ -51,5 +51,5 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           curl -s -X POST -H 'Content-type: application/json' \
-            --data "{\"text\":\":x: InvestorWatchHQ CI failed on ${SHA:0:8} — pytest or the index.html check. $RUN_URL\"}" \
+            --data "{\"text\":\":x: InvestorWatchHQ CI failed on ${SHA:0:8} — pytest or the screeners.html check. $RUN_URL\"}" \
             "$SLACK_WEBHOOK_URL"

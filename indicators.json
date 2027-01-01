@@ -1,0 +1,9 @@
+[
+  {
+    "name": "SPY Pullback State",
+    "file": "pine/spy-pullback-state.pine",
+    "chart": "Daily chart of SPY",
+    "about": "Counts nine warning signs, from volatility to credit, and marks the chart Calm, Watch or Pullback Possible. It also shows a three-month price range based on the VIX.",
+    "note": "It isn't a buy or sell signal. In testing on 2013 to 2026, about three in four Pullback Possible periods were not followed by a 10% drop."
+  }
+]

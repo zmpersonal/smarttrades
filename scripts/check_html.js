@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// Parses the <script> block in index.html and renders every engine's view.
-// index.html is edited by string replacement, and a missing comma between row
+// Parses the <script> block in screeners.html and renders every engine's view.
+// screeners.html is edited by string replacement, and a missing comma between row
 // objects has silently broken the page twice. This catches it in ~200ms.
 const fs = require("fs");
-const path = process.argv[2] || "index.html";
+const path = process.argv[2] || "screeners.html";
 if (!fs.existsSync(path)) process.exit(0);
 
 const html = fs.readFileSync(path, "utf8");

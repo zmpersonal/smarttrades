@@ -3,7 +3,7 @@ Financials screen — contract and gate tests.
 
 Written BEFORE the screen, so the dashboard contract breaks at test time rather
 than on screen. The value screen taught this: `run_screen` emitted
-{symbol, score, components} while index.html asked for {ticker, roic, fcfy...},
+{symbol, score, components} while screeners.html asked for {ticker, roic, fcfy...},
 and wiring them straight through would have rendered correctly-ranked blanks.
 """
 
@@ -40,8 +40,8 @@ def _populated() -> sc.Fundamentals:
 # ----------------------------------------------------------- contract
 
 def test_financial_dashboard_contract_is_satisfied():
-    html = (Path(sc.__file__).parent.parent / "index.html").read_text()
-    assert "financial:{" in html, "index.html has no financial engine block"
+    html = (Path(sc.__file__).parent.parent / "screeners.html").read_text()
+    assert "financial:{" in html, "screeners.html has no financial engine block"
 
     f = _populated()
     res = sc.score_financial(f)
@@ -61,7 +61,7 @@ def test_financial_dashboard_contract_is_satisfied():
 
 
 def test_financial_comps_labels_match_component_order():
-    html = (Path(sc.__file__).parent.parent / "index.html").read_text()
+    html = (Path(sc.__file__).parent.parent / "screeners.html").read_text()
     block = html[html.index("financial:{"):]
     labels = re.findall(r'"([^"]+)"', block[block.index("comps:["):block.index("]", block.index("comps:["))])
     assert len(labels) == len(da.COMPONENT_ORDER["financial"]) == 5
@@ -716,8 +716,8 @@ def test_financial_engine_is_wired_end_to_end():
     assert "financial" in run_all.ENGINES and "financial" in run_all.RUNNERS
     assert run_all.CADENCE["financial"] == "weekly"
     assert "financial" in run_all.MIN_SCORE
-    html = (run_all.ROOT / "index.html").read_text() if hasattr(run_all, "ROOT") \
-        else (run_all.DATA.parent / "index.html").read_text()
+    html = (run_all.ROOT / "screeners.html").read_text() if hasattr(run_all, "ROOT") \
+        else (run_all.DATA.parent / "screeners.html").read_text()
     assert '"financial"' in html.split("const ORDER=")[1].split(";")[0]
 
 
@@ -837,7 +837,7 @@ def test_failure_entries_carry_their_own_timestamp(tmp_path, monkeypatch):
 def test_dashboard_never_falls_back_to_sample_rows_silently():
     """The live boot path must not assign embedded rows to a tab whose run failed."""
     from pathlib import Path
-    html = (Path(__file__).resolve().parents[1] / "index.html").read_text()
+    html = (Path(__file__).resolve().parents[1] / "screeners.html").read_text()
     boot = html.split("async function loadEngine")[1].split("function srcBanner")[0]
     assert 'e.rows=[]' in boot, "table tabs must start empty in live mode"
     assert "SAMPLE — NOT REAL" in html and "samplerow" in html
@@ -1073,7 +1073,7 @@ def test_recession_series_is_the_whole_window_on_shared_dates():
 
 def test_custom_tabs_render_from_their_files_not_constants():
     from pathlib import Path
-    html = (Path(__file__).resolve().parents[1] / "index.html").read_text()
+    html = (Path(__file__).resolve().parents[1] / "screeners.html").read_text()
     assert "const RENDERER_UNWIRED={};" in html
     for fn in ("function renderCycleLive(e,d)", "function renderRecessionLive(e,d)"):
         assert fn in html
@@ -1090,7 +1090,7 @@ def test_darkpool_rows_satisfy_the_dashboard_contract():
     import re
     from pathlib import Path
     from engines import dashboard_adapter as da
-    html = (Path(__file__).resolve().parents[1] / "index.html").read_text()
+    html = (Path(__file__).resolve().parents[1] / "screeners.html").read_text()
     block = html.split("darkpool:{", 1)[1].split("rows:", 1)[0]
     keys = re.findall(r'\{k:"(\w+)"', block)
     comps = re.findall(r'comps:\[([^\]]*)\]', block)[0].count('"') // 2
@@ -1266,7 +1266,7 @@ def test_reit_dashboard_contract_is_satisfied():
     emits {symbol, components, gates_failed}; the tab asks for ticker, pffo,
     ffopay, affoy. Wiring them straight through renders correctly-ranked blanks.
     """
-    html = (Path(__file__).resolve().parents[1] / "index.html").read_text()
+    html = (Path(__file__).resolve().parents[1] / "screeners.html").read_text()
     block = html.split("reit:{", 1)[1].split("rows:", 1)[0]
     keys = re.findall(r'\{k:"(\w+)"', block)
     comps = re.findall(r'comps:\[([^\]]*)\]', block)[0].count('"') // 2
@@ -2104,6 +2104,6 @@ def test_the_omitted_component_renders_as_absent_not_as_zero():
     assert row["comp"][i] is None, "an unmeasured component must not publish a 0"
     assert all(v is not None for j, v in enumerate(row["comp"]) if j != i)
 
-    html = open("index.html").read()
+    html = open("screeners.html").read()
     assert "raw===null||raw===undefined" in html, \
         "the bar renderer must distinguish an absent component from a zero"

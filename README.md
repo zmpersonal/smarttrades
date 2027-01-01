@@ -4,7 +4,7 @@ Six screening engines behind one dashboard, refreshed nightly by GitHub Actions
 and published to GitHub Pages.
 
 ```
-index.html                     dashboard — opens standalone, no build step
+screeners.html                 dashboard — opens standalone, no build step
 run_all.py                     daily runner, writes data/*.json
 engines/
   finra_darkpool.py            off-exchange accumulation

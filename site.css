@@ -1,0 +1,55 @@
+/* Public pages and the indicators page. The dashboard keeps its own styles. */
+:root{--navy:#12162A;--panel:#191F38;--rule:#2F3860;--pale:#E9ECF5;--soft:#A3ACCB;
+  --ink:#12162A;--body:#3F475F;--quiet:#5F6780;--line:#D9DDE8;--wash:#F4F6FA;
+  --gold:#E3B45C;--up:#5CC79A;--dn:#F0858E;--link:#2450B8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:24px}
+body{font:400 17px/1.55 'IBM Plex Sans',system-ui,sans-serif;color:var(--body);background:#fff;-webkit-font-smoothing:antialiased}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}
+h1,h2,h3{color:var(--ink);font-weight:600;letter-spacing:-.018em;text-wrap:balance}
+h2{font-size:34px;line-height:1.18}h3{font-size:18px;letter-spacing:-.005em}
+p{max-width:62ch}a{color:var(--link);text-underline-offset:3px}
+.sm{font-size:14.5px;line-height:1.5}.q{color:var(--quiet)}
+.num,td.r,th.r{font-variant-numeric:tabular-nums}
+button,.btn{font:600 16px/1 inherit;font-family:inherit;min-height:48px;padding:0 22px;border-radius:4px;border:1px solid var(--ink);
+  background:var(--ink);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap}
+button:hover,.btn:hover{background:#2A3358}
+button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid #6C93F0;outline-offset:2px}
+input{font:400 17px/1 inherit;font-family:inherit;height:48px;width:100%;padding:0 14px;border:1px solid #8C94AC;border-radius:4px;background:#fff;color:var(--ink)}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:500;font-size:14px;color:var(--quiet)}
+td.r,th.r{text-align:right}
+
+.dark{background:var(--navy);color:var(--soft)}
+.dark h1,.dark h2,.dark h3{color:#fff}.dark a{color:var(--pale)}
+.dark .q,.dark th{color:var(--soft)}
+.dark button,.dark .btn{background:#fff;color:var(--ink);border-color:#fff}
+.dark button:hover,.dark .btn:hover{background:#D6DEF5;border-color:#D6DEF5}
+
+.top{display:flex;align-items:center;gap:30px;height:76px}
+.top .logo{display:flex;align-items:center;gap:12px;color:#fff;font-weight:600;font-size:18px;text-decoration:none;margin-right:auto}
+.top svg{height:25px;width:auto}
+.top nav{display:flex;gap:28px;align-items:center}
+.top nav a{font-size:16px;text-decoration:none;padding:12px 0}.top nav a:hover,.top nav a[aria-current]{color:#fff;text-decoration:underline}
+.dark .top button{min-height:42px;background:none;color:#fff;border-color:#5A6698;padding:0 18px}
+.dark .top button:hover{background:var(--panel);border-color:#fff}
+
+.sec{padding:88px 0}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+
+/* TradingView feature */
+.tv{background:var(--wash)}
+.tv .two{align-items:center;gap:56px}
+.tv h2{margin-bottom:16px}.tv .btn{margin:26px 0 14px}
+.tv img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;box-shadow:0 1px 2px #12162a14,0 16px 40px -12px #12162a33}
+.tv figcaption{margin-top:12px}
+
+footer{padding:44px 0 56px;border-top:1px solid var(--rule)}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-bottom:20px}
+footer nav a{font-size:15px;text-decoration:none;padding:8px 0}footer nav a:hover{text-decoration:underline}
+footer p{max-width:92ch}footer p+p{margin-top:10px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr);gap:40px}.sec{padding:60px 0}}
+@media(max-width:600px){.w{padding:0 20px}h2{font-size:28px}.top{gap:16px}.top nav{gap:16px}.top nav a.wide{display:none}
+  .tv img{height:300px;object-fit:cover;object-position:0 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

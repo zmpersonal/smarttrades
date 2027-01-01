@@ -259,7 +259,7 @@ def _board_delta(which, prev_rows, prev_at, scored, outcome) -> dict:
 
 def run_screener(which: str) -> dict:
     """
-    Emits rows in the shape index.html renders, not the raw scorer output.
+    Emits rows in the shape screeners.html renders, not the raw scorer output.
 
     Those two shapes have never matched: the scorer returns symbol/components/
     gates_failed and the dashboard asks for ticker/roic/fcfy/evp. Writing the
@@ -539,7 +539,7 @@ def run_bitcoin() -> dict:
             "ema21": [round(float(v)) if pd.notna(v) else None for v in ema21],
         },
         # Daily is the timing chart. It was drawn from a constant embedded in
-        # index.html and never emitted here at all.
+        # screeners.html and never emitted here at all.
         "daily": {"t": [d.strftime("%Y-%m-%d") for d in d365.index],
                   "p": [round(float(v)) for v in d365],
                   "rsi": [round(float(v), 1) if pd.notna(v) else None for v in d_rsi]},
@@ -771,6 +771,13 @@ def main() -> int:
         "updated_at": datetime.now(UTC).isoformat(),
         "engines": {k: merged[k] for k in ENGINES if k in merged},
     }))
+
+    # The homepage must never take the engines down with it.
+    try:
+        from scripts import build_home
+        build_home.build(DATA)
+    except Exception as e:
+        print(f"  [warn] home.json not rebuilt: {type(e).__name__}: {e}")
 
     # Stubs are an expected state during buildout and must not fail the job.
     # Genuine exceptions should, so a broken feed is noisy rather than silent.

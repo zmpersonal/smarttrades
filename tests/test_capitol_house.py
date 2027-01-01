@@ -209,5 +209,5 @@ def test_member_without_a_record_is_not_given_one(tmp_path):
 
 
 def test_live_page_never_carries_the_sample_note():
-    page = (Path(__file__).parents[1] / "index.html").read_text()
+    page = (Path(__file__).parents[1] / "screeners.html").read_text()
     assert 'note:file.leaderboard_note||""' in page

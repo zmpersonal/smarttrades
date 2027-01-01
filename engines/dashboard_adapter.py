@@ -1,5 +1,5 @@
 """
-Screener output -> the row shape index.html actually renders.
+Screener output -> the row shape screeners.html actually renders.
 
 These two halves have never met. `run_screen` emits
 `{symbol, score, components, gates_failed, ...}`; the dashboard's column
@@ -9,7 +9,7 @@ have produced a table of correctly-ranked blanks, and the obvious diagnosis
 would have been "the screener returned nothing".
 
 `test_dashboard_contract_is_satisfied` asserts every column key declared in
-index.html is produced here, so the contract breaks at test time rather than
+screeners.html is produced here, so the contract breaks at test time rather than
 on screen.
 """
 

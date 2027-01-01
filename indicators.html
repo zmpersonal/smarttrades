@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TradingView indicators | InvestorWatchHQ</title>
+<meta name="robots" content="noindex">
+<script src="config.js"></script>
+<script src="auth.js" data-members></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.lead{padding:44px 0 60px}.lead h1{font-size:42px;line-height:1.12;letter-spacing:-.024em;margin-bottom:14px}.lead p{font-size:19px}
+.item{padding:64px 0}.item+.item{border-top:1px solid var(--line)}
+.item h2{margin-bottom:14px}.item p+p{margin-top:12px}
+.item ol{margin:30px 0 0 1.25em}.item li{padding:5px 0 5px 6px}.item li::marker{color:var(--ink);font-weight:600}
+.code{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.code header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 12px 12px 20px;border-bottom:1px solid var(--line);background:var(--wash)}
+.code pre{font:400 14px/1.6 'IBM Plex Mono',monospace;color:var(--ink);padding:18px 20px;height:400px;overflow:auto;tab-size:4}
+@media(max-width:600px){.top nav a.wide{display:inline}.top .logo{font-size:0;gap:0}.lead h1{font-size:32px}.code pre{height:280px}}
+</style>
+</head>
+<body>
+<div class="dark">
+<header class="w top">
+  <a class="logo" href="screeners.html"><svg viewBox="189 405 906 424" fill="currentColor" aria-hidden="true"><path d="M318 405H441L315 829H189ZM466 405H558L593 610 712 405H802L870 569 964 405H1095L874 829H814V565L750 609V829H730V633L667 677V829H646V697L583 741V829H500L442 490Z"/></svg>InvestorWatchHQ</a>
+  <nav aria-label="Main"><a class="wide" href="screeners.html">Screeners</a><a class="wide" href="indicators.html" aria-current="page">Indicators</a><button data-logout>Log out</button></nav>
+</header>
+<section class="lead w"><h1>TradingView indicators</h1><p>Copy the code, paste it into TradingView's Pine Editor and add it to your chart. A free TradingView account is enough to start.</p></section>
+</div>
+<main class="w" id="list"></main>
+<section class="sec tv"><div class="w two">
+  <div><h2>Need a TradingView account?</h2>
+    <p>You need one to use these indicators. It's free to start, and a paid plan lets you put more indicators on one chart and set more alerts.</p>
+    <a class="btn" data-tv rel="sponsored noopener" target="_blank" href="https://www.tradingview.com/">Open TradingView</a>
+    <p class="sm q">We earn a commission if you buy a plan through this link. It costs you nothing extra.</p></div>
+  <figure><img src="img/tradingview.jpg" width="1565" height="670" loading="lazy" alt="TradingView showing a daily S&amp;P 500 chart beside a watchlist"><figcaption class="sm q">Chart by TradingView, at the December 31, 2026 close.</figcaption></figure>
+</div></section>
+<div class="dark"><footer><div class="w"><nav aria-label="Footer"><a href="legal.html#about">About</a><a href="legal.html#contact">Contact</a><a href="legal.html#earnings">Earnings disclaimer</a><a href="legal.html#terms">Terms</a><a href="legal.html#privacy">Privacy</a></nav>
+<p class="sm">Education, not investment advice. Indicators describe current and past conditions. They don't predict what a market will do.</p></div></footer></div>
+<script>
+const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+fetch("indicators.json").then(r=>r.json()).then(async list=>{
+  for(const i of list){
+    const code=(await (await fetch(i.file)).text()).trim(),a=el("article","","item two"),l=el("div"),r=el("div","","code");
+    const ol=el("ol");[`Open this chart in TradingView: ${i.chart}.`,"Open the Pine Editor and clear anything in it.","Paste the code and choose Add to chart."].forEach(s=>ol.append(el("li",s)));
+    l.append(el("h2",i.name),el("p",i.about),el("p",i.note,"sm q"),ol);
+    const h=el("header"),b=el("button","Copy code"),s=el("span","Pine Script, version 6","sm");s.setAttribute("role","status");
+    b.onclick=async()=>{try{await navigator.clipboard.writeText(code);s.textContent="Copied. Paste it into the Pine Editor."}catch{s.textContent="Copying was blocked. Select the code below instead."}};
+    const p=el("pre",code);p.tabIndex=0;p.setAttribute("aria-label",i.name+" code");h.append(s,b);r.append(h,p);a.append(l,r);document.getElementById("list").append(a)}
+}).catch(()=>document.getElementById("list").append(el("p","The indicators didn't load. Please refresh the page.","item")));
+</script>
+</body>
+</html>

@@ -3029,7 +3029,7 @@ def test_ev_count_guard_never_caught_its_own_case():
 def test_dashboard_contract_is_satisfied():
     """
     The two halves have never met. `run_screen` emits
-    {symbol, score, components, gates_failed}; index.html's column definitions
+    {symbol, score, components, gates_failed}; screeners.html's column definitions
     ask for {ticker, roic, fcfy, ev, evp, impl, act, gap, up} plus comp, note
     and facts. Wiring the pipeline straight through would have produced a table
     of correctly-ranked BLANKS, and the obvious diagnosis would have been "the
@@ -3041,7 +3041,7 @@ def test_dashboard_contract_is_satisfied():
     from pathlib import Path
     from engines import dashboard_adapter as da
 
-    html = (Path(sc.__file__).parent.parent / "index.html").read_text()
+    html = (Path(sc.__file__).parent.parent / "screeners.html").read_text()
 
     f = sc.Fundamentals(
         symbol="MSFT", name="Microsoft", roic_5y=28.0, roic_ttm=27.0, wacc=9.0,
@@ -3546,7 +3546,7 @@ def test_scope_paragraph_covers_every_excluded_bloc():
     count, and they are excluded for a DIFFERENT reason.
     """
     from pathlib import Path
-    html = (Path(sc.__file__).parent.parent / "index.html").read_text()
+    html = (Path(sc.__file__).parent.parent / "screeners.html").read_text()
     block = html[html.index("value:{"):]
     scope = block[block.index("scope:"):block.index("method:")]
     assert "131" in scope and "176" in scope, "a bloc is claimed without evidence"
@@ -3556,7 +3556,7 @@ def test_scope_paragraph_covers_every_excluded_bloc():
 def test_funnel_is_on_the_page_not_only_in_the_json():
     """27 rows means nothing without 1,500 considered and 1,405 built."""
     from pathlib import Path
-    html = (Path(sc.__file__).parent.parent / "index.html").read_text()
+    html = (Path(sc.__file__).parent.parent / "screeners.html").read_text()
     assert "e.funnel" in html
     for k in ("universe", "built", "data_gated", "business_gated", "passed"):
         assert f"funnel.{k}" in html, f"{k} not rendered"

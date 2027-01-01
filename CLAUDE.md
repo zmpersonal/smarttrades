@@ -4,7 +4,7 @@ Six screening engines behind one dashboard. Nightly GitHub Action runs the
 engines, writes `data/*.json`, posts Slack alerts, and publishes to Pages.
 
 ```
-index.html                  dashboard (fetches data/*.json, falls back to embedded sample)
+screeners.html              dashboard (fetches data/*.json, falls back to embedded sample)
 run_all.py                  orchestrator — cadence, per-engine isolation, Slack dispatch
 alerts.py                   Slack: transition-only BTC alerts + biweekly digest
 engines/
@@ -2173,7 +2173,7 @@ from every table tab; `financial` and `reit` legitimately ship none, because
 live mode discards embedded rows anyway and an empty demo table is this
 project's stated preference over invented figures attached to real tickers.
 The check now validates the rows that exist rather than requiring rows to
-exist. Run `node scripts/check_html.js index.html` before pushing — the test
+exist. Run `node scripts/check_html.js screeners.html` before pushing — the test
 workflow does, and `python -m pytest` alone will not catch a UI regression.
 
 **Politician names in sample data are fictional, deliberately.** Attaching
@@ -2202,7 +2202,7 @@ wrong way look spectacular and are fiction.
 - Data loaders in `run_all.py` are intentionally `NotImplementedError` stubs.
   Do not replace one with a plausible-looking default; an unwired loader that
   raises is better than one that silently returns wrong numbers.
-- `index.html` is a single file with no build step. Keep it that way unless
+- `screeners.html` is a single file with no build step. Keep it that way unless
   asked. **`localStorage` is now used, which reverses the earlier "No
   localStorage" rule** — deliberately, on instruction, and only for the
   watchlist and the compare slate. See "Watchlist and Compare" below for what

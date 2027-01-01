@@ -27,7 +27,7 @@ the gates come from the thesis, not the other way round.
   `score_<name>() -> dict` including a `components` key.
 - Register in `run_all.py`: a runner, a `CADENCE` entry, and any new loader as
   an explicit `NotImplementedError` stub.
-- Add to `ENGINES` in `index.html` with a distinct accent hex, column
+- Add to `ENGINES` in `screeners.html` with a distinct accent hex, column
   definitions, and a `comps` list matching the component keys.
 - Add to `ORDER` and the tape `why` map. Check the tape grid column count still
   matches the number of engines.
@@ -40,10 +40,10 @@ the gates come from the thesis, not the other way round.
 ## Verify before reporting done
 
 ```bash
-node -e "const fs=require('fs');const s=fs.readFileSync('index.html','utf8').match(/<script>([\s\S]*?)<\/script>/)[1];new Function(s);console.log('JS OK')"
+node -e "const fs=require('fs');const s=fs.readFileSync('screeners.html','utf8').match(/<script>([\s\S]*?)<\/script>/)[1];new Function(s);console.log('JS OK')"
 python -c "import ast;ast.parse(open('engines/<name>.py').read());print('OK')"
 python run_all.py --only <name> --force
 ```
 
-The JS check matters: `index.html` is edited by string replacement and a
+The JS check matters: `screeners.html` is edited by string replacement and a
 missing comma between row objects has broken it before.

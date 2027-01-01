@@ -1,0 +1,95 @@
+//@version=6
+// SPY Pullback State by InvestorWatchHQ.com: a watch state and a 3-month range. It is NOT a buy or sell signal.
+// 9 warning signs score 0-9. Calm 0-2, Watch 3-4, Pullback Possible 5+. Bands were set on 1994-2012 and tested on 2013-2026.
+// Test results, 2013-2026: chance of a 10%+ drop within 60 sessions was 11% in Calm, 18% in Watch, 23% in Pullback Possible.
+// About 3 in 4 Pullback Possible episodes were NOT followed by a 10%+ drop.
+// Use on a DAILY chart of AMEX:SPY. Readings are final at the close.
+indicator("SPY Pullback State", shorttitle = "SPY State", overlay = true, max_labels_count = 200)
+
+showBg    = input.bool(true, "Shade background by state")
+showTable = input.bool(true, "Show status table")
+
+// Outside data. A missing feed scores 0 and shows a warning.
+float vix  = request.security("CBOE:VIX", "D", close, lookahead = barmerge.lookahead_off, ignore_invalid_symbol = true)
+float baa  = request.security("FRED:BAA10Y", "D", close, lookahead = barmerge.lookahead_off, ignore_invalid_symbol = true)
+float curv = request.security("FRED:T10Y3M", "D", close, lookahead = barmerge.lookahead_off, ignore_invalid_symbol = true)
+float nfCh = request.security("FRED:NFCI", "W", close - close[4], lookahead = barmerge.lookahead_off, ignore_invalid_symbol = true)
+bool  clm  = request.security("FRED:ICSA", "W", ta.sma(close, 4) > ta.lowest(ta.sma(close, 4), 26) * 1.10, lookahead = barmerge.lookahead_off, ignore_invalid_symbol = true)
+float icsa = request.security("FRED:ICSA", "W", close, lookahead = barmerge.lookahead_off, ignore_invalid_symbol = true)
+bool feedsOk = not na(vix) and not na(baa) and not na(curv) and not na(nfCh) and not na(icsa)
+
+// Market signs
+float ret = close / close[1] - 1
+float hi252 = ta.highest(high, 252)
+bool s1 = close < ta.sma(close, 50)
+bool s2 = not na(vix) and vix > 20
+bool s3 = ta.stdev(ret, 20) > ta.stdev(ret, 60)
+bool s4 = close / hi252 - 1 < -0.05
+bool s5 = not na(vix) and not na(vix[5]) and vix / vix[5] - 1 >= 0.20
+
+// Macro signs
+float baaCh = baa - baa[20]
+bool s6 = not na(baaCh) and baaCh >= 0.10
+bool s7 = not na(nfCh) and nfCh >= 0.05
+var int sinceInv = 100000
+sinceInv := not na(curv) and curv < 0 ? 0 : sinceInv + 1
+bool s8 = sinceInv < 250
+bool s9 = clm
+
+int score = (s1 ? 1 : 0) + (s2 ? 1 : 0) + (s3 ? 1 : 0) + (s4 ? 1 : 0) + (s5 ? 1 : 0) + (s6 ? 1 : 0) + (s7 ? 1 : 0) + (s8 ? 1 : 0) + (s9 ? 1 : 0)
+int state = score >= 5 ? 2 : score >= 3 ? 1 : 0
+
+// 3-month range from VIX. Multipliers fitted on 1994-2012 and then frozen.
+float sigma = na(vix) ? na : vix / 100 * math.sqrt(60.0 / 252.0)
+float rangeLo = close * (1 - 0.792 * sigma)
+float rangeHi = close * (1 + 1.082 * sigma)
+float dipTyp  = close * (1 - 0.447 * sigma)
+float dipBad  = close * (1 - 1.339 * sigma)
+
+color calmCol = color.new(#1f7a4d, 0)
+color watchCol = color.new(#c2620b, 0)
+color pullCol = color.new(#b23a32, 0)
+color stCol = state == 2 ? pullCol : state == 1 ? watchCol : calmCol
+string stTxt = state == 2 ? "PULLBACK POSSIBLE" : state == 1 ? "WATCH" : "CALM"
+
+bgcolor(showBg and state == 2 ? color.new(#b23a32, 88) : showBg and state == 1 ? color.new(#c2620b, 93) : na, title = "State background")
+plot(score, "Score (0-9)", display = display.data_window)
+plot(rangeLo, "3-month range low", display = display.data_window)
+plot(rangeHi, "3-month range high", display = display.data_window)
+plot(dipBad, "Bad-case dip", display = display.data_window)
+
+bool toPull = barstate.isconfirmed and bar_index > 0 and state == 2 and state[1] != 2
+bool toWatch = barstate.isconfirmed and bar_index > 0 and state == 1 and state[1] == 0
+bool toCalm = barstate.isconfirmed and bar_index > 0 and state == 0 and state[1] != 0
+alertcondition(toPull, "SPY: Pullback Possible", "SPY state is now PULLBACK POSSIBLE. Look closer. This is not a sell signal.")
+alertcondition(toWatch, "SPY: Watch", "SPY state moved from Calm to WATCH.")
+alertcondition(toCalm, "SPY: Calm", "SPY state is back to CALM.")
+
+f_row(table t, int r, string name, bool on) =>
+    table.cell(t, 0, r, name, text_color = chart.fg_color, bgcolor = color.new(color.gray, 85), text_size = size.small)
+    table.cell(t, 1, r, on ? "ON" : "-", text_color = on ? color.white : chart.fg_color, bgcolor = on ? color.new(#c2620b, 0) : color.new(color.gray, 85), text_size = size.small)
+
+var table tbl = table.new(position.top_right, 2, 15, border_width = 1)
+if showTable and barstate.islast
+    color bgc = color.new(color.gray, 85)
+    table.cell(tbl, 0, 0, "State (" + str.tostring(score) + " of 9)", text_color = chart.fg_color, bgcolor = bgc)
+    table.cell(tbl, 1, 0, stTxt, text_color = color.white, bgcolor = stCol)
+    table.cell(tbl, 0, 1, "3-mo range", text_color = chart.fg_color, bgcolor = bgc)
+    table.cell(tbl, 1, 1, str.tostring(rangeLo, "#") + " to " + str.tostring(rangeHi, "#"), text_color = chart.fg_color, bgcolor = bgc)
+    table.cell(tbl, 0, 2, "Typical dip / bad dip", text_color = chart.fg_color, bgcolor = bgc)
+    table.cell(tbl, 1, 2, str.tostring(dipTyp, "#") + " / " + str.tostring(dipBad, "#"), text_color = chart.fg_color, bgcolor = bgc)
+    f_row(tbl, 3, "Below 50-day", s1)
+    f_row(tbl, 4, "VIX above 20", s2)
+    f_row(tbl, 5, "Volatility rising", s3)
+    f_row(tbl, 6, "5%+ off high", s4)
+    f_row(tbl, 7, "VIX jump", s5)
+    f_row(tbl, 8, "Credit spread rising", s6)
+    f_row(tbl, 9, "Fin conditions tightening", s7)
+    f_row(tbl, 10, "Curve inverted last 250d", s8)
+    f_row(tbl, 11, "Jobless claims rising", s9)
+    if not feedsOk
+        table.cell(tbl, 0, 12, "Warning", text_color = color.white, bgcolor = pullCol)
+        table.cell(tbl, 1, 12, "Outside data missing", text_color = color.white, bgcolor = pullCol)
+    if timeframe.period != "D"
+        table.cell(tbl, 0, 13, "Warning", text_color = color.white, bgcolor = pullCol)
+        table.cell(tbl, 1, 13, "Use a 1D chart", text_color = color.white, bgcolor = pullCol)
