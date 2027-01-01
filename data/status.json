@@ -1,9 +1,10 @@
 {
- "updated_at": "2027-01-01T04:01:46.498661+00:00",
+ "updated_at": "2027-01-01T07:30:20.489300+00:00",
  "engines": {
   "darkpool": {
    "state": "ok",
-   "at": "2027-01-01T04:01:28.662964+00:00"
+   "at": "2027-01-01T04:01:28.662964+00:00",
+   "carried": true
   },
   "dividend": {
    "state": "ok",
@@ -33,20 +34,23 @@
   "politicians": {
    "state": "error",
    "detail": "Traceback (most recent call last):\n  File \"/home/runner/work/smarttrades/smarttrades/run_all.py\", line 704, in main\n    write(name, RUNNERS[name]())\n                ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/smarttrades/smarttrades/run_all.py\", line 358, in run_politicians\n    return capitol_board.run(DATA / \"ptr\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2027FD.zip\n",
-   "at": "2027-01-01T04:01:29.113595+00:00"
+   "at": "2027-01-01T04:01:29.113595+00:00",
+   "carried": true
   },
   "bitcoin": {
    "state": "ok",
-   "at": "2027-01-01T04:01:29.928772+00:00"
+   "at": "2027-01-01T07:30:20.484769+00:00"
   },
   "recession": {
    "state": "ok",
-   "at": "2027-01-01T04:01:45.205385+00:00"
+   "at": "2027-01-01T04:01:45.205385+00:00",
+   "carried": true
   },
   "details": {
    "state": "error",
    "detail": "Traceback (most recent call last):\n  File \"/home/runner/work/smarttrades/smarttrades/run_all.py\", line 704, in main\n    write(name, RUNNERS[name]())\n                ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/smarttrades/smarttrades/run_all.py\", line 432, in run_details\n    ohlcv = load_ohlcv(sorted(symbols))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: every one of 81 symbols failed \u2014 source is down, not a data gap\n",
-   "at": "2027-01-01T04:01:46.418402+00:00"
+   "at": "2027-01-01T04:01:46.418402+00:00",
+   "carried": true
   }
  }
 }
