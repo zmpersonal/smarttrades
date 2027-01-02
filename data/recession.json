@@ -32,13 +32,13 @@
   "score": 0.0
  },
  "uninversion": {
-  "months_since": 27.8,
+  "months_since": 27.9,
   "in_historical_window": false,
-  "score": 25.7,
+  "score": 25.6,
   "window": "6-12 months post un-inversion"
  },
  "composite": {
-  "lead_score": 35.4,
+  "lead_score": 35.3,
   "stress_score": 12.8,
   "divergence": 22.5,
   "read": "Late cycle, unpriced. Conditions for a recession are in place and credit has not repriced. Historically the most dangerous configuration to be complacent in, and the least dramatic to look at.",
@@ -52,7 +52,7 @@
   },
   "lead_components": {
    "curve_probit": 15.1,
-   "uninversion_clock": 25.7,
+   "uninversion_clock": 25.6,
    "quality_dispersion": 96.9,
    "claims_trend": 0.0,
    "lei_trend": 50.0
@@ -3234,5 +3234,5 @@
   "nfci": "2026-12-25",
   "claims": "2026-12-26"
  },
- "generated_at": "2027-01-01T04:01:45.202675+00:00"
+ "generated_at": "2027-01-02T03:50:54.016380+00:00"
 }

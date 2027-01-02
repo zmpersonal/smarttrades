@@ -2,6 +2,46 @@
  "engine": "darkpool",
  "rows": [
   {
+   "ticker": "HBM",
+   "name": "Hudbay Minerals Inc.",
+   "score": 68,
+   "dpi": 58.8,
+   "dpiz": 1.72,
+   "oe": 32.6,
+   "rvol": 2.76,
+   "coil": 24,
+   "drift": 4.6,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    75,
+    70,
+    null,
+    95,
+    24,
+    73
+   ],
+   "note": "<p>DPI 58.8% over five sessions (z 1.72), off-exchange share 32.6%, relative volume 2.76x, range coil 24.0, 20-day move 4.6%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$84M"
+    ],
+    [
+     "DPI z",
+     "1.72"
+    ],
+    [
+     "Off-exchange share",
+     "32.6%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
    "ticker": "FIX",
    "name": "COMFORT SYSTEMS USA INC",
    "score": 68,
@@ -162,6 +202,86 @@
    ]
   },
   {
+   "ticker": "AA",
+   "name": "Alcoa Corp",
+   "score": 63,
+   "dpi": 57.4,
+   "dpiz": 1.53,
+   "oe": 41.5,
+   "rvol": 1.45,
+   "coil": 6,
+   "drift": -5.2,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    72,
+    80,
+    null,
+    67,
+    6,
+    69
+   ],
+   "note": "<p>DPI 57.4% over five sessions (z 1.53), off-exchange share 41.5%, relative volume 1.45x, range coil 6.0, 20-day move -5.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$155M"
+    ],
+    [
+     "DPI z",
+     "1.53"
+    ],
+    [
+     "Off-exchange share",
+     "41.5%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "GTLB",
+   "name": "Gitlab Inc.",
+   "score": 63,
+   "dpi": 63.0,
+   "dpiz": 2.99,
+   "oe": 39.9,
+   "rvol": 0.58,
+   "coil": 9,
+   "drift": 1.2,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    87,
+    65,
+    null,
+    42,
+    9,
+    93
+   ],
+   "note": "<p>DPI 63.0% over five sessions (z 2.99), off-exchange share 39.9%, relative volume 0.58x, range coil 9.0, 20-day move 1.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$162M"
+    ],
+    [
+     "DPI z",
+     "2.99"
+    ],
+    [
+     "Off-exchange share",
+     "39.9%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
    "ticker": "BTZ",
    "name": "BLACKROCK CREDIT ALLOCATION INCOME TRUST",
    "score": 63,
@@ -202,38 +322,78 @@
    ]
   },
   {
-   "ticker": "AA",
-   "name": "Alcoa Corp",
+   "ticker": "INSP",
+   "name": "Inspire Medical Systems, Inc.",
    "score": 63,
-   "dpi": 57.4,
-   "dpiz": 1.53,
-   "oe": 41.5,
-   "rvol": 1.45,
-   "coil": 6,
-   "drift": -5.2,
+   "dpi": 83.9,
+   "dpiz": 1.96,
+   "oe": 46.0,
+   "rvol": 1.13,
+   "coil": 0,
+   "drift": -2.7,
    "si": null,
    "state": "Accumulation",
    "comp": [
-    72,
-    80,
+    77,
+    77,
     null,
-    67,
-    6,
-    69
+    54,
+    0,
+    84
    ],
-   "note": "<p>DPI 57.4% over five sessions (z 1.53), off-exchange share 41.5%, relative volume 1.45x, range coil 6.0, 20-day move -5.2%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 83.9% over five sessions (z 1.96), off-exchange share 46.0%, relative volume 1.13x, range coil 0.0, 20-day move -2.7%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$155M"
+     "$33M"
     ],
     [
      "DPI z",
-     "1.53"
+     "1.96"
     ],
     [
      "Off-exchange share",
-     "41.5%"
+     "46.0%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "KNF",
+   "name": "Knife River Corp",
+   "score": 62,
+   "dpi": 75.3,
+   "dpiz": 1.63,
+   "oe": 42.0,
+   "rvol": 1.03,
+   "coil": 11,
+   "drift": -3.4,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    73,
+    76,
+    null,
+    53,
+    11,
+    79
+   ],
+   "note": "<p>DPI 75.3% over five sessions (z 1.63), off-exchange share 42.0%, relative volume 1.03x, range coil 11.0, 20-day move -3.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$29M"
+    ],
+    [
+     "DPI z",
+     "1.63"
+    ],
+    [
+     "Off-exchange share",
+     "42.0%"
     ],
     [
      "Short interest",
@@ -282,46 +442,6 @@
    ]
   },
   {
-   "ticker": "BHE",
-   "name": "BENCHMARK ELECTRONICS INC",
-   "score": 62,
-   "dpi": 54.4,
-   "dpiz": 0.6,
-   "oe": 37.2,
-   "rvol": 1.32,
-   "coil": 25,
-   "drift": -3.7,
-   "si": null,
-   "state": "Neutral",
-   "comp": [
-    59,
-    78,
-    null,
-    62,
-    25,
-    78
-   ],
-   "note": "<p>DPI 54.4% over five sessions (z 0.6), off-exchange share 37.2%, relative volume 1.32x, range coil 25.0, 20-day move -3.7%. Read: Neutral.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$17M"
-    ],
-    [
-     "DPI z",
-     "0.6"
-    ],
-    [
-     "Off-exchange share",
-     "37.2%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
    "ticker": "ARDX",
    "name": "ARDELYX, INC.",
    "score": 62,
@@ -362,46 +482,6 @@
    ]
   },
   {
-   "ticker": "CLBT",
-   "name": "Cellebrite DI Ltd.",
-   "score": 62,
-   "dpi": 57.2,
-   "dpiz": 1.24,
-   "oe": 43.7,
-   "rvol": 0.99,
-   "coil": 16,
-   "drift": -2.7,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    68,
-    77,
-    null,
-    55,
-    16,
-    84
-   ],
-   "note": "<p>DPI 57.2% over five sessions (z 1.24), off-exchange share 43.7%, relative volume 0.99x, range coil 16.0, 20-day move -2.7%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$12M"
-    ],
-    [
-     "DPI z",
-     "1.24"
-    ],
-    [
-     "Off-exchange share",
-     "43.7%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
    "ticker": "FLEX",
    "name": "FLEX LTD.",
    "score": 62,
@@ -430,6 +510,86 @@
     [
      "DPI z",
      "2.8"
+    ],
+    [
+     "Off-exchange share",
+     "43.7%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "BHE",
+   "name": "BENCHMARK ELECTRONICS INC",
+   "score": 62,
+   "dpi": 54.4,
+   "dpiz": 0.6,
+   "oe": 37.2,
+   "rvol": 1.32,
+   "coil": 25,
+   "drift": -3.7,
+   "si": null,
+   "state": "Neutral",
+   "comp": [
+    59,
+    78,
+    null,
+    62,
+    25,
+    78
+   ],
+   "note": "<p>DPI 54.4% over five sessions (z 0.6), off-exchange share 37.2%, relative volume 1.32x, range coil 25.0, 20-day move -3.7%. Read: Neutral.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$17M"
+    ],
+    [
+     "DPI z",
+     "0.6"
+    ],
+    [
+     "Off-exchange share",
+     "37.2%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "CLBT",
+   "name": "Cellebrite DI Ltd.",
+   "score": 62,
+   "dpi": 57.2,
+   "dpiz": 1.24,
+   "oe": 43.7,
+   "rvol": 0.99,
+   "coil": 16,
+   "drift": -2.7,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    68,
+    77,
+    null,
+    55,
+    16,
+    84
+   ],
+   "note": "<p>DPI 57.2% over five sessions (z 1.24), off-exchange share 43.7%, relative volume 0.99x, range coil 16.0, 20-day move -2.7%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$12M"
+    ],
+    [
+     "DPI z",
+     "1.24"
     ],
     [
      "Off-exchange share",
@@ -482,78 +642,38 @@
    ]
   },
   {
-   "ticker": "FR",
-   "name": "FIRST INDUSTRIAL REALTY TRUST INC",
+   "ticker": "AYI",
+   "name": "ACUITY INC. (DE)",
    "score": 61,
-   "dpi": 68.0,
-   "dpiz": 1.91,
-   "oe": 39.6,
-   "rvol": 0.62,
-   "coil": 7,
-   "drift": -0.4,
+   "dpi": 72.9,
+   "dpiz": 1.92,
+   "oe": 45.9,
+   "rvol": 0.69,
+   "coil": 6,
+   "drift": -3.5,
    "si": null,
    "state": "Accumulation",
    "comp": [
     77,
-    70,
+    79,
     null,
-    36,
-    7,
-    98
+    39,
+    6,
+    79
    ],
-   "note": "<p>DPI 68.0% over five sessions (z 1.91), off-exchange share 39.6%, relative volume 0.62x, range coil 7.0, 20-day move -0.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 72.9% over five sessions (z 1.92), off-exchange share 45.9%, relative volume 0.69x, range coil 6.0, 20-day move -3.5%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$80M"
+     "$77M"
     ],
     [
      "DPI z",
-     "1.91"
+     "1.92"
     ],
     [
      "Off-exchange share",
-     "39.6%"
-    ],
-    [
-     "Short interest",
-     "not sourced"
-    ]
-   ]
-  },
-  {
-   "ticker": "GE",
-   "name": "GENERAL ELECTRIC CO",
-   "score": 61,
-   "dpi": 54.4,
-   "dpiz": 1.53,
-   "oe": 37.8,
-   "rvol": 0.82,
-   "coil": 14,
-   "drift": 0.8,
-   "si": null,
-   "state": "Accumulation",
-   "comp": [
-    72,
-    68,
-    null,
-    42,
-    14,
-    95
-   ],
-   "note": "<p>DPI 54.4% over five sessions (z 1.53), off-exchange share 37.8%, relative volume 0.82x, range coil 14.0, 20-day move 0.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
-   "facts": [
-    [
-     "Dollar ADV (20d)",
-     "$1,522M"
-    ],
-    [
-     "DPI z",
-     "1.53"
-    ],
-    [
-     "Off-exchange share",
-     "37.8%"
+     "45.9%"
     ],
     [
      "Short interest",
@@ -602,38 +722,78 @@
    ]
   },
   {
-   "ticker": "AYI",
-   "name": "ACUITY INC. (DE)",
+   "ticker": "GE",
+   "name": "GENERAL ELECTRIC CO",
    "score": 61,
-   "dpi": 72.9,
-   "dpiz": 1.92,
-   "oe": 45.9,
-   "rvol": 0.69,
-   "coil": 6,
-   "drift": -3.5,
+   "dpi": 54.4,
+   "dpiz": 1.53,
+   "oe": 37.8,
+   "rvol": 0.82,
+   "coil": 14,
+   "drift": 0.8,
+   "si": null,
+   "state": "Accumulation",
+   "comp": [
+    72,
+    68,
+    null,
+    42,
+    14,
+    95
+   ],
+   "note": "<p>DPI 54.4% over five sessions (z 1.53), off-exchange share 37.8%, relative volume 0.82x, range coil 14.0, 20-day move 0.8%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "facts": [
+    [
+     "Dollar ADV (20d)",
+     "$1,522M"
+    ],
+    [
+     "DPI z",
+     "1.53"
+    ],
+    [
+     "Off-exchange share",
+     "37.8%"
+    ],
+    [
+     "Short interest",
+     "not sourced"
+    ]
+   ]
+  },
+  {
+   "ticker": "FR",
+   "name": "FIRST INDUSTRIAL REALTY TRUST INC",
+   "score": 61,
+   "dpi": 68.0,
+   "dpiz": 1.91,
+   "oe": 39.6,
+   "rvol": 0.62,
+   "coil": 7,
+   "drift": -0.4,
    "si": null,
    "state": "Accumulation",
    "comp": [
     77,
-    79,
+    70,
     null,
-    39,
-    6,
-    79
+    36,
+    7,
+    98
    ],
-   "note": "<p>DPI 72.9% over five sessions (z 1.92), off-exchange share 45.9%, relative volume 0.69x, range coil 6.0, 20-day move -3.5%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
+   "note": "<p>DPI 68.0% over five sessions (z 1.91), off-exchange share 39.6%, relative volume 0.62x, range coil 7.0, 20-day move -0.4%. Read: Accumulation.</p><p><b>Scored at a neutral 50, not measured:</b> block trend.</p>",
    "facts": [
     [
      "Dollar ADV (20d)",
-     "$77M"
+     "$80M"
     ],
     [
      "DPI z",
-     "1.92"
+     "1.91"
     ],
     [
      "Off-exchange share",
-     "45.9%"
+     "39.6%"
     ],
     [
      "Short interest",
@@ -683,22 +843,26 @@
   }
  ],
  "funnel": {
-  "finra_symbols": 8280,
-  "tape_symbols": 2876,
-  "joined_symbols": 2739,
+  "finra_symbols": 8267,
+  "tape_symbols": 3805,
+  "joined_symbols": 3622,
   "latest_session": "2026-12-31",
-  "liquid": 1095,
+  "liquid": 1445,
   "excluded_uncomputable": 1,
-  "excluded_wrong_direction": 614,
-  "scored": 480,
+  "excluded_wrong_direction": 807,
+  "scored": 637,
   "min_score": 61,
-  "passed": 17,
+  "passed": 21,
   "max": 68.0,
   "p99": 63.0,
   "p95": 59.0,
   "p90": 57.0,
-  "median": 48.0,
+  "median": 49.0,
   "top": [
+   {
+    "symbol": "HBM",
+    "score": 68
+   },
    {
     "symbol": "FIX",
     "score": 68
@@ -716,36 +880,32 @@
     "score": 64
    },
    {
-    "symbol": "BTZ",
-    "score": 63
-   },
-   {
     "symbol": "AA",
     "score": 63
    },
    {
-    "symbol": "BGSI",
-    "score": 62
+    "symbol": "GTLB",
+    "score": 63
    },
    {
-    "symbol": "BHE",
-    "score": 62
+    "symbol": "BTZ",
+    "score": 63
    },
    {
-    "symbol": "ARDX",
-    "score": 62
+    "symbol": "INSP",
+    "score": 63
    },
    {
-    "symbol": "CLBT",
+    "symbol": "KNF",
     "score": 62
    }
   ],
-  "rvol_z_available": 475,
+  "rvol_z_available": 631,
   "block_trend_wired": false,
-  "panel_sessions": 139,
+  "panel_sessions": 138,
   "components_short_of_data": {},
-  "finra_symbols_before_etf_exclusion": 14167,
+  "finra_symbols_before_etf_exclusion": 14154,
   "etfs_excluded": 5887
  },
- "generated_at": "2027-01-01T04:01:28.661406+00:00"
+ "generated_at": "2027-01-02T03:50:17.107587+00:00"
 }
